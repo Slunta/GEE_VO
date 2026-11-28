@@ -10,6 +10,18 @@ Kapitelweise Prüfungsvorbereitung für Grundlagen der Elektrischen Energiesyste
 2. Lege Ausschnitte aus dem Vorlesungsskript in `assets/kapitel-XX/` ab und ergänze die jeweilige Abbildungsnummer, Seitenzahl und Beschreibung in der Kapiteldatei. Mit `heroFigure` wählst du eine dieser Abbildungen als Titelbild.
 3. Führe `python3 scripts/build.py` aus. Der Skriptlauf aktualisiert die Startseite und die einzelnen Kapitelseiten. Die fertigen HTML-Dateien werden mit eingecheckt.
 
+## Formeln
+
+KaTeX 0.19.1 und seine Schriften liegen lokal in `assets/katex/`. In den Antworttexten bekommt eine Inlineformel ein `span` mit `class="math-inline"` und eine abgesetzte Gleichung ein `div` mit `class="math-display"`. Das Attribut `data-tex` enthält die LaTeX-Formel, der Inhalt des Elements die lesbare Fassung für die Suche und für Browser ohne JavaScript.
+
+Beispiel für ein HTML-Fragment in einem Antworttext:
+
+```html
+<span class="math-inline" data-tex="U = \frac{W}{q}">U = W/q</span>
+```
+
+Beim Einfügen in eine JSON-Zeichenkette werden Anführungszeichen und Backslashes wie üblich maskiert. Mehrzeilige Herleitungen verwenden die KaTeX-Umgebung `aligned`.
+
 Die Lernantworten beziehen sich auf das Skript von Robert Schürhuber. Die Bildausschnitte sind mit Skriptseite und Abbildungsnummer gekennzeichnet.
 
 Startseitenfoto von [vencav](https://depositphotos.com/photo/solar-panels-with-wind-turbines-and-electricity-pylon-at-sunset-90992888.html), wie bereitgestellt. [Bildfassung beim Africa Energy Portal](https://africa-energy-portal.org/news/uk-invest-ps10-million-low-carbon-energy-projects-nigeria).

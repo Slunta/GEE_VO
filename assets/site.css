@@ -134,6 +134,20 @@ details[open] .when-open { display: inline; }
 .answer h4:first-child { margin-top: 0; }
 .answer p, .answer ul, .answer ol { max-width: 75ch; margin: .28rem 0 .7rem; }
 .answer li + li { margin-top: .3rem; }
+.math-inline { overflow-wrap: normal; }
+.math-inline .katex { font-size: 1.08em; }
+.math-display {
+  max-width: 75ch;
+  margin-block: .8rem 1rem;
+  padding: .65rem .8rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #f7faff;
+  overflow-x: auto;
+  overflow-wrap: normal;
+}
+.math-display .katex-display { margin: .12rem 0; }
+.math-display .katex-display > .katex { width: max-content; min-width: 100%; }
 .lead-answer { font-weight: 650; }
 figure { margin: 1rem 0; padding: .8rem; max-width: 47rem; border: 1px solid var(--line); border-radius: 8px; }
 .figure-link { display: block; }
@@ -173,5 +187,6 @@ thead { background: var(--pale); }
   .question { border: 0; border-top: 1px solid #bbb; }
   .question h3, h4 { break-after: avoid; }
   .answer { border: 0; }
+  .math-display { break-inside: avoid; background: white; }
   figure { break-inside: avoid; }
 }

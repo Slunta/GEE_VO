@@ -7,6 +7,11 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 def page(title, description, prefix, content, kind):
+    math_assets = (
+        f'<link rel="stylesheet" href="{prefix}assets/katex/katex.min.css">\n'
+        f'<script src="{prefix}assets/katex/katex.min.js" defer></script>\n'
+        if kind == "chapter-page" else ""
+    )
     markup = f"""<!doctype html>
 <html lang="de">
 <head>
@@ -14,7 +19,7 @@ def page(title, description, prefix, content, kind):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="{escape(description)}">
 <title>{escape(title)} · GEE Lernskript</title>
-<link rel="stylesheet" href="{prefix}assets/site.css">
+{math_assets}<link rel="stylesheet" href="{prefix}assets/site.css">
 <script src="{prefix}assets/study.js" defer></script>
 </head>
 <body class="{kind}">
@@ -76,7 +81,7 @@ def render_figure(ch, number, *, hero=False):
 
 
 def block(text):
-    return text if text.startswith(("<p>", "<ul>", "<ol>", '<div class="table-wrap">')) else f"<p>{text}</p>"
+    return text if text.startswith(("<p>", "<ul>", "<ol>", "<div")) else f"<p>{text}</p>"
 
 
 def question(ch, q):

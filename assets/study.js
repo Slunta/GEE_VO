@@ -1,7 +1,23 @@
 'use strict';
 
 const chapter = document.querySelector('[data-chapter]');
-if (chapter) enableStudyControls(chapter);
+if (chapter) {
+  enableStudyControls(chapter);
+  renderEquations(chapter);
+}
+
+function renderEquations(chapter) {
+  if (!window.katex) return;
+  for (const equation of chapter.querySelectorAll('[data-tex]')) {
+    try {
+      equation.innerHTML = window.katex.renderToString(equation.dataset.tex, {
+        displayMode: equation.classList.contains('math-display'),
+      });
+    } catch {
+      // Keep the readable source expression if a formula cannot be rendered.
+    }
+  }
+}
 
 function normalize(text) {
   return text.toLowerCase().normalize('NFD').replace(/\p{Diacritic}/gu, '').replaceAll('ß', 'ss');

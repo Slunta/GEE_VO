@@ -1,0 +1,165 @@
+"""Build the static study guide with the Python standard library."""
+import json
+from html import escape
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def page(title, description, prefix, content, kind):
+    return f"""<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="{escape(description)}">
+<title>{escape(title)} · GEE Lernskript</title>
+<link rel="stylesheet" href="{prefix}assets/site.css">
+<script src="{prefix}assets/study.js" defer></script>
+</head>
+<body class="{kind}">
+<a class="skip" href="#inhalt">Zum Inhalt</a>
+<header class="site-header"><div class="shell header-inner">
+  <a class="brand" href="{prefix}index.html"><span class="brand-mark" aria-hidden="true">GEE</span><span>Lernskript</span></a>
+  <a class="header-link" href="{prefix}index.html#kapitel">Kapitelübersicht</a>
+</div></header>
+{content}
+<footer class="site-footer"><div class="shell">Grundlagen der Elektrischen Energiesysteme · 432.000</div></footer>
+</body>
+</html>
+"""
+
+
+def home(chapters):
+    cards = []
+    for ch in chapters:
+        n, slug, title = ch["number"], ch["slug"], escape(ch["title"])
+        cards.append(f"""
+        <a class="chapter-card" href="{slug}/index.html">
+          <div class="chapter-num">{n:02d}</div>
+          <div><h3>{title}</h3><p>{escape(ch["summary"])}</p></div>
+          <span class="question-count">{len(ch["questions"])} Fragen</span>
+        </a>""")
+    return page("Prüfungsvorbereitung", "Kontrollfragen mit Erklärungen zur Vorlesung 432.000.", "", f"""
+<main id="inhalt">
+  <section class="hero home-hero"><div class="shell">
+    <p class="eyebrow">Vorlesung 432.000</p>
+    <h1>Grundlagen der<br>Elektrischen Energiesysteme</h1>
+    <p>Bearbeite die Kontrollfragen kapitelweise. Formuliere zuerst deine eigene Antwort und prüfe sie dann mit der Erklärung und den Beispielen.</p>
+    <a class="primary-button" href="#kapitel">Kapitel wählen</a>
+  </div></section>
+  <section class="shell directory" id="kapitel" aria-labelledby="kapitel-titel">
+    <h2 id="kapitel-titel">Kapitel</h2>
+    {''.join(cards)}
+  </section>
+</main>""", "home")
+
+
+def render_figure(ch, number):
+    num = f'{ch["number"]}.{number}'
+    page_num, caption = ch["figures"][str(number)]
+    path = f'../assets/{ch["slug"]}/abb-{ch["number"]}-{number}.webp'
+    assert (ROOT / ch["slug"] / path).is_file(), path
+    label = f"Abb. {num} · {caption} · Skript S. {page_num}"
+    return f"""<figure>
+  <a class="figure-link" href="{path}" target="_blank" rel="noopener" aria-label="{escape(f'Abb. {num} in voller Größe öffnen')}">
+    <img src="{path}" loading="lazy" alt="{escape(caption)}">
+  </a>
+  <figcaption>{escape(label)} <span class="zoom-hint">· Zum Vergrößern öffnen</span></figcaption>
+</figure>"""
+
+
+def block(text):
+    return text if text.startswith(("<ul>", "<ol>", '<div class="table-wrap">')) else f"<p>{text}</p>"
+
+
+def question(ch, q):
+    n, prompts = q["n"], q["prompts"]
+    subquestions = ("<ul class='subquestions'>" + "".join(f"<li>{escape(p)}</li>" for p in prompts[1:]) + "</ul>") if len(prompts) > 1 else ""
+    figures = "".join(render_figure(ch, f) for f in q.get("fig", []))
+    links = "".join(f'<a href="{escape(url)}">{escape(label)}</a>' for label, url in q.get("links", []))
+    return f"""
+<article class="question" id="frage-{n}">
+  <h3><a class="q-number" href="#frage-{n}" aria-label="Direktlink zu Frage {n}">{n:02d}</a><span>{escape(prompts[0])}</span></h3>
+  {subquestions}
+  <details>
+    <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
+    <div class="answer">
+      <h4>Kurzantwort</h4><p class="lead-answer">{q["short"]}</p>
+      <h4>Hintergrund</h4>{block(q["why"])}
+      <h4>{escape(q["applyTitle"])}</h4>{block(q["apply"])}
+      {figures}
+      <div class="answer-footer"><span>Skript S. {escape(q["pages"])}</span>{links}</div>
+    </div>
+  </details>
+  <label class="review" hidden><input type="checkbox" aria-label="Frage {n} als sicher markieren"> Kann ich</label>
+</article>
+"""
+
+
+def chapter(ch):
+    title, num, slug = escape(ch["title"]), ch["number"], ch["slug"]
+    questions = ch["questions"]
+    assert [q["n"] for q in questions] == list(range(1, len(questions) + 1))
+    sections = [*ch["sections"], [len(questions) + 1, ""]]
+    nav = []
+    sections_html = []
+    for (start, name), (end, _) in zip(sections, sections[1:]):
+        heading = escape(name)
+        section_id = f"thema-{start}"
+        span = str(start) if end == start + 1 else f"{start}–{end-1}"
+        nav.append(f'<a href="#{section_id}"><span>{heading}</span><span class="topic-range">{span}</span></a>')
+        cards = "".join(question(ch, q) for q in questions[start-1:end-1])
+        sections_html.append(f'<section class="topic" id="{section_id}"><h2>{heading}</h2>{cards}</section>')
+    return page(ch["title"], ch["summary"], "../", f"""
+<main id="inhalt" data-chapter="{slug}">
+  <section class="hero"><div class="shell">
+    <p class="eyebrow">Kapitel {num:02d} <span aria-hidden="true">/</span> {len(questions)} Kontrollfragen</p>
+    <h1>{title}</h1>
+    <p>{escape(ch["summary"])}</p>
+  </div></section>
+  <div class="shell study-layout">
+    <aside class="sidebar">
+      <details class="topic-menu" open>
+        <summary>Themen im Kapitel</summary>
+        <nav aria-label="Themen im Kapitel">{''.join(nav)}</nav>
+      </details>
+      <div class="progress-panel" hidden>
+        <label for="progress">Lernfortschritt</label>
+        <progress id="progress" value="0" max="{len(questions)}"></progress>
+        <span id="progress-label" aria-live="polite">0 von {len(questions)} sicher</span>
+      </div>
+    </aside>
+    <div class="study">
+      <div class="controls" hidden>
+        <label class="search-label" for="search">Kontrollfragen durchsuchen</label>
+        <input id="search" type="search" placeholder="z. B. Kolben, Wirkungsgrad, 23" autocomplete="off">
+        <div class="control-row">
+          <label class="filter"><input type="checkbox" id="remaining"> Nur unmarkierte Fragen</label>
+          <button type="button" id="random">Zufallsfrage</button>
+          <button type="button" id="answers-toggle" aria-pressed="false">Antworten öffnen</button>
+        </div>
+        <p class="search-status" id="search-status" role="status"></p>
+      </div>
+      {''.join(sections_html)}
+      <section class="chapter-source">
+        <h2>Quelle</h2>
+        <p>{escape(ch["source"])}. Kontrollfragen auf S. {escape(ch["questionPages"])}. Abbildungen sind Ausschnitte aus dem Vorlesungsskript. Angaben zur Energieversorgung sind Richtwerte mit dem im Skript angegebenen Datenstand.</p>
+      </section>
+    </div>
+  </div>
+</main>""", "chapter-page")
+
+
+def build():
+    chapters = [json.loads(p.read_text(encoding="utf-8")) for p in sorted((ROOT / "inhalte").glob("kapitel-*.json"))]
+    assert chapters, "No chapter data"
+    (ROOT / "index.html").write_text(home(chapters), encoding="utf-8")
+    for ch in chapters:
+        folder = ROOT / ch["slug"]
+        folder.mkdir(exist_ok=True)
+        (folder / "index.html").write_text(chapter(ch), encoding="utf-8")
+
+
+if __name__ == "__main__":
+    build()

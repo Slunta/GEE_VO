@@ -1,0 +1,485 @@
+{
+  "slug": "kapitel-03",
+  "number": 3,
+  "title": "Drehstromsysteme",
+  "summary": "Zeigerdiagramme lesen, Stern und Dreieck berechnen und symmetrische wie unsymmetrische Lasten analysieren.",
+  "source": "Robert Schürhuber, Grundlagen der Elektrischen Energiesysteme (432.000), Fassung vom 12.11.2026",
+  "questionPages": "162–164",
+  "heroFigure": 7,
+  "searchExample": "z. B. Blindstrom, Sternpunkt, 21",
+  "sections": [
+    [
+      1,
+      "Einleitung"
+    ],
+    [
+      4,
+      "Bezeichnungen"
+    ],
+    [
+      6,
+      "Symmetrische Drehstromsysteme"
+    ],
+    [
+      15,
+      "Stern-Dreieck-Transformation"
+    ],
+    [
+      17,
+      "Einsträngige Ersatzschaltungen"
+    ],
+    [
+      19,
+      "Unsymmetrische Drehstromsysteme"
+    ]
+  ],
+  "figures": {
+    "1": [
+      118,
+      "Prinzip einer Hochspannungs-Gleichstrom-Übertragung mit AC/DC- und DC/AC-Umrichtern"
+    ],
+    "5": [
+      120,
+      "Einsträngige und dreisträngige Versorgung einer Last für dieselbe Leistung"
+    ],
+    "6": [
+      121,
+      "Drei um 120 Grad versetzte Stromzeiger mit der Summe null"
+    ],
+    "7": [
+      122,
+      "Stern- und Dreieckschaltung mit den Bezugsrichtungen der Spannungen und Ströme"
+    ],
+    "8": [
+      125,
+      "Zeitverläufe der Sternspannungen und der um 30 Grad voreilenden Außenleiterspannungen"
+    ],
+    "9": [
+      125,
+      "Drehoperator a mit den Zeigern 1, a und a² in der komplexen Ebene"
+    ],
+    "10": [
+      128,
+      "Spannungs- und Stromzeiger für Stern und Dreieck im symmetrischen System"
+    ],
+    "11": [
+      129,
+      "Drei Darstellungen des Spannungsdreiecks mit Stern- und Außenleiterspannungen"
+    ],
+    "12": [
+      131,
+      "Vorzeichen von P und Q im Verbraucher- und Erzeugerbezugssystem"
+    ],
+    "13": [
+      131,
+      "Zerlegung des Stromzeigers in Wirk- und Blindkomponente relativ zur Spannung"
+    ],
+    "14": [
+      133,
+      "Blindleistungskompensation mit Kondensatoren in Stern oder Dreieck"
+    ],
+    "16": [
+      135,
+      "Vergleich der Impedanzen zwischen zwei Klemmen bei offener dritter Klemme"
+    ],
+    "17": [
+      136,
+      "Vergleich der Admittanzen bei zusammengeschlossenen Klemmen 2 und 3"
+    ],
+    "18": [
+      137,
+      "Drei identische Heizwiderstände am selben Netz in Stern und Dreieck"
+    ],
+    "19": [
+      139,
+      "Motorwicklungen in Stern für den Anlauf und in Dreieck für den Nennbetrieb"
+    ],
+    "20": [
+      141,
+      "Symmetrische Längsimpedanzen mit Kopplung und einsträngiger Ersatzschaltung"
+    ],
+    "21": [
+      142,
+      "Symmetrische Queradmittanzen mit Leiter-Leiter-Kopplung und einsträngiger Ersatzschaltung"
+    ],
+    "22": [
+      143,
+      "Symmetrische Sternlast und einsträngiger Ersatz ohne Sternpunktleiterimpedanz"
+    ],
+    "23": [
+      143,
+      "Symmetrische Dreiecklast und einsträngiger Ersatz mit der dreifachen Admittanz"
+    ],
+    "24": [
+      146,
+      "Unsymmetrische Lasten, Kurzschlüsse und Leiterunterbrechungen"
+    ],
+    "25": [
+      147,
+      "Unsymmetrische Sternlast am Dreileiternetz mit freiem Laststernpunkt"
+    ],
+    "26": [
+      148,
+      "Spannungsdreieck und verschobener Laststernpunkt im Zeigerdiagramm"
+    ],
+    "27": [
+      149,
+      "Einphasige Verbraucher mit unterbrochenem Neutralleiter"
+    ],
+    "28": [
+      151,
+      "Zählpfeile der Außenleiter- und Strangströme bei der Dreieckschaltung"
+    ],
+    "30": [
+      155,
+      "Aronschaltung mit zwei Wattmetern im Dreileiternetz"
+    ]
+  },
+  "questions": [
+    {
+      "n": 1,
+      "pages": "117–119",
+      "short": "Elektrische Energie kann leitungsgebunden als Gleichstrom (DC), einphasiger Wechselstrom (AC) oder mehrphasiger Wechselstrom, vor allem Drehstrom, übertragen werden. Für kurze Strecken und kleine Leistungen gibt es auch drahtlose Verfahren, etwa induktive Kopplung.",
+      "why": "Für Leistungen im MW- bis GW-Bereich zählt, wie viel Leistung am Ziel ankommt. Bei drahtloser Übertragung über große Entfernungen erreicht nur ein Teil der abgegebenen Energie den Empfänger. Freileitungen und Kabel führen den Strom gezielt. Hohe Übertragungsspannung senkt bei gleicher Leistung den Strom und damit die ohmschen Verluste I²R.",
+      "applyTitle": "Verfahren anhand der Aufgabe wählen",
+      "apply": "Ein Haushaltsgerät kann einphasig versorgt werden. Ein regionales Stromnetz nutzt überwiegend Drehstrom. Für große Leistungen über lange Seekabel oder zwischen getrennten Synchrongebieten kommt Hochspannungs-Gleichstrom-Übertragung (HGÜ) infrage.",
+      "prompts": [
+        "Welche Möglichkeiten der elektrischen Energieübertragung kennen Sie?",
+        "Warum werden zur Übertragung großer Leistungen praktisch ausschließlich leitungsgebundene Verfahren eingesetzt?"
+      ]
+    },
+    {
+      "n": 2,
+      "pages": "117–119",
+      "short": "Gleichstrom überträgt im stationären Betrieb konstante Leistung. Auf der DC-Strecke gibt es keinen dauernden kapazitiven Ladestrom und keine Blindleistungsübertragung. Dafür sind die Umrichter teuer und Gleichstromschutz, Schalten, Erdung und netzartige Verteilung aufwendiger.",
+      "why": "<p>Der stationäre Spannungsabfall auf der DC-Leitung entsteht am ohmschen Widerstand. Je nach Ausführung sind weniger Leiter oder mehr Leistung bei gleichem Materialeinsatz möglich. HGÜ koppelt auch AC-Netze, die asynchron arbeiten. Der Gleichstrom hat keinen periodischen natürlichen Nulldurchgang, der eine Stromunterbrechung erleichtern würde. Die hohen Stationskosten müssen sich durch Vorteile auf der Strecke lohnen.</p><p>Das Skript nennt etwa 300–1 100 kV, 500–12 000 MW und oft einige hundert Kilometer als Größenordnungen für HGÜ. Häufige Anwendungen sind Punkt-zu-Punkt-Verbindungen, lange Land- und Seekabel, Offshore-Anbindung und Kuppelstellen zwischen Synchrongebieten.</p>",
+      "applyTitle": "Warum lange Seekabel oft DC verwenden",
+      "apply": "Ein AC-Seekabel hat eine erhebliche Kapazität zwischen Leiter und Schirm. Es zieht auch bei unbelastetem Ende Ladestrom. Auf langen Strecken beansprucht dieser Strom einen großen Teil der zulässigen Strombelastung. Bei DC wird das Kabel beim Einschalten geladen. Im stationären Betrieb entfällt der periodische Ladestrom und die Stromtragfähigkeit steht weitergehend für Wirkleistung zur Verfügung.",
+      "fig": [
+        1
+      ],
+      "prompts": [
+        "Welche Vor- und Nachteile besitzt die Energieübertragung durch Gleichstromsysteme?",
+        "Wo werden Gleichstromsysteme in der Energieübertragung heute eingesetzt, und in welchem Bereich liegen typische Spannungen, Leistungen und Entfernungen?",
+        "Warum sind die meisten Seekabelverbindungen in DC-Technik ausgeführt?"
+      ]
+    },
+    {
+      "n": 3,
+      "pages": "119–122",
+      "short": "Symmetrischer Drehstrom spart bei gleicher übertragener Leistung Leitermaterial und liefert eine konstante Gesamt-Momentanleistung. Drehstrommaschinen erzeugen direkt ein Drehfeld und können ein gleichmäßiges Drehmoment liefern. Wie bei einphasigem AC lässt sich die Spannung mit Transformatoren einfach anpassen.",
+      "why": "Beim Einphasensystem fließt der volle Strom im Hin- und im Rückleiter. Beim symmetrischen Drehstrom addieren sich die drei um 120° versetzten Ströme zu null. Die Außenleiter übernehmen damit gegenseitig die Rückleitung. Einphasige Momentanleistung enthält einen Anteil bei doppelter Netzfrequenz. Bei symmetrischem Drehstrom heben sich diese Anteile in der Summe auf.",
+      "applyTitle": "Einphasiger Anschluss in Österreich",
+      "apply": "Der Skriptrichtwert 230 V × 16 A ergibt 3,68 kVA bzw. bei cos φ = 1 rund 3,68 kW. Die Begrenzung ergibt sich aus zulässigem Leiterstrom, Absicherung und gegebenenfalls Netzbetreibervorgaben zur einphasigen Belastung. 16 A ist ein typischer Wert, keine allgemeine Obergrenze für jeden einphasigen Anschluss.",
+      "fig": [
+        5
+      ],
+      "prompts": [
+        "Welche Vorteile besitzt die Energieübertragung durch Drehstromsysteme gegenüber einsträngigen Wechselstromsystemen?",
+        "Wodurch ist die Leistung bei einem einsträngigen Anschluss in Österreich typisch begrenzt?",
+        "Welcher Vorteil ist allen Wechselstromsystemen gegenüber Gleichstromsystemen gemeinsam?"
+      ]
+    },
+    {
+      "n": 4,
+      "pages": "122–124",
+      "short": "Der Strang ist ein Zweig des Betriebsmittels, etwa eine Wicklung. Beim Stern treffen drei Stränge an einem gemeinsamen Sternpunkt zusammen. Beim Dreieck bilden sie eine geschlossene Masche. Außenleiter L1, L2 und L3 verbinden die äußeren Klemmen mit dem Netz.",
+      "why": "<ul><li>Die <strong>Strangspannung</strong> liegt über einem Strang. Der <strong>Strangstrom</strong> fließt durch diesen Strang.</li><li>Im <strong>Stern</strong> ist die Strangspannung die Spannung vom Außenleiter zum Sternpunkt. Der Strangstrom entspricht dem Außenleiterstrom.</li><li>Im <strong>Dreieck</strong> ist die Strangspannung die Spannung zwischen zwei Außenleitern. Der Außenleiterstrom ist die vorzeichenrichtige Differenz zweier Strangströme am Knoten.</li><li>Der <strong>Sternpunktleiter</strong> ist am Sternpunkt angeschlossen. Dient er der Energieübertragung, etwa als Rückleiter für einphasige Lasten im Vierleiternetz, heißt er Neutralleiter N.</li></ul>",
+      "applyTitle": "Spannungsangaben im Skript lesen",
+      "apply": "U ohne Index meint in der Energietechnik üblicherweise die Außenleiterspannung. In einem symmetrischen 400-V-Netz liegen am Sternstrang rund 230 V und am Dreieckstrang 400 V. Abb. 3.7 zeigt, an welchen Klemmen diese Spannungen abgegriffen werden.",
+      "fig": [
+        7
+      ],
+      "prompts": [
+        "Was ist unter den Begriffen Strang, Sternschaltung, Dreieckschaltung, Außenleiter, Sternpunktleiter, Strangspannung und Strangstrom zu verstehen?",
+        "Wann spricht man von einem Neutralleiter?",
+        "Welche Größe ist gemeint, wenn eine Spannung ohne Index angegeben ist?"
+      ]
+    },
+    {
+      "n": 5,
+      "pages": "123–124",
+      "short": "3/N AC 400/230 V 50 Hz bedeutet drei Außenleiter und einen Neutralleiter, Wechselstrom, 400 V Effektivwert zwischen zwei Außenleitern, 230 V Effektivwert zwischen Außenleiter und Neutralleiter sowie 50 Hz Nennfrequenz.",
+      "why": "Die beiden Spannungswerte beschreiben dasselbe Netz. Das Verhältnis ergibt sich aus der Zeigerdifferenz zweier gleich langer Sternspannungen mit 120° Winkel: 400 V/√3 ≈ 231 V, mit 230 V als gerundetem Nennwert. Der Schrägstrich nach der 3 kennzeichnet zusätzliche Leiter. Ein Schutzleiter würde gesondert als PE angegeben.",
+      "applyTitle": "Welche Spannung sieht der Verbraucher?",
+      "apply": "Ein Verbraucher zwischen L1 und N liegt an 230 V. Zwischen L1 und L2 liegen 400 V. Die Periodendauer beträgt 1/50 s = 20 ms.",
+      "prompts": [
+        "Was bedeutet die Angabe 3/N AC 400/230 V 50 Hz?"
+      ]
+    },
+    {
+      "n": 6,
+      "pages": "120–125",
+      "short": "Ein Drehstromsystem besteht aus drei Wechselgrößen gleicher Frequenz mit verschiedenen Phasenlagen. Bei symmetrischen Spannungen sind die drei Zeiger gleich lang und um jeweils 120° versetzt. In einem vollständig symmetrischen System gilt das auch für die drei Ströme.",
+      "why": "Für die Phasenfolge L1–L2–L3 und L1 als Zeitreferenz gelten die drei Sternspannungen u<sub>L1</sub>(t) = √2 U cos(ωt), u<sub>L2</sub>(t) = √2 U cos(ωt − 120°) und u<sub>L3</sub>(t) = √2 U cos(ωt + 120°). Ein Zeiger beschreibt den Effektivwert und die Phase. Der Scheitelwert der zugehörigen Sinuskurve ist √2-mal so groß.",
+      "applyTitle": "So zeichnest du Zeitverlauf und Zeiger",
+      "apply": "Zeichne drei gleich lange Pfeile vom Ursprung bei 0°, −120° und +120°. Trage im Zeitbild drei gleich hohe Sinuskurven im Abstand T/3 ein. Bei 50 Hz sind das rund 6,67 ms. Die durchgezogenen Kurven in Abb. 3.8 sind Sternspannungen. Die gestrichelten Kurven sind Außenleiterspannungen.",
+      "fig": [
+        8,
+        11
+      ],
+      "prompts": [
+        "Was verstehen Sie unter einem Drehstromsystem, was ist ein symmetrisches Drehstromsystem (Zeigerdiagramm, Zeitverlauf)?"
+      ]
+    },
+    {
+      "n": 7,
+      "pages": "120–122, 125–126",
+      "short": "Die drei symmetrischen Stromzeiger addieren sich zu null. Mit a = e<sup>j120°</sup> gilt I̲<sub>L1</sub> + I̲<sub>L2</sub> + I̲<sub>L3</sub> = I̲<sub>L1</sub>(1 + a² + a) = 0. Entsprechend verschwindet die Summe der Momentanströme zu jeder Zeit.",
+      "why": "Die Beziehungen a = −½ + j√3/2 und a² = −½ − j√3/2 ergeben 1 + a + a² = 0. Im Zeitbereich bekommst du denselben Zusammenhang, weil cos(x − 120°) + cos(x + 120°) = 2 cos(x) cos(120°) = −cos(x) gilt. Das hebt den ersten Kosinus genau auf.",
+      "applyTitle": "Folgerung für den Rückleiter",
+      "apply": "Nach der Knotenregel wäre der Rückleiterstrom die Summe der drei Außenleiterströme. Im symmetrischen sinusförmigen Betrieb ist er null und für die Energieübertragung nicht erforderlich. Bei unsymmetrischen einphasigen Lasten kann ein vorhandener Neutralleiter dagegen Summenstrom führen.",
+      "fig": [
+        6
+      ],
+      "prompts": [
+        "Leiten Sie einen Ausdruck für die Stromsumme beim symmetrischen Drehstromsystem her.",
+        "Welche Konsequenz hat das Ergebnis für den Rückleiter?"
+      ]
+    },
+    {
+      "n": 8,
+      "pages": "123–125",
+      "short": "50 und 60 Hz sind historisch etablierte Kompromisse. Sehr hohe Frequenzen steigern bei gleicher Polpaarzahl die Synchrondrehzahl und die mechanische Beanspruchung rotierender Maschinen. Sehr niedrige Frequenzen vergrößern Transformatoren bei gleicher Spannung und begrenzter Flussdichte.",
+      "why": "<p>Für p Polpaare ist n<sub>s</sub> = 60 f/p in U/min. Bei p = 1 ergeben sich 3 000 U/min für 50 Hz und 3 600 U/min für 60 Hz. Bei gleicher Bauform wachsen Fliehkräfte quadratisch mit der Drehzahl. Höhere Frequenzen erhöhen außerdem etwa induktive Reaktanzen und verschiedene Wechselstromverluste.</p><p>Für einen Sinustransformator gilt näherungsweise U = 4,44 f N A<sub>Fe</sub> B̂. Bei gleichem U, gleicher Windungszahl und zulässiger Flussdichte muss der Kernquerschnitt A<sub>Fe</sub> bei geringerer Frequenz wachsen. Historisch war bei niedrigeren Frequenzen auch sichtbares Beleuchtungsflimmern ein Nachteil.</p>",
+      "applyTitle": "Größenordnung abschätzen",
+      "apply": "Halbierst du f bei sonst gleichen Bedingungen, braucht der Transformator im einfachen Modell den doppelten Eisenquerschnitt. Verdoppelst du f bei unveränderter Polpaarzahl und Geometrie, steigt die Synchrondrehzahl auf das Doppelte und die Fliehkraft auf das Vierfache.",
+      "prompts": [
+        "Warum werden in elektrischen Energiesystemen Frequenzen von 50 Hz bzw. 60 Hz verwendet? Was spricht gegen deutlich höhere bzw. deutlich niedrigere Frequenzen?"
+      ]
+    },
+    {
+      "n": 9,
+      "pages": "125–129, 146–148",
+      "short": "Für L1–L2–L3 gilt U̲<sub>L2</sub> = a²U̲<sub>L1</sub> und U̲<sub>L3</sub> = aU̲<sub>L1</sub>. Ebenso U̲<sub>23</sub> = a²U̲<sub>12</sub> und U̲<sub>31</sub> = aU̲<sub>12</sub>. Aus U̲<sub>12</sub> = (1 − a²)U̲<sub>L1</sub> folgt √3-facher Betrag und 30° Voreilung.",
+      "why": "<p>Der Drehoperator a = e<sup>j120°</sup> = −½ + j√3/2 dreht einen Zeiger um +120° bei gleichem Betrag. a² = a* = a⁻¹ dreht um −120°. Es gelten a³ = 1, 1 + a + a² = 0 und 1 − a² = √3 e<sup>j30°</sup>.</p><p>Bei unsymmetrischen Spannungen bleiben U̲<sub>12</sub> = U̲<sub>L1</sub> − U̲<sub>L2</sub> und die zyklischen Differenzen gültig. Die festen 120°-Abstände und das √3-/30°-Verhältnis folgen aber erst aus der Symmetrie. Unsymmetrische Ströme allein schließen symmetrische Netzspannungen nicht aus.</p>",
+      "applyTitle": "Zeigerdifferenz zeichnen",
+      "apply": "Zeichne U̲<sub>L1</sub> und U̲<sub>L2</sub> vom selben Ursprung. Der freie Differenzvektor U̲<sub>12</sub> zeigt von der Spitze von U̲<sub>L2</sub> zur Spitze von U̲<sub>L1</sub>. Verschiebst du ihn parallel zum Ursprung, erkennst du die Voreilung um 30° gegenüber U̲<sub>L1</sub>. Bei umgekehrter Phasenfolge kehrt sich der relative Winkel um.",
+      "fig": [
+        9,
+        11
+      ],
+      "prompts": [
+        "Wie hängen in einem symmetrischen Drehstromsystem die komplexen Effektivwerte der Sternspannungen bzw. der Außenleiterspannungen der drei Stränge untereinander zusammen? Gilt dies auch für unsymmetrische Drehstromsysteme (Zeigerdiagramm)?",
+        "Wie ist der Drehoperator a definiert und welche Eigenschaften besitzt er?"
+      ]
+    },
+    {
+      "n": 10,
+      "pages": "126–128",
+      "short": "Bei den Stromrichtungen des Skripts gilt I̲<sub>L1</sub> = I̲<sub>12</sub> − I̲<sub>31</sub>. Für die symmetrische Phasenfolge L1–L2–L3 ist I̲<sub>31</sub> = aI̲<sub>12</sub>. Damit gilt I̲<sub>L1</sub> = (1 − a)I̲<sub>12</sub> = √3 e<sup>−j30°</sup>I̲<sub>12</sub>. Der Außenleiterstrom hat den √3-fachen Betrag und eilt 30° nach.",
+      "why": "Am Außenpunkt L1 fließt der Außenleiterstrom in den Knoten. I̲<sub>12</sub> verlässt den Knoten und I̲<sub>31</sub> kommt aus Strang 31 hinzu. Damit liefert Kirchhoff die Differenz. Für L2 und L3 gilt die Beziehung zyklisch, also I̲<sub>L2</sub> = I̲<sub>23</sub> − I̲<sub>12</sub> und I̲<sub>L3</sub> = I̲<sub>31</sub> − I̲<sub>23</sub>. Ohne Symmetrie bleiben die Differenzen, aber Betrag und Winkel sind nicht mehr fest verknüpft.",
+      "applyTitle": "Zeiger richtig zuordnen",
+      "apply": "Wenn I̲<sub>12</sub> = 10 A ∠0° und I̲<sub>31</sub> = 10 A ∠120°, zeigt I̲<sub>L1</sub> von der Spitze von I̲<sub>31</sub> zur Spitze von I̲<sub>12</sub>. Das ergibt 17,32 A ∠−30°. Der Winkel von −30° bezieht sich auf den zugehörigen Strangstrom, nicht auf die Spannung.",
+      "fig": [
+        7,
+        10
+      ],
+      "prompts": [
+        "Wie hängen in einem symmetrischen Drehstromsystem bei einer Dreieckschaltung die komplexen Effektivwerte der Außenleiterströme mit den Strangströmen zusammen (Zeigerdiagramm)?"
+      ]
+    },
+    {
+      "n": 11,
+      "pages": "129–132",
+      "short": "Die komplexe Scheinleistung ist S̲ = P + jQ = 3U̲<sub>L1</sub>I̲<sub>L1</sub>*. Ihr Betrag ist S = √3 U<sub>12</sub>I<sub>L1</sub>. Mit φ = arg U̲<sub>L1</sub> − arg I̲<sub>L1</sub> gelten P = S cos φ, Q = S sin φ und λ = P/S = cos φ.",
+      "why": "<p>P in W ist der mittlere Energiefluss. Q in var erfasst die in Feldern periodisch aufgenommene und wieder abgegebene Energie der einzelnen Stränge und trägt zur Strombelastung bei. S in VA erfasst die Kombination aus Spannung und Strom, die für die Bemessung vieler Betriebsmittel wichtig ist. λ gibt den Anteil der Wirkleistung am Betrag der komplexen Scheinleistung an.</p><p>In jedem Strang mit Spannungsphase θ<sub>k</sub> gilt p<sub>k</sub>(t) = UI[cos φ + cos(2ωt + 2θ<sub>k</sub> − φ)]. Die drei zweiten Terme bei 2f summieren sich zu null, weil ihre Phasen um je 240° versetzt sind. Daher gilt p<sub>ges</sub>(t) = P. Q ist im stationären Zustand eine konstante Rechengröße und keine zwischen Quelle und Last pendelnde Gesamt-Momentanleistung. In den einzelnen Strängen bleibt der periodische Energieaustausch mit Speichern bestehen.</p>",
+      "applyTitle": "Mit einem 400-V-Netz rechnen",
+      "apply": "Bei I<sub>L1</sub> = 10 A und cos φ = 0,8 induktiv gilt S ≈ 6,93 kVA, P ≈ 5,54 kW und Q ≈ 4,16 kvar. Bei der komplexen Rechnung mit U̲<sub>12</sub> und I̲<sub>L1</sub> muss U̲<sub>12</sub> um 30° zurückgedreht werden. Du kannst stattdessen direkt die Sternspannung verwenden.",
+      "prompts": [
+        "Wie sind bei einem symmetrischen Drehstromsystem die komplexe Scheinleistung, die Wirkleistung, die Blindleistung sowie der Leistungsfaktor definiert?",
+        "Welche Bedeutung haben diese Größen?",
+        "Ist die Leistung im symmetrischen Drehstromsystem zeitlich konstant? Kann die Blindleistung dann als Pendelleistung zwischen Quelle und Last gedeutet werden?"
+      ]
+    },
+    {
+      "n": 12,
+      "pages": "131–132",
+      "short": "Der Wirkstrom I<sub>w</sub> ist die Komponente in Richtung der Referenzspannung, der Blindstrom I<sub>b</sub> die dazu um 90° versetzte Komponente. Im Verbraucherbezugssystem des Skripts gilt bezogen auf die Spannungsachse I̲′ = I cos φ − jI sin φ = I<sub>w</sub> − jI<sub>b</sub>. Damit P = 3U<sub>L1</sub>I<sub>w</sub> und Q = 3U<sub>L1</sub>I<sub>b</sub>.",
+      "why": "<p>Die Begriffe in Phase und um 90° versetzt brauchen eine Referenz. Man dreht den Strom um den negativen Winkel der zugehörigen Sternspannung. In dieser Darstellung ist ein induktiver Strom nacheilend und hat I<sub>b</sub> &gt; 0. Der negative Imaginärteil des Stromzeigers entspricht dem positiven Blindstrom nach Skriptkonvention. Bei kapazitiver Last gilt I<sub>b</sub> &lt; 0.</p><p>Die Leitung führt den Strombetrag I = √(I<sub>w</sub>² + I<sub>b</sub>²). Bei gleichem Wirkstrom erhöht zusätzlicher Blindstrom daher I²R-Verluste, Spannungsänderungen und die thermische Auslastung.</p>",
+      "applyTitle": "Ohmsch-induktive Last skizzieren",
+      "apply": "Zeichne U̲ nach rechts und I̲ unterhalb der Spannungsachse. Projiziere I̲ waagrecht auf die U-Achse und senkrecht nach unten auf die positive I<sub>b</sub>-Achse. Für I = 10 A und cos φ = 0,8 liegen 8 A in Wirk- und 6 A in Blindrichtung. Abb. 3.13 zeigt dieselbe Zerlegung für einen schräg liegenden Spannungszeiger.",
+      "fig": [
+        13
+      ],
+      "prompts": [
+        "Was versteht man unter dem Blindstrom und wie hängen Wirk- und Blindstrom mit der Wirk- bzw. Blindleistung zusammen?",
+        "Zeichnen Sie das Zeigerdiagramm für eine ohmsch-induktive Last und zerlegen Sie den Strom in Wirk- und Blindstrom.",
+        "Warum benötigt man zur Definition des Blindstroms einen Referenzspannungszeiger, und welches Vorzeichen hat der Blindstrom bei induktiver bzw. kapazitiver Last im Verbraucherbezugssystem?",
+        "Warum belastet ein Blindstrom die Leitungen, obwohl er keine Wirkleistung überträgt?"
+      ]
+    },
+    {
+      "n": 13,
+      "pages": "130–131",
+      "short": "Im Verbraucherbezugssystem (VBS) bedeutet P &gt; 0 Wirkleistungsaufnahme und P &lt; 0 Wirkleistungsabgabe. Q &gt; 0 steht für induktiven Blindleistungsbezug, Q &lt; 0 für kapazitive Blindleistungsabgabe. Im Erzeugerbezugssystem (EBS) kehren sich beide Vorzeichen um.",
+      "why": "<div class=\"table-wrap\"><table><thead><tr><th scope=\"col\">Verhalten</th><th scope=\"col\">VBS</th><th scope=\"col\">EBS</th></tr></thead><tbody><tr><th scope=\"row\">Rein ohmsche Last</th><td>P &gt; 0, Q = 0</td><td>P &lt; 0, Q = 0</td></tr><tr><th scope=\"row\">Quelle mit reiner Wirkleistungsabgabe</th><td>P &lt; 0, Q = 0</td><td>P &gt; 0, Q = 0</td></tr><tr><th scope=\"row\">Ideale Induktivität</th><td>P = 0, Q &gt; 0</td><td>P = 0, Q &lt; 0</td></tr><tr><th scope=\"row\">Ideale Kapazität</th><td>P = 0, Q &lt; 0</td><td>P = 0, Q &gt; 0</td></tr></tbody></table></div><p>Bei gemischtem Verhalten werden P und Q getrennt beurteilt. Eine Quelle kann Wirkleistung abgeben und gleichzeitig Blindleistung beziehen oder abgeben. Der Wechsel des Bezugssystems kehrt den Stromzählpfeil bei gleichem Spannungspfeil um. Deshalb wechselt S̲ = U̲I̲* als Ganzes das Vorzeichen.</p>",
+      "applyTitle": "Eine Quelle mit Blindleistungsbezug",
+      "apply": "Ein Generator liefert 100 kW Wirkleistung und bezieht 30 kvar induktive Blindleistung. Im VBS sind P = −100 kW und Q = +30 kvar. Im EBS sind P = +100 kW und Q = −30 kvar. Der physikalische Austausch bleibt gleich.",
+      "fig": [
+        12
+      ],
+      "prompts": [
+        "Welche Vorzeichen nehmen Wirk- und Blindleistung bei einer ohmschen, induktiven sowie kapazitiv wirkenden Quelle bzw. Last an? Welchen Einfluss hat dabei das verwendete Bezugssystem?"
+      ]
+    },
+    {
+      "n": 14,
+      "pages": "132–134",
+      "short": "Bei der Blindleistungskompensation liefern parallel geschaltete Kondensatoren kapazitive Blindleistung nahe einer induktiven Last. Der verbleibende Q-Bezug sinkt. Dadurch steigen Leistungsfaktor und typischerweise die Spannung am Verbraucher, während Netzstrom und Leitungsverluste sinken.",
+      "why": "<p>Für Wirkleistung P bleibt bei einer Verbesserung von φ<sub>alt</sub> auf φ<sub>neu</sub> ein erforderlicher kapazitiver Betrag |Q<sub>C</sub>| = P(tan φ<sub>alt</sub> − tan φ<sub>neu</sub>). Jeder Kondensator liefert den Betrag ωCU<sub>Str</sub>². Die drei Kondensatoren zusammen liefern 3ωCU<sub>Str</sub>².</p><p>Am gleichen Netz gilt U<sub>Str,Y</sub> = U<sub>n</sub>/√3 und U<sub>Str,Δ</sub> = U<sub>n</sub>. Für gleiche gesamte Kompensation folgt C<sub>Y</sub> = 3C<sub>Δ</sub> je Kondensator. Dafür muss jeder Dreieckkondensator für die um √3 höhere Strangspannung ausgelegt sein. Eine zu große Kondensatorbank kann die Last netto kapazitiv machen.</p>",
+      "applyTitle": "Beispiel mit 400 V und 50 Hz",
+      "apply": "Eine symmetrische 100-kW-Last soll von cos φ = 0,8 auf 0,95 induktiv kompensiert werden. Aus tan φ ≈ 0,75 bzw. 0,329 folgen rund 42,1 kvar. Das ergibt pro Zweig etwa 279 µF bei 400 V im Dreieck oder 838 µF bei rund 231 V im Stern. Die Spannungen sind die idealen Betriebswerte, auf deren Basis die Bemessung gewählt wird.",
+      "fig": [
+        14
+      ],
+      "prompts": [
+        "Was ist eine Blindleistungskompensation und warum wird sie angewandt?",
+        "Wie unterscheiden sich Kompensation in Stern- und in Dreieckschaltung hinsichtlich der benötigten Kapazität und der Bemessungsspannung der Kondensatoren?"
+      ]
+    },
+    {
+      "n": 15,
+      "pages": "134–136",
+      "short": "Die Stern-Dreieck-Transformation ersetzt ein dreipoliges Impedanznetz durch ein anderes mit denselben Beziehungen zwischen Klemmenspannungen und Klemmenströmen. Der Sternpunkt des umgerechneten Dreipols bleibt intern.",
+      "why": "<p>Für die <strong>Umwandlung vom Dreieck zum Stern</strong> bleibt Klemme 3 offen. Durch Vergleich der Eingangsimpedanzen zwischen 1 und 2 erhältst du Z<sub>1</sub> + Z<sub>2</sub> = Z<sub>12</sub> ∥ (Z<sub>23</sub> + Z<sub>31</sub>). Die zyklischen Fälle ergeben drei Gleichungen. Auflösen liefert Z<sub>1</sub> = Z<sub>12</sub>Z<sub>31</sub>/(Z<sub>12</sub> + Z<sub>23</sub> + Z<sub>31</sub>) und analog Z<sub>2</sub>, Z<sub>3</sub>.</p><p>Für die <strong>Umwandlung vom Stern zum Dreieck</strong> werden Klemmen 2 und 3 zusammengeschlossen. Verglichen wird die vom Anschluss 1 gesehene Admittanz. Im Stern ist sie Y<sub>1</sub>(Y<sub>2</sub> + Y<sub>3</sub>)/(Y<sub>1</sub> + Y<sub>2</sub> + Y<sub>3</sub>), im Dreieck Y<sub>12</sub> + Y<sub>31</sub>. Aus den drei zyklischen Gleichungen folgt Y<sub>12</sub> = Y<sub>1</sub>Y<sub>2</sub>/(Y<sub>1</sub> + Y<sub>2</sub> + Y<sub>3</sub>) und analog für die anderen Äste.</p>",
+      "applyTitle": "Formeln am Schaltbild prüfen",
+      "apply": "Der Sternzweig an Klemme 1 nutzt im Zähler die beiden Dreieckzweige, die an Klemme 1 liegen. Der Dreieckzweig 12 nutzt im Admittanzzähler die beiden Sternzweige an 1 und 2. In beiden Fällen enthält der Nenner alle drei Zweige der Ausgangsschaltung.",
+      "fig": [
+        16,
+        17
+      ],
+      "prompts": [
+        "Was ist eine Stern-Dreieck-Transformation und auf welche Art können Sie die dazugehörigen Impedanz- bzw. Admittanzbeziehungen herleiten?"
+      ]
+    },
+    {
+      "n": 16,
+      "pages": "135–140",
+      "short": "Für äquivalente symmetrische Dreipole gilt Z<sub>Δ</sub> = 3Z<sub>Y</sub>. Schaltet man dagegen dieselben drei Impedanzen Z am selben Netz um, erzielt das Dreieck die dreifache komplexe Leistung des Sterns. Beim Stern-Dreieck-Anlauf sinken der anfängliche Netzstrom und näherungsweise das Anzugsmoment auf ein Drittel des Direktanlaufs im Dreieck.",
+      "why": "<p>Bei offenem dritten Anschluss sieht man im Stern 2Z<sub>Y</sub> und im Dreieck Z<sub>Δ</sub> ∥ 2Z<sub>Δ</sub> = 2Z<sub>Δ</sub>/3. Gleichsetzen ergibt Z<sub>Δ</sub> = 3Z<sub>Y</sub>. Bei identischen Einzelimpedanzen an derselben Netzspannung gilt dagegen U<sub>Str,Y</sub> = U<sub>n</sub>/√3 und U<sub>Str,Δ</sub> = U<sub>n</sub>. Mit S̲ = 3U<sub>Str</sub>²/Z* folgt S̲<sub>Δ</sub> = 3S̲<sub>Y</sub>. P und Q skalieren entsprechend.</p><p>Beim Motor liegt im Stern weniger Spannung je Wicklung an. Der Außenleiterstrom ist dort der Strangstrom. Im Dreieck ist er √3-mal so groß wie der Strangstrom. Zusammen ergibt das I<sub>A,Y</sub> = I<sub>A,Δ</sub>/3 bei gleichem angenähertem Anlaufimpedanzbetrag. Das Anzugsmoment ist näherungsweise proportional zum Quadrat der Wicklungsspannung.</p>",
+      "applyTitle": "Was das beim Anfahren bedeutet",
+      "apply": "Der Motor startet in Stern und wechselt für den Nennbetrieb in Dreieck. Das eignet sich etwa für Lüfter und Kreiselpumpen mit geringem Lastmoment beim Anfahren. Ein Motor muss für den Dreieckbetrieb an der vorhandenen Netzspannung ausgelegt sein. Bei hohem Anlaufmoment kann der Sternbetrieb zu wenig Drehmoment liefern.",
+      "fig": [
+        18,
+        19
+      ],
+      "prompts": [
+        "Leiten Sie die Impedanzbeziehungen der Stern-Dreieck-Transformation für eine symmetrische Last her. Wie verhalten sich die Leistungen, wenn eine idente Last einmal in Stern und einmal in Dreieck an ein symmetrisches Drehstromsystem geschaltet wird?",
+        "Wie wird dies beim Anlauf von Motoren genutzt, und welcher Nachteil ist damit verbunden?"
+      ]
+    },
+    {
+      "n": 17,
+      "pages": "140–144",
+      "short": "Die einsträngige Ersatzschaltung bildet einen Bezugsstrang eines symmetrischen Drehstromsystems ab. Bei symmetrischer Speisung und symmetrischem Aufbau lässt sich aus diesem Strang das Verhalten aller drei Stränge bestimmen. Die Drehstromleistung ist dreimal die Leistung der Ersatzschaltung.",
+      "why": "Ein symmetrischer Aufbau hat gleiche Eigenimpedanzen und gleiche Koppelimpedanzen je Strang. Auch Queradmittanzen zwischen Leitern bzw. zu Erde oder Sternpunkt müssen symmetrisch sein. Aus der Rechnung für L1 erhältst du L2 und L3 bei der Phasenfolge des Skripts durch Multiplikation mit a² und a. Die Leistungsprodukte sind in allen Strängen gleich, weil sich in U̲I̲* die gemeinsamen Phasendrehungen aufheben.",
+      "applyTitle": "Welche Größen in die Ersatzschaltung gehören",
+      "apply": "Bei U<sub>n</sub> = 400 V setzt du für den Bezugsstrang rund 231 V ein. Für I̲<sub>L1</sub> = 10 A ∠−30° bei U̲<sub>L1</sub> als Referenz ergibt sich S̲<sub>E1</sub> ≈ (2,00 + j1,15) kVA. Das Gesamtsystem hat etwa (6,00 + j3,46) kVA. Eine asymmetrische Last oder ein einpoliger Fehler erfordert eine Rechnung, die die fehlende Symmetrie erfasst.",
+      "fig": [
+        20
+      ],
+      "prompts": [
+        "Was ist eine einsträngige Ersatzschaltung und wozu wird sie verwendet?",
+        "Welche Voraussetzungen müssen dafür erfüllt sein?",
+        "Welcher Zusammenhang besteht zwischen der Leistung im einsträngigen Ersatzschaltbild und der Drehstromleistung?"
+      ]
+    },
+    {
+      "n": 18,
+      "pages": "140–143",
+      "short": "Die symmetrische Längsimpedanz wird zu Z<sub>b</sub> = Z<sub>s</sub> − Z<sub>g</sub>, die Queradmittanz zu Y<sub>b</sub> = Y<sub>E</sub> + 3Y<sub>k</sub>. Eine symmetrische Sternlast hat Z<sub>b</sub> = Z, eine symmetrische Dreiecklast Y<sub>b</sub> = 3Y bzw. die äquivalente Sternimpedanz Z<sub>Δ</sub>/3.",
+      "why": "<ul><li>Für die <strong>Längsimpedanz</strong> gilt ΔU̲<sub>L1</sub> = Z<sub>s</sub>I̲<sub>L1</sub> + Z<sub>g</sub>(I̲<sub>L2</sub> + I̲<sub>L3</sub>). Mit I̲<sub>L2</sub> + I̲<sub>L3</sub> = −I̲<sub>L1</sub> ergibt sich Z<sub>s</sub> − Z<sub>g</sub>. Z<sub>g</sub> ist die gegenseitige Kopplung.</li><li>Für die <strong>Queradmittanz</strong> gilt ΔI̲<sub>L1</sub> = Y<sub>E</sub>U̲<sub>L1</sub> + Y<sub>k</sub>[(U̲<sub>L1</sub> − U̲<sub>L2</sub>) + (U̲<sub>L1</sub> − U̲<sub>L3</sub>)]. Da die Spannungszeiger sich zu null summieren, steht in der Klammer 3U̲<sub>L1</sub>.</li><li>Im <strong>Stern</strong> ist der Spannungsabfall am realen Sternpunktleiter gleich Z<sub>N</sub> (I̲<sub>L1</sub> + I̲<sub>L2</sub> + I̲<sub>L3</sub>) = 0. Deshalb bleibt U̲<sub>L1</sub> = ZI̲<sub>L1</sub>.</li><li>Im <strong>Dreieck</strong> fließt in den Knoten L1 der Strom I̲<sub>L1</sub> = Y(U̲<sub>L1</sub> − U̲<sub>L2</sub>) − Y(U̲<sub>L3</sub> − U̲<sub>L1</sub>) = 3YU̲<sub>L1</sub>.</li></ul>",
+      "applyTitle": "Was der Rückweg E1 im Ersatzbild bedeutet",
+      "apply": "E1 schließt den einzelnen Ersatzstromkreis, daher führt er dort den Strom des betrachteten Strangs. Der reale Sternpunktleiter E führt nur die Summe aller drei Ströme. Bei Symmetrie ist diese Summe null. Darum erhält E1 in der Ersatzschaltung keine reale Sternpunktleiterimpedanz Z<sub>N</sub>.",
+      "fig": [
+        20,
+        21,
+        22,
+        23
+      ],
+      "prompts": [
+        "Leiten Sie die einsträngige Ersatzschaltung einer symmetrischen Längsimpedanz, Querimpedanz, Sternschaltung und Dreieckschaltung her.",
+        "Welchen Einfluss haben die Kopplungen zwischen den Strängen auf die Betriebsimpedanz bzw. Betriebsadmittanz?",
+        "Warum geht die Impedanz des Sternpunktleiters nicht in die einsträngige Ersatzschaltung ein, obwohl im Ersatzstrang E1 der volle Strom fließt?"
+      ]
+    },
+    {
+      "n": 19,
+      "pages": "124–127, 145–146",
+      "short": "Im symmetrischen System bilden die drei Spannungen und die drei Ströme jeweils gleich große Zeiger mit 120° Abstand. Bei Unsymmetrie weicht mindestens eines dieser Zeigersysteme davon ab. Stets gilt U̲<sub>12</sub> + U̲<sub>23</sub> + U̲<sub>31</sub> = 0.",
+      "why": "Auch bei unsymmetrischen Beträgen schließen sich die Außenleiterspannungen zu einem Dreieck. Die Summe verschwindet, weil jede Knotenspannung beim Umlauf einmal positiv und einmal negativ vorkommt. Die Summe der positiven Effektivwertbeträge ist im Allgemeinen ungleich null.",
+      "applyTitle": "Typische Ursachen",
+      "apply": "Ungleiche Strangimpedanzen, einphasige Verbraucher, Kurzschlüsse zwischen Außenleitern oder gegen Erde sowie unterbrochene Leiter können Unsymmetrie verursachen. Ein steifes Netz kann fast symmetrische Spannungen behalten, obwohl ein einphasiger Verbraucher stark unsymmetrische Ströme zieht.",
+      "fig": [
+        24
+      ],
+      "prompts": [
+        "Wodurch unterscheidet sich ein symmetrisches von einem unsymmetrischen Drehstromsystem? Welche Bedingung für die Außenleiterspannungen muss bei beiden Systemen erfüllt sein?",
+        "Nennen Sie typische Fälle, in denen ein Drehstromsystem unsymmetrisch wird."
+      ]
+    },
+    {
+      "n": 20,
+      "pages": "146–148",
+      "short": "Aus den Sternspannungen folgen U̲<sub>12</sub> = U̲<sub>L1</sub> − U̲<sub>L2</sub>, U̲<sub>23</sub> = U̲<sub>L2</sub> − U̲<sub>L3</sub> und U̲<sub>31</sub> = U̲<sub>L3</sub> − U̲<sub>L1</sub>. In der Gegenrichtung wird zusätzlich die Nullspannung U̲<sub>0</sub> = (U̲<sub>L1</sub> + U̲<sub>L2</sub> + U̲<sub>L3</sub>)/3 benötigt.",
+      "why": "<p>Die Umkehrung ergibt U̲<sub>L1</sub> = U̲<sub>0</sub> + (U̲<sub>12</sub> − U̲<sub>31</sub>)/3, U̲<sub>L2</sub> = U̲<sub>0</sub> + (U̲<sub>23</sub> − U̲<sub>12</sub>)/3 und U̲<sub>L3</sub> = U̲<sub>0</sub> + (U̲<sub>31</sub> − U̲<sub>23</sub>)/3. U̲<sub>0</sub> ist der gemeinsame Anteil aller drei Zeiger gegenüber ihrem Bezugspunkt. Wenn du zu jedem Sternzeiger dieselbe Spannung addierst, bleibt jede Außenleiterdifferenz unverändert.</p><p>Die Differenzen sind komplex zu bilden. Reelle Effektivwertbeträge enthalten keine Phaseninformation. Bilde daher erst die komplexe Differenz und dann ihren Betrag U<sub>12</sub> = |U̲<sub>L1</sub> − U̲<sub>L2</sub>|.</p>",
+      "applyTitle": "Beträge und Bezugspunkt auseinanderhalten",
+      "apply": "Bei zwei Sternspannungen mit je 230 V und 120° Abstand ergibt die Zeigerdifferenz rund 398 V. Die Differenz der reellen Effektivwerte wäre 0 V. Im Zeigerdiagramm kannst du den Bezugspunkt für alle drei Sternspannungen gemeinsam verschieben. Das äußere Spannungsdreieck bleibt dabei gleich.",
+      "fig": [
+        26
+      ],
+      "prompts": [
+        "Welche Beziehungen bestehen bei einem unsymmetrischen Drehstromsystem zwischen den komplexen Effektivwerten der Sternspannungen und den Außenleiterspannungen? Gelten diese Beziehungen auch für die reellen Effektivwerte? Was bedeutet in diesem Zusammenhang „Nullspannung“?"
+      ]
+    },
+    {
+      "n": 21,
+      "pages": "146–150",
+      "short": "Ohne Sternpunktleiter ist der Laststernpunkt frei. Bei einer unsymmetrischen Sternlast verschiebt sich sein Potential so, dass die Summe der Außenleiterströme null bleibt. Diese Sternpunktverschiebung kann zu drei unterschiedlich großen Lastspannungen führen, selbst bei symmetrischen Quellspannungen.",
+      "why": "<p>Für passive Zweige mit Y<sub>k</sub> = 1/Z<sub>k</sub> gilt I̲<sub>Lk</sub> = Y<sub>k</sub>(U̲<sub>Lk</sub> − U̲<sub>N</sub>). Hier sind U̲<sub>Lk</sub> die Netzsternspannungen und U̲<sub>N</sub> die Laststernpunktspannung gegen denselben Bezugspunkt. Setze ΣI̲<sub>Lk</sub> = 0. Dann folgt U̲<sub>N</sub> = (ΣY<sub>k</sub>U̲<sub>Lk</sub>)/(ΣY<sub>k</sub>). Setze das Ergebnis in die drei Strangstromgleichungen ein.</p><p>Ein idealer Neutralleiter hält den Laststernpunkt auf dem Netzsternpunkt. Er führt den Summenstrom I̲<sub>N</sub> = ΣI̲<sub>Lk</sub>, sofern diese Zeigersumme ungleich null ist. Bei endlicher Neutralleiterimpedanz kommt deren Admittanz in den Nenner der Sternpunktgleichung hinzu. Es kann deshalb auch bei intakter Verbindung eine kleine Verschiebung auftreten.</p>",
+      "applyTitle": "Was ein unterbrochener Neutralleiter bewirkt",
+      "apply": "Bei Unterbrechung wird aus der Vierleiterschaltung eine Sternlast mit freiem Sternpunkt. Manche einphasigen Geräte erhalten Unterspannung, andere gefährliche Überspannung. Im Skriptbeispiel verschieben sich die drei zuvor bei 230 V liegenden Verbraucherspannungen auf rund 135 V, 264 V und 340 V. Der 100-W-Verbraucher an 340 V nimmt dabei mehr als das Doppelte seiner Bemessungsleistung auf.",
+      "fig": [
+        25,
+        26,
+        27
+      ],
+      "prompts": [
+        "Was passiert bei einer unsymmetrischen Sternschaltung am Dreileiternetz mit dem Sternpunkt der Last?",
+        "Wie werden die Strangströme berechnet?",
+        "Was ändert sich, wenn ein Sternpunktleiter angeschlossen ist, und wann fließt in diesem ein Strom?",
+        "Welche Folgen hat eine Unterbrechung des Neutralleiters im Vierleiternetz für die angeschlossenen einsträngigen Verbraucher?"
+      ]
+    },
+    {
+      "n": 22,
+      "pages": "150–152",
+      "short": "Mit den Stromrichtungen des Skripts gilt I̲<sub>L1</sub> = I̲<sub>12</sub> − I̲<sub>31</sub>, I̲<sub>L2</sub> = I̲<sub>23</sub> − I̲<sub>12</sub> und I̲<sub>L3</sub> = I̲<sub>31</sub> − I̲<sub>23</sub>. Ihre Summe ist null. Die Strangströme sind aus den Außenleiterströmen erst zusammen mit dem Nullstrom eindeutig bestimmbar.",
+      "why": "Der Nullstrom I̲<sub>0</sub> = (I̲<sub>12</sub> + I̲<sub>23</sub> + I̲<sub>31</sub>)/3 ist der gemeinsame Anteil der drei im Dreieck umlaufend orientierten Ströme. Die Umkehrung lautet I̲<sub>12</sub> = I̲<sub>0</sub> + (I̲<sub>L1</sub> − I̲<sub>L2</sub>)/3, I̲<sub>23</sub> = I̲<sub>0</sub> + (I̲<sub>L2</sub> − I̲<sub>L3</sub>)/3 und I̲<sub>31</sub> = I̲<sub>0</sub> + (I̲<sub>L3</sub> − I̲<sub>L1</sub>)/3. In den Differenzen am Außenleiteranschluss hebt sich der gemeinsame Anteil auf.",
+      "applyTitle": "Den Kreisstrom am Knoten erkennen",
+      "apply": "Wären alle drei Umlaufströme gleich 2 A ∠0°, ergäbe sich an jeder Außenklemme 2 A − 2 A = 0 A. Ein solcher gemeinsamer Stromanteil kann etwa in einer Transformatordreieckswicklung zirkulieren, ohne direkt in den Außenleiterströmen erkennbar zu sein.",
+      "fig": [
+        28
+      ],
+      "prompts": [
+        "Welche Beziehungen bestehen in einem unsymmetrischen Drehstromsystem bei einer Dreieckschaltung zwischen den komplexen Effektivwerten der Außenleiterströme und der Strangströme? Was bedeutet in diesem Zusammenhang „Nullstrom“?"
+      ]
+    },
+    {
+      "n": 23,
+      "pages": "153–155, 159–161",
+      "short": "Die Summe der komplexen Strangleistungen ergibt S̲ = ΣU̲<sub>Str,k</sub>I̲<sub>Str,k</sub>*. Dann sind P = Re(S̲), Q = Im(S̲), S = |S̲| und nach Skript λ = P/S. Bei unsymmetrischer Last gibt es im Allgemeinen keinen gemeinsamen Strangwinkel φ für λ = cos φ.",
+      "why": "<p><strong>Mit Sternpunktleiter</strong> addierst du für die Leistung am Anschluss die drei Produkte der Spannungen gegen den dortigen Neutralleiter mit den konjugierten Außenleiterströmen. Verwende bei einer Dreiecklast entsprechend die Außenleiterspannung und den Strom des jeweiligen Dreieckstrangs. Der Betrag S wird erst nach der komplexen Addition gebildet. P und Q dürfen vorzeichenrichtig getrennt addiert werden. Die Gesamt-Momentanleistung kann bei Unsymmetrie pulsieren.</p><p><strong>Ohne Sternpunktleiter</strong> gilt I̲<sub>L3</sub> = −I̲<sub>L1</sub> − I̲<sub>L2</sub>. Einsetzen in die Summe ergibt S̲ = U̲<sub>13</sub>I̲<sub>L1</sub>* + U̲<sub>23</sub>I̲<sub>L2</sub>*. Das funktioniert auch bei unsymmetrischen Spannungen und Strömen. Bei einem stromführenden Neutralleiter entfällt diese Vereinfachung.</p>",
+      "applyTitle": "Aronschaltung skizzieren und auswerten",
+      "apply": "Wattmeter 1 misst I<sub>L1</sub> und U<sub>13</sub>, Wattmeter 2 misst I<sub>L2</sub> und U<sub>23</sub>. L3 ist der gemeinsame Spannungsbezug. Die algebraische Summe der Anzeigen ergibt P = P<sub>1</sub> + P<sub>2</sub>. Eine negative Anzeige geht mit ihrem Vorzeichen ein. Zwei gewöhnliche Wattmeter liefern so P. Für Q brauchst du die komplexen Messwerte oder eine passende Blindleistungsmessung. Die einfache Formel Q = √3(P<sub>1</sub> − P<sub>2</sub>) mit der Orientierung des Skripts setzt Symmetrie voraus.",
+      "fig": [
+        30
+      ],
+      "prompts": [
+        "Wie berechnet sich in einem unsymmetrischen Drehstromsystem mit und ohne Sternpunktleiter die komplexe Scheinleistung, die Wirkleistung, die Blindleistung sowie der Leistungsfaktor? Kann der Leistungsfaktor als „cos φ“ interpretiert werden?",
+        "Wie kann die Wirkleistung in einem Dreileiternetz mit nur zwei Wattmetern gemessen werden?"
+      ]
+    }
+  ]
+}

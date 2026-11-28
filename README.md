@@ -1,6 +1,6 @@
 # GEE Lernskript
 
-Kapitelweise Prüfungsvorbereitung für Grundlagen der Elektrischen Energiesysteme (432.000). Kapitel 1 und 2 beantworten alle 52 Kontrollfragen aus den Abschnitten 1.4 und 2.6.
+Kapitelweise Prüfungsvorbereitung für Grundlagen der Elektrischen Energiesysteme (432.000). Kapitel 1 bis 3 beantworten alle 75 Kontrollfragen aus den Abschnitten 1.4, 2.6 und 3.7.
 
 Öffne `index.html` im Browser. Die Seiten funktionieren lokal und auf einem statischen Webserver. Der Lernfortschritt wird pro Kapitel im jeweiligen Browser gespeichert, sofern der Browser dies zulässt.
 

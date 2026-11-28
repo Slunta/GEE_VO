@@ -4,6 +4,10 @@ Kapitelweise Prüfungsvorbereitung für Grundlagen der Elektrischen Energiesyste
 
 Öffne `index.html` im Browser. Die Seiten funktionieren lokal und auf einem statischen Webserver. Der Lernfortschritt wird pro Kapitel im jeweiligen Browser gespeichert, sofern der Browser dies zulässt.
 
+## Mobile App
+
+Die native App verwendet dieselben Lerninhalte und funktioniert offline. Die Android-APK findest du unter [Releases](https://github.com/Slunta/GEE_VO/releases). Das [App-Verzeichnis](mobile/) enthält auch das Xcode-Projekt und die Build-Anleitung.
+
 ## Inhalte bearbeiten
 
 1. Bearbeite `inhalte/kapitel-01.json`. Weitere Kapitel erhalten eine eigene JSON-Datei nach demselben Aufbau. Die Fragen stehen in der Reihenfolge des Skripts.

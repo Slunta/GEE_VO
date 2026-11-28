@@ -1,0 +1,20 @@
+{
+  "name": "gee-vo-mobile",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "web": "python3 prepare_web.py",
+    "sync": "npm run web && cap sync",
+    "sync:android": "npm run web && cap sync android",
+    "sync:ios": "npm run web && cap sync ios"
+  },
+  "engines": { "node": ">=22" },
+  "dependencies": {
+    "@capacitor/android": "8.6.3",
+    "@capacitor/core": "8.6.3",
+    "@capacitor/ios": "8.6.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "8.6.3"
+  }
+}

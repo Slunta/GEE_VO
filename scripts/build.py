@@ -7,7 +7,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 def page(title, description, prefix, content, kind):
-    return f"""<!doctype html>
+    markup = f"""<!doctype html>
 <html lang="de">
 <head>
 <meta charset="utf-8">
@@ -28,6 +28,7 @@ def page(title, description, prefix, content, kind):
 </body>
 </html>
 """
+    return "\n".join(line.rstrip() for line in markup.splitlines()) + "\n"
 
 
 def home(chapters):

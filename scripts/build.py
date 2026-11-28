@@ -43,7 +43,9 @@ def home(chapters):
         </a>""")
     return page("Prüfungsvorbereitung", "Kontrollfragen mit Erklärungen zur Vorlesung 432.000.", "", f"""
 <main id="inhalt">
-  <section class="hero home-hero"><div class="shell">
+  <section class="hero home-hero">
+    <img class="home-hero-photo" src="assets/stromlandschaft.webp" width="1856" height="1341" fetchpriority="high" alt="Solarmodule, Windräder und ein Hochspannungsmast im Abendlicht">
+    <div class="shell home-hero-content">
     <p class="eyebrow">Vorlesung 432.000</p>
     <h1>Grundlagen der<br>Elektrischen Energiesysteme</h1>
     <p>Bearbeite die Kontrollfragen kapitelweise. Formuliere zuerst deine eigene Antwort und prüfe sie dann mit der Erklärung und den Beispielen.</p>
@@ -56,22 +58,25 @@ def home(chapters):
 </main>""", "home")
 
 
-def render_figure(ch, number):
+def render_figure(ch, number, *, hero=False):
     num = f'{ch["number"]}.{number}'
     page_num, caption = ch["figures"][str(number)]
     path = f'../assets/{ch["slug"]}/abb-{ch["number"]}-{number}.webp'
     assert (ROOT / ch["slug"] / path).is_file(), path
     label = f"Abb. {num} · {caption} · Skript S. {page_num}"
-    return f"""<figure>
+    figure_class = ' class="hero-figure"' if hero else ""
+    loading = 'fetchpriority="high"' if hero else 'loading="lazy"'
+    hint = "" if hero else ' <span class="zoom-hint">· Zum Vergrößern öffnen</span>'
+    return f"""<figure{figure_class}>
   <a class="figure-link" href="{path}" target="_blank" rel="noopener" aria-label="{escape(f'Abb. {num} in voller Größe öffnen')}">
-    <img src="{path}" loading="lazy" alt="{escape(caption)}">
+    <img src="{path}" {loading} alt="{escape(caption)}">
   </a>
-  <figcaption>{escape(label)} <span class="zoom-hint">· Zum Vergrößern öffnen</span></figcaption>
+  <figcaption>{escape(label)}{hint}</figcaption>
 </figure>"""
 
 
 def block(text):
-    return text if text.startswith(("<ul>", "<ol>", '<div class="table-wrap">')) else f"<p>{text}</p>"
+    return text if text.startswith(("<p>", "<ul>", "<ol>", '<div class="table-wrap">')) else f"<p>{text}</p>"
 
 
 def question(ch, q):
@@ -112,12 +117,19 @@ def chapter(ch):
         nav.append(f'<a href="#{section_id}"><span>{heading}</span><span class="topic-range">{span}</span></a>')
         cards = "".join(question(ch, q) for q in questions[start-1:end-1])
         sections_html.append(f'<section class="topic" id="{section_id}"><h2>{heading}</h2>{cards}</section>')
+    hero_number = ch.get("heroFigure")
+    hero_figure = render_figure(ch, hero_number, hero=True) if hero_number is not None else ""
+    hero_class = " hero-with-figure" if hero_figure else ""
+    search_example = escape(ch.get("searchExample", "z. B. Kolben, Wirkungsgrad, 23"))
     return page(ch["title"], ch["summary"], "../", f"""
 <main id="inhalt" data-chapter="{slug}">
-  <section class="hero"><div class="shell">
-    <p class="eyebrow">Kapitel {num:02d} <span aria-hidden="true">/</span> {len(questions)} Kontrollfragen</p>
-    <h1>{title}</h1>
-    <p>{escape(ch["summary"])}</p>
+  <section class="hero{hero_class}"><div class="shell chapter-hero-layout">
+    <div>
+      <p class="eyebrow">Kapitel {num:02d} <span aria-hidden="true">/</span> {len(questions)} Kontrollfragen</p>
+      <h1>{title}</h1>
+      <p>{escape(ch["summary"])}</p>
+    </div>
+    {hero_figure}
   </div></section>
   <div class="shell study-layout">
     <aside class="sidebar">
@@ -134,7 +146,7 @@ def chapter(ch):
     <div class="study">
       <div class="controls" hidden>
         <label class="search-label" for="search">Kontrollfragen durchsuchen</label>
-        <input id="search" type="search" placeholder="z. B. Kolben, Wirkungsgrad, 23" autocomplete="off">
+        <input id="search" type="search" placeholder="{search_example}" autocomplete="off">
         <div class="control-row">
           <label class="filter"><input type="checkbox" id="remaining"> Nur unmarkierte Fragen</label>
           <button type="button" id="random">Zufallsfrage</button>

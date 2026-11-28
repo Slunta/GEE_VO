@@ -1,0 +1,357 @@
+{
+  "slug": "kapitel-02",
+  "number": 2,
+  "title": "Elektrische Energieversorgung",
+  "summary": "Netzlast verstehen, Spannungsebenen und Netzformen unterscheiden sowie Wirk- und Blindleistung im Netz erklären.",
+  "source": "Robert Schürhuber, Grundlagen der Elektrischen Energiesysteme (432.000), Fassung vom 12.11.2026",
+  "questionPages": "113–115",
+  "heroFigure": 4,
+  "searchExample": "z. B. Residuallast, Ringnetz, 17",
+  "sections": [
+    [
+      1,
+      "Allgemeines"
+    ],
+    [
+      4,
+      "Netzbetrieb"
+    ],
+    [
+      7,
+      "Spannungsebenen und Netzebenen"
+    ],
+    [
+      11,
+      "Netztopologien"
+    ],
+    [
+      16,
+      "Netzregelung"
+    ]
+  ],
+  "figures": {
+    "1": [
+      78,
+      "Turbine und Generator, Freileitung, Schaltanlage und Transformator"
+    ],
+    "2": [
+      80,
+      "Typische österreichische Netzlast im Sommer und Winter, werktags und am Wochenende"
+    ],
+    "3": [
+      82,
+      "Erzeugungsmix an einem Sommertag und an zwei Wintertagen mit unterschiedlichem Windangebot"
+    ],
+    "4": [
+      85,
+      "Die sieben österreichischen Netzebenen vom Übertragungsnetz bis zum Ortsnetz"
+    ],
+    "5": [
+      89,
+      "Strahlennetz mit getrennten Abgängen an einer Sammelschiene"
+    ],
+    "6": [
+      91,
+      "Offen betriebenes Mittelspannungs-Ringnetz mit Trennstelle"
+    ],
+    "7": [
+      91,
+      "Anschluss einer Ortsnetzstation an die Mittelspannungs-Ringleitung"
+    ],
+    "8": [
+      92,
+      "Vermaschtes 110-kV-Netz mit mehreren Leitungswegen zwischen Sammelschienen"
+    ],
+    "13": [
+      98,
+      "Vermaschtes 110-kV-Verteilernetz der Steiermark"
+    ],
+    "14": [
+      98,
+      "Österreichisches 220- und 380-kV-Übertragungsnetz mit Kuppelstellen"
+    ],
+    "15": [
+      100,
+      "Europäische Synchrongebiete im Verbundnetzplan des Skripts"
+    ],
+    "16": [
+      103,
+      "Generator und Netz als Spannungsquellen mit Serienreaktanz und Teilströmen nach Superposition"
+    ]
+  },
+  "questions": [
+    {
+      "n": 1,
+      "pages": "77–78",
+      "short": "Elektrische Energie lässt sich aus vielen Primärenergieträgern gewinnen, effizient übertragen und in viele Nutzenergieformen wandeln. Sie ist gut mess- und regelbar. Im Maßstab eines Stromnetzes lässt sie sich nur in sehr kleinen Mengen direkt als elektrische Feldenergie speichern.",
+      "why": "<p>Deshalb müssen Einspeisung und Entnahme einschließlich Verlusten fast augenblicklich ausgeglichen sein. Die Jahresenergie in kWh sagt wenig über die höchste gleichzeitige Leistung in kW aus. Auf diese Leistung und auf die notwendigen Reserven für Ausfälle werden Leitungen und Transformatoren ausgelegt. Für die zeitliche Verschiebung wird Strom in andere Energieformen umgewandelt.</p><p>Große Speicherseen können potentielle Energie über Monate halten, sind aber durch Standort, Zufluss und Volumen begrenzt. Wasserstoff oder Methan können als chemische Speicher große saisonale Mengen aufnehmen. Elektrolyse, gegebenenfalls Methanisierung, Verdichtung, Lagerung und Rückverstromung brauchen Anlagen und verursachen Verluste. Batterien reagieren schnell, wären für die nötigen saisonalen Energiemengen aber meist zu teuer.</p>",
+      "applyTitle": "Leistung und Speicherinhalt getrennt rechnen",
+      "apply": "Ein durchgehendes Defizit von 1 GW über 30 Tage erfordert 1 · 30 · 24 = 720 GWh nutzbare Speicherenergie und mindestens 1 GW Ausspeicherleistung. Bei 40 % Zyklenwirkungsgrad müssen zuvor 720/0,4 = 1,8 TWh eingespeichert werden. So steigen Kapazitätsbedarf und Erzeugungsbedarf zugleich.",
+      "prompts": [
+        "Welche Vor- und Nachteile besitzt elektrische Energie gegenüber anderen Energieformen bei der Energieversorgung?",
+        "Welche Konsequenzen hat die fehlende direkte Speicherbarkeit für den Netzbetrieb und die Dimensionierung der Betriebsmittel?",
+        "Welche Möglichkeiten gibt es, Energie für einen saisonalen Ausgleich zu speichern, und warum ist das problematisch?"
+      ]
+    },
+    {
+      "n": 2,
+      "pages": "78–79, 99",
+      "short": "Erzeuger, Leitungen, Transformatoren und Schaltanlagen sind die Hauptkomponenten. Verbraucher bilden die Last. Messung, Schutz, Kommunikation und Leittechnik verbinden die Komponenten im Betrieb. Regelungstechnisch grenzt man ein Wechselstromsystem durch seinen synchronen Bereich ab.",
+      "why": "<ul><li><strong>Erzeuger:</strong> Generatoren wandeln mechanische Energie in Strom. PV-Module mit Wechselrichtern speisen aus Sonnenenergie ein.</li><li><strong>Leitungen:</strong> Freileitungen und Kabel übertragen Leistung und verteilen sie zu Verbrauchern.</li><li><strong>Transformatoren:</strong> Sie koppeln verschiedene Spannungsebenen.</li><li><strong>Schaltanlagen:</strong> Schalter passen die Netzstruktur an. Leistungsschalter können Fehlerströme abschalten und den betroffenen Abschnitt vom übrigen Netz trennen.</li></ul><p>Im synchronen Gebiet haben die Knoten im stationären Betrieb dieselbe Frequenz. Ihre Phasenwinkel dürfen unterschiedlich sein. Über eine Gleichstromkupplung können getrennte Synchrongebiete Leistung austauschen, während sie ihre Frequenz unabhängig regeln.</p>",
+      "applyTitle": "Vom Kraftwerk zum Haushalt",
+      "apply": "Am Kraftwerk hebt ein Transformator die Spannung für den Ferntransport an. Umspannwerke senken sie stufenweise. Die Ortsnetzstation speist das 230/400-V-Netz. Schutz und Leittechnik sorgen entlang der Kette dafür, dass Fehler erkannt und eingegrenzt werden.",
+      "fig": [
+        1,
+        4
+      ],
+      "prompts": [
+        "Aus welchen Hauptkomponenten besteht das elektrische Energiesystem?",
+        "Wie kann ein elektrisches Energiesystem gegenüber anderen Systemen abgegrenzt werden?"
+      ]
+    },
+    {
+      "n": 3,
+      "pages": "77–79, 100–102, 111–112",
+      "short": "Die Energiewende erhöht die Anforderungen an Ausgleich, Transport und Verteilung. Wind und PV schwanken, Einspeisung wird dezentraler, große Erzeuger können weit von der Last liegen und Wärmepumpen sowie Ladepunkte erhöhen die elektrische Spitzenlast.",
+      "why": "Erzeugung und Verbrauch müssen in jeder Stunde zusammenpassen. Speicher, regelbare Erzeugung, flexible Nachfrage und Austausch über Netze helfen. Verteilernetze werden häufiger in beide Richtungen belastet. Gleichzeitige Rückspeisung kann die Spannung anheben oder Leitungen und Transformatoren thermisch auslasten. Zusätzlicher Leitungs- und Speicherbau sowie bessere Steuerung brauchen Investitionen.",
+      "applyTitle": "Dach-PV in kWh und kW beurteilen",
+      "apply": "Tagsüber kann ein Haushalt bei 8 kW PV-Erzeugung und 1 kW Verbrauch 7 kW ins Netz einspeisen. Abends kann er bei fehlender Sonne weiterhin 6 kW beziehen. Der jährliche Strombezug sinkt durch Eigenverbrauch, doch für das Netz können jetzt 7 kW Rückspeisung und 6 kW Bezug maßgeblich sein.",
+      "prompts": [
+        "Benennen Sie einige der Herausforderungen, welche durch die Energiewende für das elektrische Energiesystem entstehen.",
+        "Warum entlastet eine PV-Anlage auf dem Dach zwar den Energiebezug eines Haushalts, nicht aber zwangsläufig das Verteilernetz?"
+      ]
+    },
+    {
+      "n": 4,
+      "pages": "79–82",
+      "short": "Die Spitzenlast ist das Maximum der Netzlast in einem gewählten Zeitraum. Die Grundlast ist der Sockel, den die Last typischerweise in diesem Zeitraum nicht unterschreitet. Die Residuallast bleibt nach Abzug der angesetzten wetterabhängigen Einspeisung von der Netzlast übrig.",
+      "why": "Im Skript wird für die Residuallast Wind- und PV-Leistung abgezogen, je nach Bilanz auch Laufwasserkraft. Bei einer negativen Residuallast besteht ein Überschuss im betrachteten Gebiet. Er kann beispielsweise exportiert, gespeichert, durch höhere flexible Last aufgenommen oder durch Abregelung vermieden werden. Österreichs Spitzenlast liegt laut Skript in der Größenordnung von 11 GW.",
+      "applyTitle": "Beispiel Dunkelflaute",
+      "apply": "9 GW Netzlast minus 0,5 GW Wind und PV ergeben 8,5 GW. Wenn die 2,5 GW Laufwasser ebenfalls abgezogen werden, bleiben 6 GW. Über 168 h sind das rund 1,0 TWh, die etwa durch Speicher, Gaskraftwerke und Importe abgedeckt werden müssen.",
+      "fig": [
+        2,
+        3
+      ],
+      "prompts": [
+        "Erklären Sie die Begriffe Spitzenlast, Grundlast und Residuallast."
+      ]
+    },
+    {
+      "n": 5,
+      "pages": "79–82",
+      "short": "Laufwasserkraft deckt in Österreich oft einen großen Teil des Lastsockels. Wind, PV und Biomasse tragen je nach Wetter, Jahreszeit und Betrieb bei. Speicherwasserkraft, Pumpspeicher im Turbinenbetrieb, Gas und Importe können die verbleibende Last decken.",
+      "why": "Nach einem nächtlichen Tief steigt die Last morgens an. An Werktagen ist sie wegen Gewerbe, Industrie und gewohnter Tagesabläufe meist höher als am Wochenende. Je nach Tag gibt es eine Mittags- und/oder Abendspitze. Wintertage sind wegen Heizbedarf und saisonaler Nutzung oft laststärker. An heißen Sommertagen erhöht Kühlung die Last. Erzeugung aus Laufwasser hängt von der Wasserführung ab, Wind und PV vom Wetter. Gas, Speicher und Handel werden auch nach Preisen, verfügbaren Anlagen und Netzkapazitäten eingesetzt.",
+      "applyTitle": "So zeichnest du den Sommertag",
+      "apply": "Trage 0–24 h auf der x-Achse und Leistung auf der y-Achse ein. Zeichne die Lastkurve und darunter gestapelt einen ungefähr gleichmäßigen Laufwassersockel, wetterabhängigen Wind, eine PV-Glocke mit Mittagsmaximum und die ergänzende Erzeugung. Pumpspeicher beziehen bei günstigen Überschüssen häufig mittags Leistung zum Pumpen (unter der Nulllinie). Bei höherer Residuallast können sie später turbinieren (über der Nulllinie). Das obere Teilbild von Abb. 2.3 ist die Vorlage. Es zeigt PV-Netzeinspeisung. Direkt vor Ort genutzter PV-Strom ist darin nicht sichtbar.",
+      "fig": [
+        2,
+        3
+      ],
+      "prompts": [
+        "Durch welche Quellen wird in Österreich die Netzlast abgedeckt und von welchen Faktoren hängt dies ab?",
+        "Beschreiben Sie den typischen Tagesverlauf der Netzlast. Wodurch unterscheiden sich Sommer und Winter bzw. Wochentag und Wochenende?",
+        "Skizzieren Sie qualitativ die Erzeugung an einem Sommertag. Welche Rolle übernehmen dabei die Pumpspeicherkraftwerke?"
+      ]
+    },
+    {
+      "n": 6,
+      "pages": "79, 100–102",
+      "short": "Lastmanagement passt Höhe oder Zeitpunkt des Stromverbrauchs an den Zustand des Netzes, das Erzeugungsangebot oder ein Preissignal an. Es kann Leistungsspitzen senken oder Nachfrage in Zeiten eines Überschusses verlagern.",
+      "why": "Verbraucher mit zeitlichen Spielräumen können flexibel betrieben werden. Ein Warmwasserspeicher oder eine Fahrzeugbatterie trennt die Zeit des Strombezugs von der Nutzung. Die Maßnahme kann als automatische Steuerung, Anreiz durch variable Preise oder vertraglich vereinbarte Lastreduktion umgesetzt werden. Eine Verschiebung kann bei gleicher Tagesenergie die benötigte Spitzenleistung senken.",
+      "applyTitle": "Beispiel",
+      "apply": "Ein Auto soll bis 7 Uhr 22 kWh laden. Statt mit 11 kW gleichzeitig mit der Abendspitze zu starten, kann es bei zeitlichem Spielraum später oder langsamer laden. Wenn viele Geräte gleichzeitig in dasselbe günstige Zeitfenster wechseln, kann dort eine neue Spitze entstehen. Koordinierung hilft, die Leistung tatsächlich zu verteilen.",
+      "prompts": [
+        "Was versteht man unter Lastmanagement (demand-side management)?"
+      ]
+    },
+    {
+      "n": 7,
+      "pages": "83–86",
+      "short": "Eine Spannungsebene umfasst Netzteile mit gleicher Netznennspannung U<sub>n</sub>. In Drehstromnetzen ist das der Effektivwert zwischen zwei Außenleitern. Die höchste Spannung für Betriebsmittel U<sub>m</sub> ist der höchste dafür vorgesehene dauerhafte Betriebswert. Netzebenen unterscheiden zusätzlich zwischen Leitungsebenen und Umspannung.",
+      "why": "<p>Beispiele: Ein 20-kV-Netz gehört zur Mittelspannung. Ein dafür ausgewähltes Betriebsmittel kann U<sub>m</sub> = 24 kV haben. Das österreichische Verteilernetz bringt Strom regional und lokal zu den Kunden, im Skript auf 110 kV, in der Mittelspannung und auf 230/400 V. Das Übertragungsnetz verbindet große Gebiete und Nachbarländer typischerweise auf 220/380 kV.</p><p><strong>Österreichische Netzebenen:</strong> NE 1 Übertragung (220/380 kV), NE 2 Umspannung HöS/HS, NE 3 Hochspannung (typisch 110 kV), NE 4 Umspannung HS/MS, NE 5 Mittelspannung (z. B. 20 kV), NE 6 Umspannung MS/NS und NE 7 Niederspannung (230/400 V). Bei direktem Anschluss an eine Umspannebene erfolgt der Anschluss an der unterspannungsseitigen Sammelschiene.</p>",
+      "applyTitle": "Warum Netzebene 7 teurer ist",
+      "apply": "Der lokale Niederspannungsanschluss nutzt die Verteilung vor Ort und die vorgelagerten Netz- und Umspannebenen mit. Diese Netzkosten gehen in den Tarif ein. An der unterspannungsseitigen Trafostations-Sammelschiene auf NE 6 entfällt für den direkt angeschlossenen Kunden die zusätzliche Nutzung des öffentlichen Niederspannungsnetzes der NE 7.",
+      "fig": [
+        4
+      ],
+      "prompts": [
+        "Definieren Sie die Begriffe Spannungsebene, Netznennspannung, höchste Spannung für Betriebsmittel, Verteilernetz, Übertragungsnetz und Netzebene und geben Sie dafür Beispiele an.",
+        "Warum sind die Netznutzungstarife in Netzebene 7 am höchsten?"
+      ]
+    },
+    {
+      "n": 8,
+      "pages": "83–85",
+      "short": "Für eine 380-kV-Freileitung sprechen niedrige Errichtungskosten, ein vergleichsweise einfacher Aufbau und häufig kürzere Reparaturen. Für ein Erdkabel sprechen geringere Sichtwirkung und weniger direkte Exposition gegenüber Wind, Eis und umstürzenden Bäumen. Die Wahl hängt von Trasse, Länge und Umgebung ab.",
+      "why": "Ein Erdkabel benötigt aufwendige Tiefbau-, Isolations- und Muffentechnik. Bei langen Wechselstromkabeln bindet der kapazitive Ladestrom einen Teil der Stromtragfähigkeit und kann Blindleistungskompensation erfordern. Im Skript wird eine Kabelstrecke bei der Errichtung grob um den Faktor 3–10 teurer angesetzt. Freileitungen beanspruchen Raum im Landschaftsbild und sind Wetter und Bewuchs stärker ausgesetzt.",
+      "applyTitle": "Nichtverfügbarkeit berechnen",
+      "apply": "Sie ist der erwartete Anteil der Ausfallzeit. Bei seltenen Ausfällen gilt näherungsweise Ausfallhäufigkeit × mittlere Reparaturdauer. Beispiel: 0,10 Ausfälle/Jahr × 10 h ergeben 1 h/Jahr. Ein Kabel mit halb so vielen Ausfällen, aber 100 h Reparaturdauer kommt auf 5 h/Jahr. Fehlerortung, Freilegen und aufwendige Reparatur können die geringere Ausfallhäufigkeit überwiegen.",
+      "prompts": [
+        "Ein Netzbetreiber plant eine neue 380-kV-Verbindung. Welche Argumente sprechen für eine Freileitung, welche für ein Kabel?",
+        "Wie ist die Nichtverfügbarkeit definiert, und warum schneiden Kabel dabei oft schlechter ab?"
+      ]
+    },
+    {
+      "n": 9,
+      "pages": "86–88",
+      "short": "Bei gleicher übertragener Scheinleistung S und festem Leiterquerschnitt q gilt P<sub>V</sub>/S ∝ 1/U<sub>n</sub>². Wird bei gleicher S die Stromdichte J festgehalten und der Querschnitt mitangepasst, gilt P<sub>V</sub>/S ∝ 1/U<sub>n</sub>. Doppelte Spannung bedeutet im ersten Fall ein Viertel, im zweiten die Hälfte der relativen Verluste.",
+      "why": "<p>Im symmetrischen Drehstromsystem sind I = S/(√3 U<sub>n</sub>) und P<sub>V</sub> = 3RI². Daraus folgt P<sub>V</sub>/S = RS/U<sub>n</sub>². Bei festem q bleibt R = ℓ/(γq) gleich. Bei konstantem J = I/q halbiert sich mit I auch q. R verdoppelt sich, sodass P<sub>V</sub> nur halbiert wird. Gleichwertig ergibt sich P<sub>V</sub>/S = √3 ℓJ/(γU<sub>n</sub>).</p><p>Die wirtschaftliche Stromdichte minimiert die Gesamtkosten aus Leiter und Verlustenergie. Ein größerer Leiter kostet beim Bau mehr, spart aber im Betrieb I²R-Verluste. Gerade bei hoher Nutzung lohnt sich ein größerer Querschnitt. Für Freileitungen nennt das Skript rund 0,7–1,5 A/mm² wirtschaftlich und 2–3,5 A/mm² als thermische Grenze.</p>",
+      "applyTitle": "Beide Fälle nebeneinander",
+      "apply": "Beim Wechsel von 10 kV auf 20 kV sinkt I für dieselbe S von beispielsweise 200 A auf 100 A. Halte R fest: 4 % werden zu 1 %. Wähle stattdessen den halben Querschnitt für dieselbe Stromdichte: 4 % werden zu 2 %.",
+      "prompts": [
+        "Wie hängen die Übertragungsverluste elektrischer Energie mit der Netznennspannung zusammen?",
+        "Wie ändern sich die relativen Verluste bei einer Verdopplung der Spannung, wenn der Querschnitt bzw. die Stromdichte vorgegeben ist?",
+        "Was versteht man unter der wirtschaftlichen Stromdichte und warum liegt sie unter der thermischen Grenzstromdichte?"
+      ]
+    },
+    {
+      "n": 10,
+      "pages": "85–87",
+      "short": "Höhere Spannung senkt bei gleicher Leistung den Strom. Ab einem bestimmten Bereich wachsen jedoch Aufwand für Isolation, Abstände, Trassen und Schaltgeräte. Koronaentladungen und die Eigenschaften langer Wechselstromleitungen setzen zusätzliche Grenzen. Für sehr lange Strecken wird Hochspannungs-Gleichstrom-Übertragung (HGÜ) eingesetzt.",
+      "why": "Bei starker elektrischer Feldstärke an Leitern ionisiert die umgebende Luft. Korona verursacht unter anderem Verluste und Geräusche. Auf langen AC-Strecken erschweren Spannungsabfall, Blindleistung und die zunehmende Winkeldifferenz einen stabilen Betrieb. Bei langen Kabeln kommt der kapazitive Ladestrom hinzu. Eine HGÜ braucht an beiden Enden Konverterstationen, kann aber Leistung über lange Wege gezielt übertragen. Der AC-Ladestrom fällt auf der DC-Strecke im stationären Betrieb weg.",
+      "applyTitle": "Wie du die Größenordnung einordnest",
+      "apply": "Das Skript nennt für sehr lange AC-Freileitungen etwa 1 000 km als groben wirtschaftlichen Richtwert. Die tatsächliche Grenze hängt von Spannung, Leistung und Technik ab. Bei langen Unterwasser- oder Erdkabeln kann sich HGÜ schon bei deutlich kürzeren Entfernungen lohnen.",
+      "prompts": [
+        "Warum kann man die Übertragungsspannung nicht beliebig erhöhen, und wie werden sehr große Entfernungen überbrückt?"
+      ]
+    },
+    {
+      "n": 11,
+      "pages": "88–98",
+      "short": "Ein Strahlennetz hat pro Strang einen Versorgungsweg. Ein Ringnetz bietet nach Umschaltung einen zweiten Weg. In einem Maschennetz sind mehrere Wege gleichzeitig in Betrieb. Typisch sind Strahlen in der Niederspannung, offene Ringe in der Mittelspannung und Maschen auf 110 kV sowie im Übertragungsnetz.",
+      "why": "<ul><li><strong>Strahl:</strong> Eine Sammelschiene speist getrennte Abgänge ohne Querverbindung. Einfach, kostengünstig und leicht zu schützen, aber ein Leitungsfehler kann den ganzen Strang unterbrechen. Lange Abgänge erschweren die Spannungshaltung.</li><li><strong>Ring:</strong> Zwei Strahlenden sind koppelbar. Die Trennstelle ist häufig offen. Nach Fehlerisolierung kann die Last von der anderen Seite zurückversorgt werden. Das erfordert zusätzliche Leitungen, Schaltstellen und freie Kapazität. Ein geschlossen betriebener Ring verbessert Spannungshaltung und Verluste, braucht aber aufwendigeren Schutz.</li><li><strong>Masche:</strong> Knoten sind dauerhaft über mehrere Leitungen verbunden. Das erhöht Zuverlässigkeit, Flexibilität und verbessert die Lastverteilung. Dafür steigen Planungs-, Schutz- und Schaltaufwand sowie mögliche Kurzschlussströme und Kosten.</li></ul>",
+      "applyTitle": "So skizzierst und begründest du die Auswahl",
+      "apply": "Zeichne beim Strahl eine Sammelschiene mit getrennten Ästen. Beim Ring verbindest du zwei Äste über eine sichtbar offene Trennstelle. Bei der Masche zeichnest du mehrere geschlossene Schleifen zwischen Sammelschienen. Der Ausfall eines HS- oder HöS-Knotens betrifft oft viele Verbraucher oder große Leistungen. Dort rechtfertigt die Redundanz den Aufwand. Bei zahlreichen kleinen MS- und NS-Abgängen sind einfachere Topologien meist günstiger.",
+      "fig": [
+        5,
+        6,
+        8
+      ],
+      "prompts": [
+        "Beschreiben Sie die wichtigsten Netztopologien (Skizze) zusammen mit den jeweiligen Vor- und Nachteilen und geben Sie Beispiele für ihre Anwendung an.",
+        "Warum werden Maschennetze vor allem in der Hoch- und Höchstspannungsebene eingesetzt, kaum jedoch in Mittel- und Niederspannungsnetzen?"
+      ]
+    },
+    {
+      "n": 12,
+      "pages": "90–94",
+      "short": "Die Schutzeinrichtung schaltet den fehlerhaften Abgang ab. Nach der Ortung wird der defekte Abschnitt an beiden Enden isoliert. Durch Schließen der normalen Trennstelle und Wiederzuschalten der gesunden Abschnitte werden die übrigen Stationen wieder versorgt.",
+      "why": "Der Ring ist mit offener Trennstelle im Normalbetrieb elektrisch in Strahlen aufgeteilt. Nach dem Umschalten übernimmt eine gesunde Ringseite zusätzliche Last. Ihre Leitung und Schaltgeräte müssen den neuen Strom tragen und das zulässige Spannungsband einhalten. Beim offenen Ring kann bis zur Umschaltung eine Versorgungsunterbrechung auftreten.",
+      "applyTitle": "Skizze und Lastreserve",
+      "apply": "Nutze Abb. 2.6 als Vorlage. Markiere einen fehlerhaften Abschnitt, die beiden verbleibenden offenen Trennstellen um ihn und die künftig geschlossene normale Trennstelle. Bei zwei gleich belasteten Ringhälften und einer Grenze von 300 A darf jede vor dem Fehler grob 150 A führen, wenn eine Seite danach beide Lasten tragen soll. 50 % ist ein symmetrischer Richtwert. Im realen Netz prüft man die Lastverteilung und jeden relevanten Umschaltfall.",
+      "fig": [
+        6,
+        7
+      ],
+      "prompts": [
+        "Beschreiben Sie den Ablauf nach einem Leitungsfehler in einem offen betriebenen Ringnetz. Welche Konsequenz ergibt sich daraus für die zulässige Auslastung der Leitungen im Normalbetrieb?"
+      ]
+    },
+    {
+      "n": 13,
+      "pages": "92–94, 98",
+      "short": "Nach dem (n − 1)-Kriterium kann der Ausfall eines einzelnen betrachteten Betriebsmittels beherrscht werden, ohne Sicherheitsgrenzen etwa für Ströme und Spannungen zu verletzen. Das gilt vor allem im Übertragungsnetz und in fast allen österreichischen 110-kV-Verteilernetzen.",
+      "why": "Entscheidend sind unabhängige Pfade und ausreichende Reserve im verbleibenden Netz. Bei zwei gleich belasteten parallelen Leitungen mit jeweils 120 MVA Grenzleistung darf die zu versorgende Last höchstens 120 MVA betragen, wenn nach dem Ausfall einer Leitung die andere alles übernehmen muss. Vorher führt jede 60 MVA. In MS- und NS-Netzen wird nach einem Fehler häufig eine begrenzte Unterbrechung bis zur Umschaltung akzeptiert.",
+      "applyTitle": "Anschluss für einen kritischen Verbraucher",
+      "apply": "Bei entsprechendem Leistungsbedarf und vertretbaren Kosten bietet sich ein vermaschter 110-kV-Anschluss mit zwei unabhängigen Einspeisewegen und redundanter Umspannung an. Geringere Leistung kann auch über zwei unabhängige MS-Einspeisungen abgesichert werden, wenn die Umschaltzeit zulässig ist. Für unterbrechungsfreie kritische Lasten kommt kundenseitig eine USV hinzu. Zusätzliche Leitungen, Transformatoren und Schutztechnik kosten mehr und brauchen Platz. Redundanz bindet zudem einen Teil der normalen Betriebskapazität.",
+      "fig": [
+        8,
+        13,
+        14
+      ],
+      "prompts": [
+        "Was ist das (n − 1)-Kriterium und wo wird es angewandt?",
+        "Ein Kunde benötigt eine sehr hohe Versorgungszuverlässigkeit. Welche Netztopologie und Anschlussebene würden Sie empfehlen, und welche Nachteile nimmt man dafür in Kauf?"
+      ]
+    },
+    {
+      "n": 14,
+      "pages": "98–100, 107–109",
+      "short": "Übertragungsnetzbetreiber koordinieren die europäischen Verbundnetze über ENTSO-E. Innerhalb eines Synchrongebiets läuft das Netz mit gemeinsamer Frequenz nahe 50 Hz. Das Skript nennt Kontinentaleuropa, den nordischen Synchronbereich, Großbritannien und Irland/Nordirland. HGÜ-Kupplungen ermöglichen Leistungsaustausch zwischen asynchronen Gebieten.",
+      "why": "<p>Kuppelleitungen ermöglichen regionalen Austausch, etwa zwischen windreichen Gebieten und alpinen Speichern oder Lastzentren. Größere Verbünde teilen Reserven, gleichen Last und Erzeugung räumlich aus und koordinieren den Netzausbau. Grenzen ergeben sich durch verfügbare Kuppelkapazität, Koordinationsaufwand und die mögliche Ausbreitung großräumiger Störungen.</p><p>Österreich ist Teil des kontinentaleuropäischen Synchrongebiets. Das Baltikum wurde im Februar 2025 mit Kontinentaleuropa synchronisiert. Die Ländergrenzen im Netzplan stehen daher im Kontext des dargestellten Stands.</p>",
+      "applyTitle": "Was beim Kraftwerksausfall passiert",
+      "apply": "Ein plötzlicher Ausfall reißt eine Lücke in der Wirkleistungsbilanz. Zunächst stützt die Rotationsenergie synchroner Maschinen das Netz, während die Frequenz sinkt. Automatische Primärreserve im Verbund reagiert, weitere Reserven stellen Frequenz und Austauschpläne wieder her. Mit einer kontinentaleuropäischen Leistungszahl von rund 20 GW/Hz ergibt ein Defizit von 1 GW im einfachen Skriptmodell etwa 0,05 Hz quasistationäre Abweichung. Viele Kuppelstellen, der große Verbund und flexible Wasserkraft helfen, das österreichische Risiko eines großräumigen Ausfalls klein zu halten.",
+      "fig": [
+        14,
+        15
+      ],
+      "links": [
+        [
+          "ENTSO-E zur Synchronisierung des Baltikums",
+          "https://www.entsoe.eu/news/2025/02/09/entso-e-confirms-successful-synchronization-of-the-continental-european-electricity-system-with-the-systems-of-the-baltic-countries/"
+        ]
+      ],
+      "prompts": [
+        "Wie ist das europäische Verbundnetz organisiert und welche Vorteile bietet der Verbundbetrieb gegenüber regionalen Netzen?",
+        "Welche Gruppen mit einheitlicher Frequenz gibt es in Europa und wie sind diese miteinander verbunden?",
+        "Was passiert, wenn in Österreich plötzlich ein großes Kraftwerk ausfällt, und warum ist das Risiko eines Blackouts hier vergleichsweise gering?"
+      ]
+    },
+    {
+      "n": 15,
+      "pages": "100–102, 111–112",
+      "short": "Ein Smart Grid nutzt Messungen, Kommunikation und steuerbare Betriebsmittel, um den Betrieb eines Verteilernetzes an Einspeisung und Last anzupassen. Es kann Lastspitzen glätten, Spannungshaltung unterstützen und bestehende Kapazität besser nutzen.",
+      "why": "<p>Prosumer beziehen oder liefern Strom je nach eigener Erzeugung und Verbrauch. Hohe gleichzeitige PV-Einspeisung kann den Leistungsfluss umkehren und die Spannung am Leitungsende anheben. Gleichzeitiges Laden und Heizen mit vielen Wärmepumpen erhöht den Strombezug und kann zu Spannungsabfall und thermischer Überlastung führen. Entscheidend ist die Gleichzeitigkeit.</p><p>Messwerte aus Smart Metern und Netzsensoren helfen, die Belastung zu erkennen. Gesteuertes Laden, lokal geregelte Wechselrichter, Batterie- oder Wärmespeicher und regelbare Ortsnetztransformatoren helfen, Verbraucher und Einspeisung besser aufeinander abzustimmen. Dafür braucht es zusätzliche Kommunikation, Steuerung und deren Absicherung.</p>",
+      "applyTitle": "Beispiel aus dem Skript",
+      "apply": "Im Wohnsiedlungsbeispiel steigt die Spitzenlast von 240 kW auf 468 kW mit Wärmepumpen und ungesteuertem Laden. Gesteuertes Laden senkt sie auf etwa 410 kW. Der 400-kVA-Transformator bleibt selbst bei cos φ ≈ 1 leicht überlastet. Intelligente Steuerung kann den Ausbaubedarf begrenzen, die Bemessungsgrenzen gelten weiterhin.",
+      "prompts": [
+        "Was versteht man unter einem Smart Grid und was sind seine Vorteile?",
+        "Welche Probleme entstehen im Verteilernetz durch Prosumer, Wärmepumpen und Elektromobilität?"
+      ]
+    },
+    {
+      "n": 16,
+      "pages": "103–104",
+      "short": "Im verlustlosen linearen Modell mit einer Serieninduktivität ist die gemittelte Wirkleistung zwischen zwei sinusförmigen Quellen mit ω<sub>A</sub> ≠ ω<sub>B</sub> null. Die Eigenanteile sind reine Blindleistung, die Kopplungsanteile schwingen mit Summen- und Differenzfrequenz.",
+      "why": "<ol><li>Nach Superposition ist der Leitungsstrom für die Richtung A nach B gleich i<sub>A</sub> − i<sub>B</sub>. Jeder Teilstrom wird durch eine Quelle allein erzeugt und hinkt ihrer Spannung an der Induktivität um 90° nach.</li><li>Die Leistung an A pro Strang ist p<sub>A</sub> = u<sub>A</sub>i<sub>A</sub> − u<sub>A</sub>i<sub>B</sub>. Der Mittelwert des ersten Terms ist U<sub>A</sub>I<sub>A</sub>cos(90°) = 0.</li><li>Für den zweiten Term gilt 2 cos a cos b = cos(a − b) + cos(a + b). Mit a = ω<sub>A</sub>t + φ<sub>uA</sub> und b = ω<sub>B</sub>t + φ<sub>iB</sub> bleiben zwei Kosinusterme ohne Gleichanteil. Ihr Mittelwert über lange Zeit ist null. Für B gilt die gleiche Argumentation.</li></ol>",
+      "applyTitle": "Wann bleibt ein Term übrig?",
+      "apply": "Bei ω<sub>A</sub> = ω<sub>B</sub> wird der Differenzterm konstant. Dann liefert er eine mittlere Wirkleistung proportional zu sin δ, wobei δ der Winkel zwischen den Quellspannungen ist. Bei 50 Hz und 49 Hz schwingt der Differenzterm mit 1 Hz. Über einen geeigneten langen Zeitraum mittelt er sich zu null. Es kann trotzdem momentane Leistung ausgetauscht werden. Das Modell setzt eine verlustlose direkte AC-Verbindung voraus.",
+      "fig": [
+        16
+      ],
+      "prompts": [
+        "Zeigen Sie, dass zwischen zwei Spannungsquellen unterschiedlicher Frequenz im Mittel keine Wirkleistung übertragen wird."
+      ]
+    },
+    {
+      "n": 17,
+      "pages": "104–106, 109–111",
+      "short": "Für zwei symmetrische Drehstromknoten mit verlustloser induktiver Verbindung jX gilt δ = φ<sub>A</sub> − φ<sub>B</sub>. Mit Strang-Effektivwerten ist P<sub>A</sub> = 3U<sub>A</sub>U<sub>B</sub> sin δ/X und Q<sub>A</sub> = 3(U<sub>A</sub>² − U<sub>A</sub>U<sub>B</sub> cos δ)/X. Beides sind Leistungen, die Knoten A in die Leitung einspeist.",
+      "why": "<p>Aus I̲ = (U̲<sub>A</sub> − U̲<sub>B</sub>)/(jX) folgt S̲<sub>A</sub> = 3U̲<sub>A</sub>I̲*. Für kleine δ in Radiant gilt sin δ ≈ δ und cos δ ≈ 1. Dann bestimmt die Winkeldifferenz vor allem P und die Betragsdifferenz U<sub>A</sub> − U<sub>B</sub> vor allem Q. Die Leitung selbst kann wegen ihrer Reaktanz Blindleistung aufnehmen. Bei größeren Winkeln kann die Q-Näherung daher stark abweichen.</p><p>Für mehr Wirkleistung wird am Synchrongenerator die mechanische Antriebsleistung bzw. das Turbinendrehmoment erhöht. Der Rotor eilt in der neuen synchronen Lage weiter voraus. Für höhere Blindleistungseinspeisung wird die Erregung erhöht, wodurch die innere Generatorspannung steigt.</p>",
+      "applyTitle": "Stabilitätsgrenze und Rechnung",
+      "apply": "Bei gleichen Spannungsbeträgen 380 kV (Außenleiterspannungen) und X = 60 Ω ist P<sub>max</sub> = U<sub>A</sub>U<sub>B</sub>/X ≈ 2,41 GW. Mit Strangspannungen steht der Faktor 3 in der Formel. Das Maximum liegt modellhaft bei δ = 90°. Dort wird dP/dδ null. Jenseits davon ist die Steigung negativ und der stationäre Arbeitspunkt des einfachen Modells instabil. Reale Betriebsgrenzen können deutlich früher erreicht sein.",
+      "fig": [
+        16
+      ],
+      "prompts": [
+        "Wie hängen die komplexen Spannungen an den Netzknoten mit der zwischen diesen Knoten übertragenen Wirk- und Blindleistung zusammen?",
+        "Welche Größe müssen Sie am Generator verändern, um mehr Wirkleistung ins Netz zu speisen, und welche für mehr Blindleistung?",
+        "Was passiert, wenn der Übertragungswinkel zu groß wird?",
+        "Wie groß ist die maximal übertragbare Wirkleistung zwischen zwei Netzknoten, die über eine Reaktanz X verbunden sind?"
+      ]
+    },
+    {
+      "n": 18,
+      "pages": "105–113",
+      "short": "Die Netzregelung hält Frequenz und Spannungen in ihren zulässigen Bereichen. Die Leistungs-Frequenz-Regelung greift an der Wirkleistungsbilanz des Synchrongebiets an. Die Spannung wird lokal durch Blindleistung und direkte Spannungsstellglieder gehalten.",
+      "why": "<p><strong>49,9 Hz nach einem Absinken:</strong> Zunächst fehlte Wirkleistung gegenüber Last und Verlusten, weshalb synchrone Maschinen Rotationsenergie abgaben und langsamer wurden. Primärreserve (FCR) stabilisiert automatisch die Frequenz. Sekundärregelung (aFRR) und bei Bedarf weitere Reserven stellen Sollfrequenz und geplante Austauschleistungen wieder her. Eine bereits stabilisierte Frequenz unter 50 Hz kann einem vorläufigen Leistungsgleichgewicht entsprechen.</p><p><strong>Wer regelt wo?</strong> Die Frequenz ist im stationären Synchrongebiet gemeinsam. Die österreichische Regelzone wird durch APG geführt, koordiniert mit den anderen Übertragungsnetzbetreibern. Spannungsbeträge unterscheiden sich von Knoten zu Knoten. Blindleistungsflüsse verursachen Spannungsabfälle und erhöhen den Strom, daher regeln die jeweiligen Übertragungs- bzw. Verteilernetzbetreiber die Spannung in ihrem Netz lokal.</p>",
+      "applyTitle": "Stellglieder und praktische Grenzen",
+      "apply": "Typische Mittel sind der Erregerstrom von Synchrongeneratoren, Stufenschalter von Transformatoren, Blindleistungsregelung von Wechselrichtern, Kondensatorbänke, Drosseln und leistungselektronische Kompensation. Im Niederspannungsnetz kann wegen des häufig größeren Leitungswiderstands auch die Wirkleistung die Spannung stark beeinflussen. Bei hoher PV-Einspeisung helfen dann je nach Netz etwa Abregelung, ein regelbarer Ortsnetztransformator oder eine Netzverstärkung.",
+      "fig": [
+        16
+      ],
+      "links": [
+        [
+          "APG zur Netzregelung",
+          "https://markt.apg.at/netz/netzregelung/"
+        ]
+      ],
+      "prompts": [
+        "Geben Sie einen Überblick über die wichtigsten Aufgaben der Netzregelung und darüber, wie diese grundsätzlich erfüllt werden.",
+        "Die Netzfrequenz sinkt von 50 Hz auf 49,9 Hz. Was sagt Ihnen das über den Zustand des Netzes, und welche Maßnahmen werden ergriffen?",
+        "Warum wird die Frequenz global, die Spannung hingegen lokal geregelt? Wer ist in Österreich jeweils dafür verantwortlich?",
+        "Mit welchen Betriebsmitteln bzw. Maßnahmen kann die Spannung im Netz geregelt werden?"
+      ]
+    }
+  ]
+}

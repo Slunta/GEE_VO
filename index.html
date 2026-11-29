@@ -4,7 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Kontrollfragen mit Erklärungen zur Vorlesung 432.000.">
+<meta name="theme-color" content="#f3f6fb">
 <title>Prüfungsvorbereitung · GEE Lernskript</title>
+<link rel="preload" href="assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/site.css">
 <script src="assets/study.js" defer></script>
 </head>
@@ -12,69 +14,78 @@
 <a class="skip" href="#inhalt">Zum Inhalt</a>
 
 <header class="site-header"><div class="shell header-inner">
-  <a class="brand" href="index.html" aria-current="page"><span class="brand-mark" aria-hidden="true">GEE</span><span>Lernskript</span></a>
+  <a class="brand" href="index.html" aria-current="page" aria-label="GEE Lernskript · Startseite"><span class="brand-mark" aria-hidden="true">GEE</span><span>Lernskript</span></a>
   <nav class="site-nav" aria-label="Hauptnavigation">
     <details class="nav-chapters">
-      <summary>Kapitel</summary>
+      <summary><span class="nav-icon icon-chapters" aria-hidden="true"></span><span>Kapitel</span></summary>
       <ul class="nav-chapter-list"><li><a href="kapitel-01/index.html"><span class="nav-number">01</span><span>Energie und Energieversorgung</span></a></li><li><a href="kapitel-02/index.html"><span class="nav-number">02</span><span>Elektrische Energieversorgung</span></a></li><li><a href="kapitel-03/index.html"><span class="nav-number">03</span><span>Drehstromsysteme</span></a></li><li><a href="kapitel-04/index.html"><span class="nav-number">04</span><span>Bezogene Größen</span></a></li><li><a href="kapitel-05/index.html"><span class="nav-number">05</span><span>Transformatoren</span></a></li><li><a href="kapitel-06/index.html"><span class="nav-number">06</span><span>Energieerzeugung und Kraftwerke</span></a></li><li><a href="kapitel-07/index.html"><span class="nav-number">07</span><span>Schaltanlagen und Schaltgeräte</span></a></li><li><a href="kapitel-08/index.html"><span class="nav-number">08</span><span>Sicherheit und Schutzmaßnahmen</span></a></li></ul>
     </details>
-    <a href="fortschritt/index.html" class="nav-tab">Fortschritt</a>
-    <a href="pruefung/index.html" class="nav-tab">Prüfung</a>
+    <a href="fortschritt/index.html" class="nav-tab"><span class="nav-icon icon-progress" aria-hidden="true"></span><span>Fortschritt</span></a>
+    <a href="pruefung/index.html" class="nav-tab"><span class="nav-icon icon-exam" aria-hidden="true"></span><span>Prüfung</span></a>
   </nav>
 </div></header>
 
 <main id="inhalt">
-  <section class="hero home-hero">
-    <img class="home-hero-photo" src="assets/stromlandschaft.webp" width="1856" height="1341" fetchpriority="high" alt="Solarmodule, Windräder und ein Hochspannungsmast im Abendlicht">
-    <div class="shell home-hero-content">
-    <p class="eyebrow">Vorlesung 432.000</p>
-    <h1>Grundlagen der<br>Elektrischen Energiesysteme</h1>
-    <p>Alle 203 Kontrollfragen. Formuliere zuerst deine eigene Antwort und vergleiche sie dann mit der Ausarbeitung und den Erklärungen zum Skript.</p>
-    <a class="primary-button" href="#kapitel">Kapitel wählen</a>
-  </div></section>
+  <section class="shell hero home-hero">
+    <div class="home-hero-content">
+      <p class="eyebrow">Vorlesung 432.000</p>
+      <h1>Grundlagen der elektrischen Energiesysteme</h1>
+      <p class="hero-description">Kontrollfragen aus dem Skript mit Antworten aus der Ausarbeitung und ergänzenden Erklärungen.</p>
+      <div class="hero-actions">
+        <a class="primary-button" href="#kapitel">Kapitel wählen</a>
+        <a class="secondary-button" href="pruefung/index.html">Prüfung simulieren</a>
+      </div>
+    </div>
+    <div class="home-hero-media">
+      <img class="home-hero-photo" src="assets/stromlandschaft.webp" width="1856" height="1341" fetchpriority="high" alt="Solarmodule, Windräder und ein Hochspannungsmast im Abendlicht">
+    </div>
+  </section>
   <section class="shell directory" id="kapitel" aria-labelledby="kapitel-titel">
-    <h2 id="kapitel-titel">Kapitel</h2>
-
+    <header class="directory-heading">
+      <h2 id="kapitel-titel">Kapitel</h2>
+      <p>8 Kapitel · 203 Kontrollfragen</p>
+    </header>
+    <div class="chapter-grid">
         <a class="chapter-card" href="kapitel-01/index.html">
           <div class="chapter-num">01</div>
-          <div><h3>Energie und Energieversorgung</h3><p>Energieformen unterscheiden, Arbeit und Leistung berechnen und die österreichische Energieversorgung einordnen.</p></div>
+          <div class="chapter-card-copy"><h3>Energie und Energieversorgung</h3><p>Energieformen unterscheiden, Arbeit und Leistung berechnen und die österreichische Energieversorgung einordnen.</p></div>
           <span class="question-count">34 Fragen</span>
         </a>
         <a class="chapter-card" href="kapitel-02/index.html">
           <div class="chapter-num">02</div>
-          <div><h3>Elektrische Energieversorgung</h3><p>Netzlast verstehen, Spannungsebenen und Netzformen unterscheiden sowie Wirk- und Blindleistung im Netz erklären.</p></div>
+          <div class="chapter-card-copy"><h3>Elektrische Energieversorgung</h3><p>Netzlast verstehen, Spannungsebenen und Netzformen unterscheiden sowie Wirk- und Blindleistung im Netz erklären.</p></div>
           <span class="question-count">18 Fragen</span>
         </a>
         <a class="chapter-card" href="kapitel-03/index.html">
           <div class="chapter-num">03</div>
-          <div><h3>Drehstromsysteme</h3><p>Zeigerdiagramme lesen, Stern und Dreieck berechnen und symmetrische wie unsymmetrische Lasten analysieren.</p></div>
+          <div class="chapter-card-copy"><h3>Drehstromsysteme</h3><p>Zeigerdiagramme lesen, Stern und Dreieck berechnen und symmetrische wie unsymmetrische Lasten analysieren.</p></div>
           <span class="question-count">23 Fragen</span>
         </a>
         <a class="chapter-card" href="kapitel-04/index.html">
           <div class="chapter-num">04</div>
-          <div><h3>Bezogene Größen</h3><p>Mit per-unit-Größen rechnen, Bezugsgrößen wechseln und Transformatoren sowie Maschinen normieren.</p></div>
+          <div class="chapter-card-copy"><h3>Bezogene Größen</h3><p>Mit per-unit-Größen rechnen, Bezugsgrößen wechseln und Transformatoren sowie Maschinen normieren.</p></div>
           <span class="question-count">10 Fragen</span>
         </a>
         <a class="chapter-card" href="kapitel-05/index.html">
           <div class="chapter-num">05</div>
-          <div><h3>Transformatoren</h3><p>Ideale und reale Transformatoren erklären, Ersatzschaltbilder auswerten und Drehstrom-Schaltgruppen erkennen.</p></div>
+          <div class="chapter-card-copy"><h3>Transformatoren</h3><p>Ideale und reale Transformatoren erklären, Ersatzschaltbilder auswerten und Drehstrom-Schaltgruppen erkennen.</p></div>
           <span class="question-count">27 Fragen</span>
         </a>
         <a class="chapter-card" href="kapitel-06/index.html">
           <div class="chapter-num">06</div>
-          <div><h3>Energieerzeugung und Kraftwerke</h3><p>Dampf-, Wasser-, Wind- und Solarkraftwerke verstehen und ihre Kenngrößen vergleichen.</p></div>
+          <div class="chapter-card-copy"><h3>Energieerzeugung und Kraftwerke</h3><p>Dampf-, Wasser-, Wind- und Solarkraftwerke verstehen und ihre Kenngrößen vergleichen.</p></div>
           <span class="question-count">52 Fragen</span>
         </a>
         <a class="chapter-card" href="kapitel-07/index.html">
           <div class="chapter-num">07</div>
-          <div><h3>Schaltanlagen und Schaltgeräte</h3><p>Schaltgeräte nach ihrer Aufgabe unterscheiden, Lichtbogenlöschung erklären und Schaltfelder lesen.</p></div>
+          <div class="chapter-card-copy"><h3>Schaltanlagen und Schaltgeräte</h3><p>Schaltgeräte nach ihrer Aufgabe unterscheiden, Lichtbogenlöschung erklären und Schaltfelder lesen.</p></div>
           <span class="question-count">15 Fragen</span>
         </a>
         <a class="chapter-card" href="kapitel-08/index.html">
           <div class="chapter-num">08</div>
-          <div><h3>Sicherheit und Schutzmaßnahmen</h3><p>Körperströme und Erdung einordnen, Schutzmaßnahmen erklären und TN-, TT- und IT-Systeme unterscheiden.</p></div>
+          <div class="chapter-card-copy"><h3>Sicherheit und Schutzmaßnahmen</h3><p>Körperströme und Erdung einordnen, Schutzmaßnahmen erklären und TN-, TT- und IT-Systeme unterscheiden.</p></div>
           <span class="question-count">24 Fragen</span>
-        </a>
+        </a></div>
   </section>
 </main>
 <footer class="site-footer"><div class="shell">Grundlagen der Elektrischen Energiesysteme · 432.000</div></footer>

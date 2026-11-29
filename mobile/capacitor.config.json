@@ -2,7 +2,7 @@
   "appId": "io.github.slunta.geevo",
   "appName": "GEE Lernskript",
   "webDir": "web",
-  "backgroundColor": "#101e33",
+  "backgroundColor": "#ffffff",
   "ios": {
     "contentInset": "never"
   },
@@ -10,7 +10,7 @@
     "SystemBars": {
       "insetsHandling": "native",
       "initialViewportFitValueHint": "cover",
-      "style": "DARK"
+      "style": "LIGHT"
     }
   }
 }

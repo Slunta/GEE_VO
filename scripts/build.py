@@ -6,6 +6,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 
 
+def nav_label(icon, label):
+    return f'<span class="nav-icon icon-{icon}" aria-hidden="true"></span><span>{label}</span>'
+
+
 def navigation(chapters, prefix, current):
     def link(slug, label, css_class=""):
         active = ' aria-current="page"' if current == slug else ""
@@ -20,14 +24,14 @@ def navigation(chapters, prefix, current):
     home_current = ' aria-current="page"' if current == "" else ""
     return f"""
 <header class="site-header"><div class="shell header-inner">
-  <a class="brand" href="{prefix}index.html"{home_current}><span class="brand-mark" aria-hidden="true">GEE</span><span>Lernskript</span></a>
+  <a class="brand" href="{prefix}index.html"{home_current} aria-label="GEE Lernskript · Startseite"><span class="brand-mark" aria-hidden="true">GEE</span><span>Lernskript</span></a>
   <nav class="site-nav" aria-label="Hauptnavigation">
     <details class="nav-chapters"{active}>
-      <summary>Kapitel</summary>
+      <summary>{nav_label("chapters", "Kapitel")}</summary>
       <ul class="nav-chapter-list">{''.join(chapter_links)}</ul>
     </details>
-    {link("fortschritt", "Fortschritt", "nav-tab")}
-    {link("pruefung", "Prüfung", "nav-tab")}
+    {link("fortschritt", nav_label("progress", "Fortschritt"), "nav-tab")}
+    {link("pruefung", nav_label("exam", "Prüfung"), "nav-tab")}
   </nav>
 </div></header>"""
 
@@ -44,7 +48,9 @@ def page(title, description, prefix, content, kind, chapters, *, current=""):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="{escape(description)}">
+<meta name="theme-color" content="#f3f6fb">
 <title>{escape(title)} · GEE Lernskript</title>
+<link rel="preload" href="{prefix}assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
 {math_assets}<link rel="stylesheet" href="{prefix}assets/site.css">
 <script src="{prefix}assets/study.js" defer></script>
 </head>
@@ -60,28 +66,38 @@ def page(title, description, prefix, content, kind, chapters, *, current=""):
 
 
 def home(chapters):
+    total = sum(len(ch["questions"]) for ch in chapters)
     cards = []
     for ch in chapters:
         n, slug, title = ch["number"], ch["slug"], escape(ch["title"])
         cards.append(f"""
         <a class="chapter-card" href="{slug}/index.html">
           <div class="chapter-num">{n:02d}</div>
-          <div><h3>{title}</h3><p>{escape(ch["summary"])}</p></div>
+          <div class="chapter-card-copy"><h3>{title}</h3><p>{escape(ch["summary"])}</p></div>
           <span class="question-count">{len(ch["questions"])} Fragen</span>
         </a>""")
     return page("Prüfungsvorbereitung", "Kontrollfragen mit Erklärungen zur Vorlesung 432.000.", "", f"""
 <main id="inhalt">
-  <section class="hero home-hero">
-    <img class="home-hero-photo" src="assets/stromlandschaft.webp" width="1856" height="1341" fetchpriority="high" alt="Solarmodule, Windräder und ein Hochspannungsmast im Abendlicht">
-    <div class="shell home-hero-content">
-    <p class="eyebrow">Vorlesung 432.000</p>
-    <h1>Grundlagen der<br>Elektrischen Energiesysteme</h1>
-    <p>Alle {sum(len(ch["questions"]) for ch in chapters)} Kontrollfragen. Formuliere zuerst deine eigene Antwort und vergleiche sie dann mit der Ausarbeitung und den Erklärungen zum Skript.</p>
-    <a class="primary-button" href="#kapitel">Kapitel wählen</a>
-  </div></section>
+  <section class="shell hero home-hero">
+    <div class="home-hero-content">
+      <p class="eyebrow">Vorlesung 432.000</p>
+      <h1>Grundlagen der elektrischen Energiesysteme</h1>
+      <p class="hero-description">Kontrollfragen aus dem Skript mit Antworten aus der Ausarbeitung und ergänzenden Erklärungen.</p>
+      <div class="hero-actions">
+        <a class="primary-button" href="#kapitel">Kapitel wählen</a>
+        <a class="secondary-button" href="pruefung/index.html">Prüfung simulieren</a>
+      </div>
+    </div>
+    <div class="home-hero-media">
+      <img class="home-hero-photo" src="assets/stromlandschaft.webp" width="1856" height="1341" fetchpriority="high" alt="Solarmodule, Windräder und ein Hochspannungsmast im Abendlicht">
+    </div>
+  </section>
   <section class="shell directory" id="kapitel" aria-labelledby="kapitel-titel">
-    <h2 id="kapitel-titel">Kapitel</h2>
-    {''.join(cards)}
+    <header class="directory-heading">
+      <h2 id="kapitel-titel">Kapitel</h2>
+      <p>{len(chapters)} Kapitel · {total} Kontrollfragen</p>
+    </header>
+    <div class="chapter-grid">{''.join(cards)}</div>
   </section>
 </main>""", "home", chapters)
 
@@ -100,10 +116,10 @@ def progress_page(chapters):
         </article>""")
     return page("Lernfortschritt", "Dein Lernstand über alle Kapitel.", "../", f"""
 <main id="inhalt" data-progress-dashboard>
-  <section class="hero utility-hero"><div class="shell">
+  <section class="shell hero utility-hero">
     <h1>Lernfortschritt</h1>
-    <p>Markiere Fragen im jeweiligen Kapitel mit „Kann ich“. Deine Markierungen werden hier zusammengezählt.</p>
-  </div></section>
+    <p class="hero-description">Deine „Kann ich“-Markierungen aus allen Kapiteln im Überblick.</p>
+  </section>
   <div class="shell utility-content">
     <noscript><p class="utility-note">Aktiviere JavaScript, um deine gespeicherten Markierungen anzuzeigen.</p></noscript>
     <section class="progress-overview" aria-labelledby="gesamt-titel" hidden>
@@ -131,10 +147,10 @@ def exam_page(chapters):
     data = json.dumps(pool, ensure_ascii=False).replace("<", "\\u003c")
     return page("Prüfungssimulation", "Übe die mündliche Prüfung mit zwei zufälligen Kontrollfragen.", "../", f"""
 <main id="inhalt" data-exam>
-  <section class="hero utility-hero"><div class="shell">
+  <section class="shell hero utility-hero">
     <h1>Prüfungssimulation</h1>
-    <p>Du ziehst je eine Frage aus zwei verschiedenen Kapiteln. Beantworte beide laut, bevor du die Lösungen öffnest.</p>
-  </div></section>
+    <p class="hero-description">Ziehe je eine Frage aus zwei verschiedenen Kapiteln und beantworte beide laut, bevor du die Lösungen öffnest.</p>
+  </section>
   <div class="shell utility-content">
     <noscript><p class="utility-note">Aktiviere JavaScript, um Fragen zu ziehen.</p></noscript>
     <div class="exam-toolbar" hidden>
@@ -270,11 +286,11 @@ def chapter(ch, chapters, sources):
     search_example = escape(ch.get("searchExample", "z. B. Kolben, Wirkungsgrad, 23"))
     return page(ch["title"], ch["summary"], "../", f"""
 <main id="inhalt" data-chapter="{slug}">
-  <section class="hero{hero_class}"><div class="shell chapter-hero-layout">
+  <section class="shell hero chapter-hero{hero_class}"><div class="chapter-hero-layout">
     <div>
-      <p class="eyebrow">Kapitel {num:02d} <span aria-hidden="true">/</span> {len(questions)} Kontrollfragen</p>
+      <p class="eyebrow">Kapitel {num:02d} <span aria-hidden="true">·</span> {len(questions)} Kontrollfragen</p>
       <h1>{title}</h1>
-      <p>{escape(ch["summary"])}</p>
+      <p class="hero-description">{escape(ch["summary"])}</p>
     </div>
     {hero_figure}
   </div></section>

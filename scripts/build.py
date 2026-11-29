@@ -53,7 +53,7 @@ def home(chapters):
     <div class="shell home-hero-content">
     <p class="eyebrow">Vorlesung 432.000</p>
     <h1>Grundlagen der<br>Elektrischen Energiesysteme</h1>
-    <p>Bearbeite die Kontrollfragen kapitelweise. Formuliere zuerst deine eigene Antwort und prüfe sie dann mit der Erklärung und den Beispielen.</p>
+    <p>Alle {sum(len(ch["questions"]) for ch in chapters)} Kontrollfragen. Formuliere zuerst deine eigene Antwort und vergleiche sie dann mit der Ausarbeitung und den Erklärungen zum Skript.</p>
     <a class="primary-button" href="#kapitel">Kapitel wählen</a>
   </div></section>
   <section class="shell directory" id="kapitel" aria-labelledby="kapitel-titel">
@@ -84,7 +84,58 @@ def block(text):
     return text if text.startswith(("<p>", "<ul>", "<ol>", "<div")) else f"<p>{text}</p>"
 
 
-def question(ch, q):
+def render_original(sources, refs, number):
+    if not refs:
+        return '<p class="source-note">Für diese Frage gibt es keinen passenden Antwortabschnitt in der Ausarbeitung.</p>'
+    excerpts = []
+    for ref in refs:
+        source = sources[ref]
+        chapter_number, original = ref.split("-")
+        pages = []
+        for item in source["pages"]:
+            path = f'../assets/ausarbeitung/{item["file"]}'
+            if not (ROOT / "assets" / "ausarbeitung" / item["file"]).is_file():
+                raise FileNotFoundError(path)
+            label = f'Ausarbeitung · Kapitel {chapter_number}, Frage {original} · S. {item["page"]}'
+            pages.append(f"""
+      <figure class="source-page">
+        <a class="figure-link" href="{escape(path)}" target="_blank" rel="noopener" aria-label="{escape(label)} vergrößern">
+          <img src="{escape(path)}" width="{item["width"]}" height="{item["height"]}" loading="lazy" alt="{escape(label)}">
+        </a>
+        <figcaption>{escape(label)} <span class="zoom-hint">· Zum Vergrößern öffnen</span></figcaption>
+      </figure>""")
+        excerpts.append(f"""
+    <div class="source-excerpt">
+      {''.join(pages)}
+      <details class="source-transcription">
+        <summary>Text zum Kopieren</summary>
+        <p>Aus dem PDF extrahiert. Formeln, Abbildungen und Layout stehen im Ausschnitt oben.</p>
+        <pre>{escape(source["text"])}</pre>
+      </details>
+    </div>""")
+    return f"""<section class="original-answer">
+      <div class="answer-heading">
+        <h4>Antwort aus der Ausarbeitung</h4>
+        <a href="#erklaerung-{number}">Zur Erklärung</a>
+      </div>
+      {"".join(excerpts)}
+    </section>"""
+
+
+def render_explanation(q):
+    heading = "Ergänzung zum Skript" if q["original"] else "Antwort zum Skript"
+    difference = q.get("difference")
+    note = f'<p class="difference"><strong>Hinweis zur Skriptfassung</strong> {difference}</p>' if difference else ""
+    if "explanation" in q:
+        answer = block(q["explanation"])
+    else:
+        answer = f"""<p class="lead-answer">{q["short"]}</p>
+        <h5>Hintergrund</h5>{block(q["why"])}
+        <h5>{escape(q["applyTitle"])}</h5>{block(q["apply"])}"""
+    return f'<section class="script-answer" id="erklaerung-{q["n"]}"><h4>{heading}</h4>{note}{answer}</section>'
+
+
+def question(ch, q, sources):
     n, prompts = q["n"], q["prompts"]
     subquestions = ("<ul class='subquestions'>" + "".join(f"<li>{escape(p)}</li>" for p in prompts[1:]) + "</ul>") if len(prompts) > 1 else ""
     figures = "".join(render_figure(ch, f) for f in q.get("fig", []))
@@ -96,9 +147,8 @@ def question(ch, q):
   <details>
     <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
     <div class="answer">
-      <h4>Kurzantwort</h4><p class="lead-answer">{q["short"]}</p>
-      <h4>Hintergrund</h4>{block(q["why"])}
-      <h4>{escape(q["applyTitle"])}</h4>{block(q["apply"])}
+      {render_original(sources, q["original"], n)}
+      {render_explanation(q)}
       {figures}
       <div class="answer-footer"><span>Skript S. {escape(q["pages"])}</span>{links}</div>
     </div>
@@ -108,7 +158,7 @@ def question(ch, q):
 """
 
 
-def chapter(ch):
+def chapter(ch, sources):
     title, num, slug = escape(ch["title"]), ch["number"], ch["slug"]
     questions = ch["questions"]
     assert [q["n"] for q in questions] == list(range(1, len(questions) + 1))
@@ -120,7 +170,7 @@ def chapter(ch):
         section_id = f"thema-{start}"
         span = str(start) if end == start + 1 else f"{start}–{end-1}"
         nav.append(f'<a href="#{section_id}"><span>{heading}</span><span class="topic-range">{span}</span></a>')
-        cards = "".join(question(ch, q) for q in questions[start-1:end-1])
+        cards = "".join(question(ch, q, sources) for q in questions[start-1:end-1])
         sections_html.append(f'<section class="topic" id="{section_id}"><h2>{heading}</h2>{cards}</section>')
     hero_number = ch.get("heroFigure")
     hero_figure = render_figure(ch, hero_number, hero=True) if hero_number is not None else ""
@@ -161,8 +211,9 @@ def chapter(ch):
       </div>
       {''.join(sections_html)}
       <section class="chapter-source">
-        <h2>Quelle</h2>
-        <p>{escape(ch["source"])}. Kontrollfragen auf S. {escape(ch["questionPages"])}. Abbildungen sind Ausschnitte aus dem Vorlesungsskript. Angaben zur Energieversorgung sind Richtwerte mit dem im Skript angegebenen Datenstand.</p>
+        <h2>Quellen</h2>
+        <p>{escape(ch["source"])}. Kontrollfragen auf S. {escape(ch["questionPages"])}. Skriptabbildungen sind mit Abbildungsnummer und Seite gekennzeichnet.</p>
+        <p><cite>Grundlagen der elektrischen Energiesysteme (Ausarbeitung)</cite>, Mai 2026. Die Ausschnitte behalten Wortlaut, Formeln, Abbildungen und die Fragennummern der Ausarbeitung bei. Die Kapitelübersicht und die Fragen auf dieser Seite folgen dem Vorlesungsskript.</p>
       </section>
     </div>
   </div>
@@ -172,11 +223,12 @@ def chapter(ch):
 def build():
     chapters = [json.loads(p.read_text(encoding="utf-8")) for p in sorted((ROOT / "inhalte").glob("kapitel-*.json"))]
     assert chapters, "No chapter data"
+    sources = json.loads((ROOT / "inhalte" / "ausarbeitung.json").read_text(encoding="utf-8"))
     (ROOT / "index.html").write_text(home(chapters), encoding="utf-8")
     for ch in chapters:
         folder = ROOT / ch["slug"]
         folder.mkdir(exist_ok=True)
-        (folder / "index.html").write_text(chapter(ch), encoding="utf-8")
+        (folder / "index.html").write_text(chapter(ch, sources), encoding="utf-8")
 
 
 if __name__ == "__main__":

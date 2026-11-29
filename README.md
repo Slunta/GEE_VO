@@ -1,6 +1,6 @@
 # GEE Lernskript
 
-Kapitelweise Prüfungsvorbereitung für Grundlagen der Elektrischen Energiesysteme (432.000). Kapitel 1 bis 3 beantworten alle 75 Kontrollfragen aus den Abschnitten 1.4, 2.6 und 3.7.
+Kapitelweise Prüfungsvorbereitung für Grundlagen der Elektrischen Energiesysteme (432.000). Das Lernskript beantwortet alle 203 Kontrollfragen aus den acht Kapiteln des Vorlesungsskripts.
 
 Öffne `index.html` im Browser. Die Seiten funktionieren lokal und auf einem statischen Webserver. Der Lernfortschritt wird pro Kapitel im jeweiligen Browser gespeichert, sofern der Browser dies zulässt.
 
@@ -10,7 +10,7 @@ Die native App verwendet dieselben Lerninhalte und funktioniert offline. Die And
 
 ## Inhalte bearbeiten
 
-1. Bearbeite `inhalte/kapitel-01.json`. Weitere Kapitel erhalten eine eigene JSON-Datei nach demselben Aufbau. Die Fragen stehen in der Reihenfolge des Skripts.
+1. Bearbeite die passende Kapiteldatei in `inhalte/`. Die Fragen stehen in der Reihenfolge des Skripts. Je Frage verweist `original` auf die zugehörigen Antwortabschnitte in `inhalte/ausarbeitung.json`. Die Ausarbeitungsausschnitte liegen in `assets/ausarbeitung/`.
 2. Lege Ausschnitte aus dem Vorlesungsskript in `assets/kapitel-XX/` ab und ergänze die jeweilige Abbildungsnummer, Seitenzahl und Beschreibung in der Kapiteldatei. Mit `heroFigure` wählst du eine dieser Abbildungen als Titelbild.
 3. Führe `python3 scripts/build.py` aus. Der Skriptlauf aktualisiert die Startseite und die einzelnen Kapitelseiten. Die fertigen HTML-Dateien werden mit eingecheckt.
 
@@ -26,6 +26,6 @@ Beispiel für ein HTML-Fragment in einem Antworttext:
 
 Beim Einfügen in eine JSON-Zeichenkette werden Anführungszeichen und Backslashes wie üblich maskiert. Mehrzeilige Herleitungen verwenden die KaTeX-Umgebung `aligned`.
 
-Die Lernantworten beziehen sich auf das Skript von Robert Schürhuber. Die Bildausschnitte sind mit Skriptseite und Abbildungsnummer gekennzeichnet.
+Die Erklärungen beziehen sich auf das Vorlesungsskript von Robert Schürhuber vom 12.11.2026. Die Ausarbeitung vom Mai 2026 steht als Originalausschnitt mit Seitennachweis und kopierbarem PDF-Text bei den zugeordneten Fragen. Skriptabbildungen tragen Abbildungsnummer und Seitenzahl.
 
 Startseitenfoto von [vencav](https://depositphotos.com/photo/solar-panels-with-wind-turbines-and-electricity-pylon-at-sunset-90992888.html), wie bereitgestellt. [Bildfassung beim Africa Energy Portal](https://africa-energy-portal.org/news/uk-invest-ps10-million-low-carbon-energy-projects-nigeria).

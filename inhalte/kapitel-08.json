@@ -1,0 +1,377 @@
+{
+  "slug": "kapitel-08",
+  "number": 8,
+  "title": "Sicherheit und Schutzmaßnahmen",
+  "summary": "Körperströme und Erdung einordnen, Schutzmaßnahmen erklären und TN-, TT- und IT-Systeme unterscheiden.",
+  "source": "Robert Schürhuber, Grundlagen der Elektrischen Energiesysteme (432.000), Fassung vom 12.11.2026",
+  "questionPages": "490–492",
+  "heroFigure": 5,
+  "searchExample": "z. B. Erdungswiderstand, PEN, FI",
+  "sections": [
+    [
+      1,
+      "Wirkung von Körperströmen"
+    ],
+    [
+      6,
+      "Erdung"
+    ],
+    [
+      12,
+      "Schutz gegen elektrischen Schlag"
+    ],
+    [
+      16,
+      "Niederspannungs-Netzsysteme"
+    ],
+    [
+      23,
+      "Spannungsabfall und Hausanschluss"
+    ]
+  ],
+  "figures": {
+    "5": [
+      436,
+      "Fehler am Schutzleiter-verbundenen Gerät mit Körperstrompfad"
+    ],
+    "6": [
+      436,
+      "Ersatzschaltung zur Berührungs- und Fehlerspannung"
+    ],
+    "21": [
+      462,
+      "Niederspannungs-Netzsysteme TN-C-S, TT und IT"
+    ],
+    "35": [
+      481,
+      "Zeigerdiagramm des Spannungsabfalls an einer Niederspannungsleitung"
+    ],
+    "37": [
+      489,
+      "Schematischer Aufbau eines typischen Hausanschlusses"
+    ],
+    "1": [
+      430,
+      "Strom-Zeit-Bereiche nach IEC 60479"
+    ],
+    "11": [
+      445,
+      "Oberflächenpotential und Schrittspannung bei verschiedenen Erdertiefen"
+    ],
+    "12": [
+      446,
+      "Potentialverlauf und Schrittspannung beim Halbkugelerder"
+    ],
+    "17": [
+      456,
+      "Doppelte Isolierung, Schutztrennung, SELV und PELV"
+    ]
+  },
+  "questions": [
+    {
+      "n": 1,
+      "prompts": [
+        "Was verstehen Sie unter einem elektrischen Schlag und welche Auswirkungen hat ein Stromfluss durch den Körper?",
+        "Welche Gefahren gehen von Störlichtbögen aus?"
+      ],
+      "explanation": "<p>Der elektrische Schlag ist die körperliche Wirkung von Stromfluss. Mögliche Folgen sind Muskelkrämpfe und Loslassunfähigkeit, Atemstillstand, Herzkammerflimmern und innere oder äußere Verbrennungen. Störlichtbögen gefährden auch ohne direkten Strompfad durch den Körper durch Strahlung, Hitze, Druck und weggeschleudertes Material.</p>",
+      "pages": "429–430",
+      "original": [
+        "8-1"
+      ]
+    },
+    {
+      "n": 2,
+      "prompts": [
+        "Welche Faktoren beeinflussen die Wirkung von Körperströmen? Geben Sie einen Richtwert für die Stromstärke an, ab dem tödliche Stromwirkungen möglich sind.",
+        "Skizzieren Sie die Strom/Zeit-Bereiche nach IEC 60479 und erläutern Sie die Bereiche AC1 bis AC4.",
+        "Was versteht man unter dem Herzstromfaktor?"
+      ],
+      "explanation": "<p>Gefährdung hängt von Stromstärke, Dauer, Frequenz, Stromweg und Körperzustand ab. Das Skript nennt etwa 0,5 mA als Wahrnehmungsrichtwert, 10 mA als Loslassschwelle und etwa 40 mA als Größenordnung, ab der bei entsprechender Dauer und Stromweg Kammerflimmern möglich ist. Im IEC-60479-Diagramm bedeutet AC-1 typischerweise keine Reaktion, AC-2 Wahrnehmung ohne gewöhnlich schädliche Wirkung, AC-3 starke Muskelreaktionen und mögliche reversible Störungen, AC-4 zunehmende Wahrscheinlichkeit schwerer Wirkungen einschließlich Kammerflimmern. Der Herzstromfaktor bewertet den Stromweg relativ zum Referenzweg linke Hand zu Füßen. Bei AC-4 markieren die Teilbereiche steigende Flimmerwahrscheinlichkeiten von bis zu 5 %, bis zu 50 % und über 50 %; die Referenzschwelle wird für einen anderen Stromweg mit <span class=\"math-inline\" data-tex=\"I_\\mathrm{h}=I_\\mathrm{ref}/HF\">I_\\mathrm{h}=I_\\mathrm{ref}/HF</span> umgerechnet.</p>",
+      "pages": "430–432",
+      "fig": [
+        1
+      ],
+      "original": [
+        "8-2"
+      ]
+    },
+    {
+      "n": 3,
+      "prompts": [
+        "Was sind die Berührungsspannung, die Leerlauf-Berührungsspannung und die Fehlerspannung und welche Grenzwerte sind für diese einzuhalten?",
+        "Warum werden Grenzwerte für Spannungen festgelegt, obwohl der Körperstrom die Gefährdung bestimmt?",
+        "Warum gilt stets U_T ≤ U_F?"
+      ],
+      "explanation": "<p>Fehlerspannung liegt im Fehlerfall zwischen Körper eines Betriebsmittels und Bezugserde. Leerlauf-Berührungsspannung liegt vor Berührung zwischen den möglichen Berührungspunkten, Berührungsspannung bei belastendem Körperstrom. Im Skript: dauernd zulässig 50 V AC bzw. 120 V DC, österreichischer Grenzwert der Fehlerspannung in der dargestellten NS-Betrachtung 65 V AC (international 50 V) bzw. 120 V DC. Spannungen lassen sich am Fehlerort vorab messen oder berechnen; der Körperstrom hängt von der individuellen Impedanz ab. Im betrachteten passiven Pfad fällt nur ein Teil der Fehlerspannung am Körper ab, <span class=\"math-inline\" data-tex=\"U_T\\le U_F\">U_T\\le U_F</span>.</p>",
+      "pages": "434–437",
+      "fig": [
+        5,
+        6
+      ],
+      "original": [
+        "8-3"
+      ]
+    },
+    {
+      "n": 4,
+      "prompts": [
+        "Geben Sie einen Richtwert für die Körperimpedanz an und erläutern Sie, von welchen Einflussgrößen diese abhängt."
+      ],
+      "explanation": "<p>Als Überschlagswert dient etwa <span class=\"math-inline\" data-tex=\"1\\,000\\,\\Omega\">1\\,000\\,\\Omega</span>, kein universeller Körperwiderstand. Hautzustand, Stromweg, Kontaktfläche, Druck, Spannung und Frequenz ändern die Größe. Feuchtigkeit und größere Berührungsfläche senken sie häufig. Die Hautimpedanz ist nichtlinear und kann bei höherer Spannung stark abnehmen.</p>",
+      "pages": "432–434",
+      "original": [
+        "8-4"
+      ]
+    },
+    {
+      "n": 5,
+      "prompts": [
+        "Schätzen Sie die Berührungsspannung und den Körperstrom bei einem Körperschluss eines Gerätes im 230/400-V-Netz ab. Welche Schlussfolgerung ziehen Sie daraus?"
+      ],
+      "explanation": "<p>Im Skriptbeispiel beträgt die Quellspannung 230 V gegen den Sternpunkt. Der Spannungsteiler im Fehlerkreis ergibt vor Berührung etwa 112,2 V, mit Körperpfad etwa 111,5 V. Ein Spannungsteiler aus <span class=\"math-inline\" data-tex=\"0{,}21\\,\\Omega\">0{,}21\\,\\Omega</span> Zuleitungswiderstand und <span class=\"math-inline\" data-tex=\"0{,}2\\,\\Omega\">0{,}2\\,\\Omega</span> im PE/PEN-Pfad liefert den Leerlaufwert. Für den Körperpfad bilden <span class=\"math-inline\" data-tex=\"1\\,000\\,\\Omega\">1\\,000\\,\\Omega</span> Körperwiderstand und <span class=\"math-inline\" data-tex=\"6\\,\\Omega\">6\\,\\Omega</span> Erderwiderstände einen weiteren Spannungsteiler. Damit fließen durch den Körper rund 112 mA. Dieser Modellfall liegt deutlich über 50 V und kann bei längerer Dauer tödlich sein. Deshalb muss der Fehler rasch automatisch abgeschaltet werden; die genaue Spannung hängt von den Impedanzen des Fehlerpfades ab.</p>",
+      "pages": "436–438",
+      "fig": [
+        5,
+        6
+      ],
+      "original": []
+    },
+    {
+      "n": 6,
+      "prompts": [
+        "Beschreiben Sie anhand eines Beispiels die grundsätzliche Funktion der Erdung und definieren Sie in diesem Zusammenhang die Begriffe Berührungsspannung, Schrittspannung und ferne Erde.",
+        "Was versteht man unter Schutzerdung, Betriebserdung und Funktionserdung?"
+      ],
+      "explanation": "<p>Ein Gehäusefehler in einer Hochspannungsanlage leitet über den Erder einen Strom ins Erdreich. Das Gelände um den Erder bekommt ein räumlich veränderliches Potential. Ferne Erde ist das Bezugspotential außerhalb dieses Einflusses; Berührungs- und Schrittspannung sind überbrückte Potentialdifferenzen. Schutzerdung dient dem Personenschutz, Betriebserdung z. B. der definierten Sternpunktbehandlung, Funktionserdung z. B. Signalbezug und EMV.</p>",
+      "pages": "438–440",
+      "original": [
+        "8-5"
+      ]
+    },
+    {
+      "n": 7,
+      "prompts": [
+        "Was versteht man unter dem spezifischen Erdwiderstand, welche Werte nimmt er an und wovon hängt er ab?"
+      ],
+      "explanation": "<p>Der spezifische Erdwiderstand <span class=\"math-inline\" data-tex=\"\\rho_E\">\\rho_E</span> in Ω·m ist der Widerstand eines Würfels mit Kantenlänge 1 m zwischen zwei gegenüberliegenden Flächen. Zusammensetzung, Feuchtigkeit, Temperatur, Salzgehalt und Schichtung sind maßgeblich. Ohne Messung setzt das Skript beispielhaft 100 Ω·m an; nasse Böden sind oft deutlich leitfähiger und trockener Kies sowie Fels deutlich schlechter leitfähig. Bodenwerte können daher zwischen einigen zehn und über tausend Ω·m liegen.</p>",
+      "pages": "440–441",
+      "original": []
+    },
+    {
+      "n": 8,
+      "prompts": [
+        "Leiten Sie für einen Halbkugelerder Stromdichte, Potential, Berührungs- und Schrittspannung her und skizzieren Sie Potential und Schrittspannung in Abhängigkeit der Entfernung vom Erder.",
+        "Wie groß ist der Erdungswiderstand und in welcher Entfernung ist er praktisch erreicht?",
+        "Wie ändern sich das Oberflächenpotential und die Schrittspannung, wenn der Erder im Boden vergraben wird?"
+      ],
+      "explanation": "<p>Im homogenen Halbraum gilt <span class=\"math-inline\" data-tex=\"J(r)=I_E/(2\\pi r^2)\">J(r)=I_E/(2\\pi r^2)</span>, daraus <span class=\"math-inline\" data-tex=\"\\varphi(r)=\\rho_E I_E/(2\\pi r)\">\\varphi(r)=\\rho_E I_E/(2\\pi r)</span>. Beim Erderradius a folgt <span class=\"math-inline\" data-tex=\"R_E=\\rho_E/(2\\pi a)\">R_E=\\rho_E/(2\\pi a)</span>. Berührungsspannung ist die Differenz zwischen Erderpotential und Standortpotential; Schrittspannung ergibt sich aus <span class=\"math-inline\" data-tex=\"\\varphi(r)-\\varphi(r+s)\">\\varphi(r)-\\varphi(r+s)</span>. Das Potential fällt wie 1/r, die Schrittspannung noch schneller. Bei zehn Radien sind rund 90 % der Potentialdifferenz erreicht. Größere Verlegetiefe glättet den Oberflächenverlauf und senkt insbesondere die größte Schrittspannung.</p>",
+      "pages": "441–446",
+      "fig": [
+        11,
+        12
+      ],
+      "original": [
+        "8-6"
+      ]
+    },
+    {
+      "n": 9,
+      "prompts": [
+        "Was ist der Erdungswiderstand und welche Faktoren beeinflussen ihn? Geben Sie typische Ohmwerte an, welche für Erdungsanlagen anzustreben sind.",
+        "Warum dürfen die Erdungswiderstände benachbarter Erder nicht einfach parallel geschaltet gerechnet werden?"
+      ],
+      "explanation": "<p>Erdungswiderstand ist die Erdungsspannung geteilt durch Erdstrom im ohmschen Modell. Geometrie, Ausdehnung, Tiefe und Bodenwiderstand bestimmen ihn. Richtwerte im Skript: Haus &lt;10 Ω, besser &lt;5 Ω; Trafo &lt;2 Ω; Umspannwerk &lt;1 Ω; Hochspannungsmast &lt;20 Ω, besser &lt;10 Ω. Benachbarte Erder beeinflussen sich über überlappende Potentialfelder. Einfache Parallelschaltung unterschätzt dann häufig den Widerstand.</p>",
+      "pages": "442–452",
+      "original": [
+        "8-7"
+      ]
+    },
+    {
+      "n": 10,
+      "prompts": [
+        "Welche Erdertypen kennen Sie und wo werden diese eingesetzt?",
+        "Was versteht man unter Potentialsteuerung?"
+      ],
+      "explanation": "<p>Fundament-, Ring- und Banderder werden flächig eingesetzt, Stab- bzw. Tiefenerder erschließen tiefere Schichten, Maschenerder verteilen Erdströme in größeren Anlagen. Potentialsteuerung gestaltet den Verlauf an der Erdoberfläche, etwa durch vermaschte oder gestaffelte Erder, sodass gefährliche Schritt- und Berührungsspannungen kleiner werden.</p>",
+      "pages": "447–452",
+      "original": [
+        "8-8"
+      ]
+    },
+    {
+      "n": 11,
+      "prompts": [
+        "Wie wird die Erdungsanlage einer Hochspannungsanlage hinsichtlich des Personenschutzes überprüft?",
+        "Warum wird dabei eine Erdungsimpedanz statt eines Erdungswiderstands verwendet?"
+      ],
+      "explanation": "<p>Nach Skript aus Fehlerstrom und gemessener oder berechneter Erdungsimpedanz <span class=\"math-inline\" data-tex=\"U_E=Z_EI_E\">U_E=Z_EI_E</span> bestimmen. Liegt die Erdungsspannung unter dem Doppelten der für die Fehlerdauer zulässigen Berührungsspannung, genügt die vereinfachte Prüfung nach dem beschriebenen Ansatz. Sonst sind weitere Nachweise oder Maßnahmen erforderlich. Weit ausgedehnte Erdungssysteme haben zusätzlich zur ohmschen Wirkung auch induktive Anteile, etwa über Leiterverbindungen und Schleifen.</p>",
+      "pages": "450–452",
+      "original": []
+    },
+    {
+      "n": 12,
+      "prompts": [
+        "Formulieren und erklären Sie die 5 Sicherheitsregeln.",
+        "In welcher Reihenfolge werden Erdungs- und Kurzschlussvorrichtungen angeschlossen und warum?"
+      ],
+      "explanation": "<p>Die fünf Regeln lauten Freischalten, gegen Wiedereinschalten sichern, Spannungsfreiheit feststellen, erden und kurzschließen, benachbarte unter Spannung stehende Teile abdecken oder abschranken. Nach festgestellter Spannungsfreiheit wird die Vorrichtung zuerst mit der Erde und dann mit den Anlagenteilen verbunden: erst erden, dann kurzschließen. Dadurch hat die Vorrichtung beim Annähern an die Leiter bereits einen definierten Erdbezug. Anwendung und Ausnahmen gehören zu den Aufgaben qualifizierter Fachkräfte nach den anwendbaren Regeln.</p>",
+      "pages": "453–455",
+      "original": [
+        "8-9"
+      ]
+    },
+    {
+      "n": 13,
+      "prompts": [
+        "Erklären Sie das dreistufige Schutzkonzept und geben Sie Beispiele der Realisierung an.",
+        "Was ist der Unterschied zwischen direktem und indirektem Berühren?"
+      ],
+      "explanation": "<p>Basisschutz verhindert direktes Berühren eines im Normalbetrieb aktiven Teils, etwa durch Isolierung. Fehlerschutz verhindert gefährliche Körperströme beim Berühren eines leitfähigen Gehäuses, das erst durch einen Fehler Spannung führt, etwa durch Schutzleiter und automatische Abschaltung. Zusatzschutz mindert das verbleibende Risiko, etwa durch einen RCD mit höchstens 30 mA in den dafür vorgesehenen Stromkreisen.</p>",
+      "pages": "453–459",
+      "original": [
+        "8-10"
+      ]
+    },
+    {
+      "n": 14,
+      "prompts": [
+        "Erklären Sie die Schutzmaßnahmen doppelte Isolierung, Schutztrennung, SELV und PELV."
+      ],
+      "explanation": "<p>Doppelte oder verstärkte Isolierung trennt aktive Teile zuverlässig von berührbaren Teilen (Schutzklasse II). Schutztrennung versorgt einen getrennten Stromkreis über eine sichere elektrische Trennung, typischerweise einen Trenntransformator. SELV und PELV verwenden Schutzkleinspannung und sichere Trennung. Bei SELV besteht keine beabsichtigte Erdverbindung, bei PELV ist eine Erdung zulässig.</p>",
+      "pages": "455–457",
+      "fig": [
+        17
+      ],
+      "original": []
+    },
+    {
+      "n": 15,
+      "prompts": [
+        "Erklären Sie die Funktionsweise einer Fehlerstrom-Schutzeinrichtung.",
+        "Warum darf der Schutzleiter nicht durch den Summenstromwandler geführt werden?",
+        "Wann ist eine Fehlerstrom-Schutzeinrichtung als Zusatzschutz vorzusehen?"
+      ],
+      "explanation": "<p>Der Summenstromwandler erfasst alle aktiven Leiter einschließlich N. Im fehlerfreien Betrieb summieren sich die Ströme zu null. Fließt ein Teil außerhalb zurück, löst der RCD auf den Differenzstrom aus. Der PE verläuft außerhalb des Wandlers, damit Fehlerstrom über PE den Differenzstrom nicht kompensiert. Als Zusatzschutz nennt das Skript die erfassten Steckdosenendstromkreise. Bei einer Leiter-Erde-Spannung von 230 V gilt dafür <span class=\"math-inline\" data-tex=\"I_{\\Delta n}\\le30\\,\\mathrm{mA}\">I_{\\Delta n}\\le30\\,\\mathrm{mA}</span>. Ein Fehler zwischen zwei aktiven Leitern kann ohne Differenzstrom bleiben.</p>",
+      "pages": "456–459",
+      "original": [
+        "8-11"
+      ]
+    },
+    {
+      "n": 16,
+      "prompts": [
+        "Geben Sie die verschiedenen AC-Niederspannungs-Netzsysteme an (Skizze) und erläutern Sie die Funktion der einzelnen Leiter.",
+        "Wofür stehen die Buchstaben in der Kurzbezeichnung?",
+        "Wie sind die Leiter gekennzeichnet und welche Leiter dürfen nicht geschaltet werden?"
+      ],
+      "explanation": "<p>Erster Buchstabe: Verbindung der Stromquelle zum Erdpotential (T direkt geerdet, I isoliert oder hochohmig). Zweiter Buchstabe: Körper direkt lokal geerdet (T) oder mit dem geerdeten Netzpunkt verbunden (N). TN-C führt PEN gemeinsam, TN-S führt PE und N getrennt, TN-C-S trennt ab einem Punkt. PE ist grün-gelb, N blau; PEN ist entsprechend seiner Kombinationsfunktion gekennzeichnet. PE und PEN werden nicht geschaltet; N ist aktiver Leiter und je nach System und Gerät gemeinsam mit den übrigen aktiven Leitern schaltbar.</p>",
+      "pages": "459–462",
+      "fig": [
+        21
+      ],
+      "original": [
+        "8-12"
+      ]
+    },
+    {
+      "n": 17,
+      "prompts": [
+        "Erklären Sie den Zusammenhang zwischen Schleifenimpedanz und Abschaltbedingung beim TT-System und beim TN-System.",
+        "Wie wird die Schleifenimpedanz gemessen?",
+        "Warum wird im TT-System der Fehlerschutz meist mit Fehlerstrom-Schutzeinrichtungen realisiert?"
+      ],
+      "explanation": "<p>Im TN-System muss <span class=\"math-inline\" data-tex=\"Z_s I_a\\le U_0\">Z_s I_a\\le U_0</span> erfüllt sein, damit die Überstrom-Schutzeinrichtung innerhalb der geforderten Zeit abschaltet. Eine geeignete Schleifenmessung bestimmt aus definierter Belastung und Spannungsänderung die Impedanz entlang des Fehlerpfades. Im TT-System erhöhen die Erderimpedanzen die Schleifenimpedanz oft so stark, dass Überstromschutz allein nicht schnell genug abschaltet. Mit RCD ist typischer funktionaler Zusammenhang <span class=\"math-inline\" data-tex=\"R_A I_{\\Delta n}\\le U_L\">R_A I_{\\Delta n}\\le U_L</span> bei den anwendbaren Randbedingungen.</p>",
+      "pages": "463–473",
+      "original": [
+        "8-13"
+      ]
+    },
+    {
+      "n": 18,
+      "prompts": [
+        "Erklären Sie die Spannungsverhältnisse bei einem Erdkurzschluss bzw. einem Kurzschluss zwischen Außenleiter und PEN-Leiter im TN-System.",
+        "Warum soll der PEN-Leiter möglichst oft geerdet werden?"
+      ],
+      "explanation": "<p>Bei einem Erdkurzschluss bestimmt die Aufteilung zwischen Netz- und Anlagenerdung das Potential gegenüber ferner Erde. Beim Außenleiter-PEN-Kurzschluss liegt der PEN-Potentialanstieg im vereinfachten Fall gleicher Leiterimpedanzen bei etwa halber Sternspannung. Wiederholte Erdung des PEN begrenzt die Potentialanhebung; sie ersetzt eine sichere PEN-Verbindung nicht.</p>",
+      "pages": "467–474",
+      "original": [
+        "8-14"
+      ]
+    },
+    {
+      "n": 19,
+      "prompts": [
+        "Erklären Sie die Aufgabe des Schutzpotentialausgleichs.",
+        "Welche Teile werden an die Haupterdungsschiene angeschlossen?"
+      ],
+      "explanation": "<p>Der Schutzpotentialausgleich verbindet fremde leitfähige Teile und Schutzleiter mit der Haupterdungsschiene, um Potentialdifferenzen zu senken. Typisch sind Erdungsleiter, Schutzpotentialausgleichsleiter und eingeführte leitfähige Versorgungssysteme bzw. geeignete metallene Konstruktionsteile. Die Skizze hilft, Erdung und Verbindung von Körpern auseinanderzuhalten.</p>",
+      "pages": "469–476",
+      "original": [
+        "8-15"
+      ]
+    },
+    {
+      "n": 20,
+      "prompts": [
+        "Welche Auswirkungen hat im TN-System eine Unterbrechung des PEN-Leiters bzw. des PE-Leiters?"
+      ],
+      "explanation": "<p>PEN-Unterbrechung trennt zugleich Neutral- und Schutzfunktion. Bei unsymmetrischer Belastung verschiebt sich der Laststernpunkt; Gehäuse können gefährliches Potential annehmen und Geräte Über- bzw. Unterspannung sehen. Eine PE-Unterbrechung fällt im Normalbetrieb häufig nicht auf, nimmt aber im Fehlerfall den vorgesehenen niederohmigen Rückweg und damit die Schutzwirkung.</p>",
+      "pages": "473–476",
+      "original": [
+        "8-16"
+      ]
+    },
+    {
+      "n": 21,
+      "prompts": [
+        "In welchem NS-Netzsystem muss in Österreich die Schutzmaßnahme Nullung angewandt werden und welche Bedingungen müssen dabei erfüllt werden?"
+      ],
+      "explanation": "<p>Die Nullung ist die Schutzmaßnahme im dafür zur Verfügung gestellten TN-System. Das Skript unterscheidet die Bedingungen für Abschaltung, Erdung und Verlegung. Der Fehlerstrom über PE/PEN muss die automatische Abschaltung ermöglichen, die Erdungsanlage soll das PEN-Potential begrenzen, und die Schutzleiterverbindungen einschließlich Querschnitten und Kontinuität müssen sichergestellt sein.</p>",
+      "pages": "468–476",
+      "original": [
+        "8-17"
+      ]
+    },
+    {
+      "n": 22,
+      "prompts": [
+        "Erläutern Sie die Vor- und Nachteile eines IT-Systems und geben Sie typische Anwendungen an.",
+        "Wovon hängt der Fehlerstrom bei einem ersten Fehler ab und welche Größenordnung hat er?",
+        "Welche Spannung nehmen die nicht fehlerbehafteten Leiter gegen Erde an?"
+      ],
+      "explanation": "<p>Im IT-System bleibt die Versorgung beim ersten Erdfehler oft erhalten und ein Isolationsüberwachungsgerät meldet ihn. Der erste Fehlerstrom hängt von der Gesamtkapazität gegen Erde, Isolationsimpedanzen und gegebenenfalls der bewussten Sternpunkterdungsimpedanz ab, typischerweise klein gegenüber einem niederohmigen TN-Kurzschluss. Das Skriptbeispiel für ein 400-V-Kabelnetz ergibt rund 0,16 A bei 2 km und rund 0,82 A bei 10 km, unter sonst gleichen Annahmen. Die gesunden Außenleiter können gegen Erde bis nahe zur Außenleiterspannung ansteigen. Ein zweiter Fehler kann einen hohen Kurzschlussstrom verursachen. Anwendungen sind Bereiche mit hoher Anforderung an Versorgungskontinuität, etwa bestimmte medizinische Räume.</p>",
+      "pages": "477–480",
+      "original": [
+        "8-18"
+      ]
+    },
+    {
+      "n": 23,
+      "prompts": [
+        "Geben Sie eine Formel zur Abschätzung des Spannungsabfalls an einer Niederspannungsleitung an (Zeigerdiagramm). Verbessert oder verschlechtert sich die Abschätzung, wenn der Leistungsfaktor sinkt?",
+        "Welcher Grenzwert gilt für den Spannungsabfall in Verbraucheranlagen?"
+      ],
+      "explanation": "<p>Im Skript gilt für eine Niederspannungsleitung näherungsweise <span class=\"math-inline\" data-tex=\"\\Delta U\\approx I(R_L\\cos\\varphi+X_L\\sin\\varphi)\">\\Delta U\\approx I(R_L\\cos\\varphi+X_L\\sin\\varphi)</span> für den betrachteten Strang bzw. mit entsprechendem Verkettungsfaktor. Die vereinfachte reine R-Näherung wird bei sinkendem induktivem Leistungsfaktor schlechter, weil der X-Term relativ zunimmt. Für den betrachteten Abschnitt Zählerstelle bis Verbraucher setzt das Skript <span class=\"math-inline\" data-tex=\"\\Delta u&lt;3\\,\\%\">\\Delta u&lt;3\\,\\%</span> an.</p>",
+      "pages": "481–487",
+      "fig": [
+        35
+      ],
+      "original": [
+        "8-19"
+      ]
+    },
+    {
+      "n": 24,
+      "prompts": [
+        "Beschreiben Sie den Aufbau eines typischen Hausanschlusses von der Ortsnetzstation bis zum Endstromkreis."
+      ],
+      "explanation": "<p>Der typische Ablauf ist MS-Netz, Ortsnetztransformator, NS-Verteilnetz, Kabelverteiler/Hauszuleitung, Hausanschluss bzw. Vorzählersicherungen, Zählerverteiler, Schutzgeräte und Endstromkreis. In TN-C-S wird der PEN an der vorgesehenen Stelle in PE und N getrennt. Haupterdungsschiene verbindet die Erdungs- und Schutzpotentialausgleichsleiter. Ein RCD übernimmt Fehler-/Zusatzschutz je nach Auslegung, der Leitungsschutzschalter schützt den Stromkreis gegen Überstrom.</p>",
+      "pages": "487–489",
+      "fig": [
+        37
+      ],
+      "original": []
+    }
+  ]
+}

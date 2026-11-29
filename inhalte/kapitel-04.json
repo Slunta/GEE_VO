@@ -1,0 +1,177 @@
+{
+  "slug": "kapitel-04",
+  "number": 4,
+  "title": "Bezogene Größen",
+  "summary": "Mit per-unit-Größen rechnen, Bezugsgrößen wechseln und Transformatoren sowie Maschinen normieren.",
+  "source": "Robert Schürhuber, Grundlagen der Elektrischen Energiesysteme (432.000), Fassung vom 12.11.2026",
+  "questionPages": "182–183",
+  "heroFigure": 1,
+  "searchExample": "z. B. Bezugsimpedanz, pu, 7",
+  "sections": [
+    [
+      1,
+      "Motivation"
+    ],
+    [
+      4,
+      "Bezogene Darstellung in der Energietechnik"
+    ],
+    [
+      6,
+      "Wechsel des Bezugssystems"
+    ],
+    [
+      7,
+      "Bezogene Größen und Transformatoren"
+    ],
+    [
+      8,
+      "Spitzenwerte als Bezugswerte"
+    ]
+  ],
+  "figures": {
+    "1": [
+      166,
+      "Harmonische Schwingung in physikalischen und bezogenen Größen"
+    ],
+    "2": [
+      166,
+      "RLC-Reihenschwingkreis"
+    ],
+    "4": [
+      171,
+      "Einlinienschaltbild und einsträngige Ersatzschaltung"
+    ]
+  },
+  "questions": [
+    {
+      "n": 1,
+      "prompts": [
+        "Wie sind bezogene Größen definiert und warum werden sie verwendet?",
+        "Wie werden bezogene Größen gekennzeichnet?",
+        "Was ist beim Rechnen mit bezogenen Größen in Prozent zu beachten?"
+      ],
+      "explanation": "<p>Eine bezogene Größe ist der Quotient aus physikalischer Größe und gleichartiger Bezugsgröße. Beispiel: <span class=\"math-inline\" data-tex=\"u=U/U_\\mathrm{B}=0{,}95\\,\\mathrm{pu}=95\\,\\%\">u=U/U_\\mathrm{B}=0{,}95\\,\\mathrm{pu}=95\\,\\%</span>. Kleinbuchstaben, ein Überstrich oder die Angabe pu kennzeichnen bezogene Werte. Beim Rechnen 95 % als 0,95 einsetzen. Bei einer Rückrechnung mit der Bezugsgröße multiplizieren.</p>",
+      "pages": "165–166",
+      "fig": [
+        1
+      ],
+      "original": [
+        "4-1"
+      ]
+    },
+    {
+      "n": 2,
+      "prompts": [
+        "Was sind die Vor- und Nachteile bei Verwendung bezogener Größen?"
+      ],
+      "explanation": "<p>Die Normierung macht Werte verschiedener Spannungsebenen vergleichbar, hält Impedanzen oft in einem übersichtlichen Zahlenbereich und kann ideale Transformatoren aus dem Ersatznetz entfernen. Bezugsgrößen müssen dokumentiert und bei unterschiedlichen Basen umgerechnet werden. Auch wenn beide Werte einheitenlos aussehen, darf man etwa eine bezogene Spannung und einen bezogenen Strom nicht addieren.</p>",
+      "pages": "165–169",
+      "original": [
+        "4-2"
+      ]
+    },
+    {
+      "n": 3,
+      "prompts": [
+        "Wie kann eine Differentialgleichung durch geschickte Wahl der Bezugsgrößen vereinfacht werden?"
+      ],
+      "explanation": "<p>Setze <span class=\"math-inline\" data-tex=\"y=i/I_\\mathrm{B}\">y=i/I_\\mathrm{B}</span>, <span class=\"math-inline\" data-tex=\"x=u_q/U_\\mathrm{B}\">x=u_q/U_\\mathrm{B}</span> und <span class=\"math-inline\" data-tex=\"\\tau=t/t_\\mathrm{B}\">\\tau=t/t_\\mathrm{B}</span>. Aus der Maschengleichung folgt nach Differenzieren <span class=\"math-inline\" data-tex=\"LC\\,\\ddot i+RC\\,\\dot i+i=C\\,\\dot u_q\">LC\\,\\ddot i+RC\\,\\dot i+i=C\\,\\dot u_q</span>. Nach der Kettenregel wird jede Ableitung nach <span class=\"math-inline\" data-tex=\"t\">t</span> zu <span class=\"math-inline\" data-tex=\"t_\\mathrm{B}^{-1}\\mathrm d/\\mathrm d\\tau\">t_\\mathrm{B}^{-1}\\mathrm d/\\mathrm d\\tau</span>. Beim RLC-Reihenschwingkreis werden mit <span class=\"math-inline\" data-tex=\"t_\\mathrm{B}=L/R\">t_\\mathrm{B}=L/R</span> und <span class=\"math-inline\" data-tex=\"U_\\mathrm{B}/I_\\mathrm{B}=R\">U_\\mathrm{B}/I_\\mathrm{B}=R</span> zwei Koeffizienten gleich eins. Ableitung nach der bezogenen Zeit kennzeichnest du mit einem Strich. Es bleibt <span class=\"math-inline\" data-tex=\"y&#x27;&#x27;+y&#x27;+[L/(R^2C)]y=x&#x27;\">y&#x27;&#x27;+y&#x27;+[L/(R^2C)]y=x&#x27;</span>. Das Beispiel zeigt den Vorteil: Die Zahl der unabhängigen dimensionslosen Parameter sinkt.</p>",
+      "pages": "166–167",
+      "fig": [
+        2
+      ],
+      "original": []
+    },
+    {
+      "n": 4,
+      "prompts": [
+        "Welche Bezugsgrößen sind in der elektrischen Energietechnik üblich?",
+        "Wie viele Bezugsgrößen können frei gewählt werden?",
+        "Wie unterscheiden sich ein- und dreisträngige Bezugsgrößen, und wann werden sie jeweils verwendet?",
+        "Wie wird eine Impedanz von Ohm in pu umgerechnet?"
+      ],
+      "explanation": "<p>Von <span class=\"math-inline\" data-tex=\"U_\\mathrm{B},I_\\mathrm{B},S_\\mathrm{B},Z_\\mathrm{B}\">U_\\mathrm{B},I_\\mathrm{B},S_\\mathrm{B},Z_\\mathrm{B}</span> sind zwei frei wählbar. Bei drei Strängen sind <span class=\"math-inline\" data-tex=\"U_\\mathrm{B}\">U_\\mathrm{B}</span> die Außenleiterspannung und <span class=\"math-inline\" data-tex=\"S_\\mathrm{B}\">S_\\mathrm{B}</span> die Gesamtscheinleistung, also <span class=\"math-inline\" data-tex=\"I_\\mathrm{B}=S_\\mathrm{B}/(\\sqrt3U_\\mathrm{B})\">I_\\mathrm{B}=S_\\mathrm{B}/(\\sqrt3U_\\mathrm{B})</span> und <span class=\"math-inline\" data-tex=\"Z_\\mathrm{B}=U_\\mathrm{B}^2/S_\\mathrm{B}\">Z_\\mathrm{B}=U_\\mathrm{B}^2/S_\\mathrm{B}</span>. Einsträngig verwendet man Sternspannung und Strangleistung (Gesamtleistung durch drei), dann <span class=\"math-inline\" data-tex=\"I_\\mathrm{B}=S_\\mathrm{B}/U_\\mathrm{B}\">I_\\mathrm{B}=S_\\mathrm{B}/U_\\mathrm{B}</span>. Beide führen zur gleichen Bezugsimpedanz. Eine Impedanz in Ohm wird durch Division durch <span class=\"math-inline\" data-tex=\"Z_\\mathrm{B}\">Z_\\mathrm{B}</span> zu pu.</p>",
+      "pages": "168–170",
+      "fig": [
+        4
+      ],
+      "original": [
+        "4-3"
+      ]
+    },
+    {
+      "n": 5,
+      "prompts": [
+        "Wie lauten das ohmsche Gesetz und die Leistungsbeziehung im pu-System?"
+      ],
+      "explanation": "<p>Bei konsistenten Bezugsgrößen werden <span class=\"math-inline\" data-tex=\"\\Delta u=zi\">\\Delta u=zi</span> und <span class=\"math-inline\" data-tex=\"\\underline{s}=\\underline{u}\\,\\underline{i}^{*}\">\\underline{s}=\\underline{u}\\,\\underline{i}^{*}</span> im einsträngigen Modell dimensionslos. Die Faktoren <span class=\"math-inline\" data-tex=\"3\">3</span> bzw. <span class=\"math-inline\" data-tex=\"\\sqrt3\">\\sqrt3</span> in den physikalischen Leistungsbeziehungen kürzen sich bei passenden Drehstrombasen. Bei einem Phasor der Außenleiterspannung ist sein relativer Winkel zur Sternspannung weiterhin zu beachten.</p>",
+      "pages": "169–171",
+      "original": [
+        "4-3"
+      ]
+    },
+    {
+      "n": 6,
+      "prompts": [
+        "Wie wird die bezogene Impedanz beim Wechsel des Bezugssystems umgerechnet?",
+        "Warum ist eine Umrechnung notwendig?"
+      ],
+      "explanation": "<p>Zuerst die physikalische Impedanz bestimmen oder gedanklich beibehalten: <span class=\"math-inline\" data-tex=\"Z=z_\\text{alt}U_\\text{alt}^{2}/S_\\text{alt}\">Z=z_\\text{alt}U_\\text{alt}^{2}/S_\\text{alt}</span>. Danach durch die neue Basis teilen: <span class=\"math-inline\" data-tex=\"z_\\text{neu}=z_\\text{alt}(S_\\text{neu}/S_\\text{alt})(U_\\text{alt}/U_\\text{neu})^2\">z_\\text{neu}=z_\\text{alt}(S_\\text{neu}/S_\\text{alt})(U_\\text{alt}/U_\\text{neu})^2</span>. Die Umrechnung ist nötig, damit Netzkomponenten auf derselben Basis addiert werden.</p>",
+      "pages": "172–173",
+      "original": [
+        "4-4"
+      ]
+    },
+    {
+      "n": 7,
+      "prompts": [
+        "Wie wird die bezogene Impedanz über einen Transformator umgerechnet?",
+        "Unter welchen Bedingungen sind die pu-Impedanzen auf beiden Seiten eines Transformators gleich, und welchen Vorteil bietet das?",
+        "Was ist zu beachten, wenn die Übersetzung eines Transformators nicht dem Verhältnis der Bezugsspannungen entspricht?"
+      ],
+      "explanation": "<p>Mit tatsächlicher Übersetzung <span class=\"math-inline\" data-tex=\"t=U_1/U_2\">t=U_1/U_2</span> gilt <span class=\"math-inline\" data-tex=\"Z_1=t^2Z_2\">Z_1=t^2Z_2</span>. Bei gleicher Leistungsbasis und <span class=\"math-inline\" data-tex=\"U_{\\mathrm{B},1}/U_{\\mathrm{B},2}=t\">U_{\\mathrm{B},1}/U_{\\mathrm{B},2}=t</span> sind beide pu-Impedanzen gleich. Sonst gilt <span class=\"math-inline\" data-tex=\"z_1=z_2[tU_{\\mathrm{B},2}/U_{\\mathrm{B},1}]^2\">z_1=z_2[tU_{\\mathrm{B},2}/U_{\\mathrm{B},1}]^2</span> bei gleicher Leistungsbasis. Dann bleibt ein idealer Übertrager mit der bezogenen Übersetzung im Modell oder die Spannungsbasen werden passend gewählt.</p>",
+      "pages": "174–175",
+      "original": [
+        "4-4"
+      ]
+    },
+    {
+      "n": 8,
+      "prompts": [
+        "Für welche Anwendungen ist die Verwendung von Spitzenwerten als Bezugswerte üblich?"
+      ],
+      "explanation": "<p>Spitzenwerte sind bei Momentanwerten und transienten Vorgängen, Isolationsbeanspruchung, in Elektronik und Hochfrequenz sowie bei magnetischer Sättigung in elektrischen Maschinen sinnvoll. Für einen Sinus ist der Spitzenwert <span class=\"math-inline\" data-tex=\"\\sqrt2\">\\sqrt2</span>-mal der Effektivwert. Die beiden Basen dürfen nicht gemischt werden.</p>",
+      "pages": "176–177",
+      "original": [
+        "4-5"
+      ]
+    },
+    {
+      "n": 9,
+      "prompts": [
+        "Welche Bezugswerte werden bei elektrischen Maschinen verwendet?",
+        "Wie wird die Bemessungsscheinleistung eines Motors bestimmt?",
+        "Wie hängen Bezugs-Strangspannung, Bezugs-Strangstrom und Bezugs-Strangimpedanz von der Wicklungsschaltung ab?"
+      ],
+      "explanation": "<p>Beim Generator steht die Bemessungsscheinleistung auf dem Schild, beim Motor typischerweise die mechanische Wellenleistung. Daraus folgt <span class=\"math-inline\" data-tex=\"S_r=P_r/(\\eta_r\\lambda_r)\">S_r=P_r/(\\eta_r\\lambda_r)</span>. Für die Strang-Spitzenwerte gilt im Stern <span class=\"math-inline\" data-tex=\"\\hat U=\\sqrt{2/3}U_r\">\\hat U=\\sqrt{2/3}U_r</span>, <span class=\"math-inline\" data-tex=\"\\hat I=\\sqrt2 I_r\">\\hat I=\\sqrt2 I_r</span>, im Dreieck <span class=\"math-inline\" data-tex=\"\\hat U=\\sqrt2 U_r\">\\hat U=\\sqrt2 U_r</span>, <span class=\"math-inline\" data-tex=\"\\hat I=\\sqrt{2/3}I_r\">\\hat I=\\sqrt{2/3}I_r</span>. Die Strangimpedanzbasis im Dreieck ist dreimal so groß wie im Stern.</p>",
+      "pages": "177–179",
+      "original": [
+        "4-5"
+      ]
+    },
+    {
+      "n": 10,
+      "prompts": [
+        "Welche weiteren Bezugsgrößen (z. B. für Frequenz, Zeit, Verkettungsfluss, Induktivität, Kapazität und Moment) werden verwendet und wie hängen sie zusammen?",
+        "Warum sind bezogene elektrische und mechanische Winkelgeschwindigkeit gleich?",
+        "Welchen Zahlenwert haben bezogene Induktivitäten und Kapazitäten?"
+      ],
+      "explanation": "<p>Konsistente Basen sind <span class=\"math-inline\" data-tex=\"\\omega_B=2\\pi f_B\">\\omega_B=2\\pi f_B</span>, <span class=\"math-inline\" data-tex=\"t_B=1/\\omega_B\">t_B=1/\\omega_B</span>, <span class=\"math-inline\" data-tex=\"\\Psi_B=U_B/\\omega_B\">\\Psi_B=U_B/\\omega_B</span>, <span class=\"math-inline\" data-tex=\"L_B=Z_B/\\omega_B\">L_B=Z_B/\\omega_B</span>, <span class=\"math-inline\" data-tex=\"C_B=1/(Z_B\\omega_B)\">C_B=1/(Z_B\\omega_B)</span> und <span class=\"math-inline\" data-tex=\"T_B=S_B/\\omega_{B,\\mathrm{mec}}\">T_B=S_B/\\omega_{B,\\mathrm{mec}}</span>. Mit <span class=\"math-inline\" data-tex=\"p_z\">p_z</span> Polpaaren werden sowohl die physikalische Winkelgeschwindigkeit als auch deren Basis durch <span class=\"math-inline\" data-tex=\"p_z\">p_z</span> geteilt, daher sind die pu-Werte gleich. Bei Bezugsfrequenz gilt <span class=\"math-inline\" data-tex=\"l=x_L\">l=x_L</span> und <span class=\"math-inline\" data-tex=\"c=1/|x_C|\">c=1/|x_C|</span>, wenn <span class=\"math-inline\" data-tex=\"|x_C|\">|x_C|</span> den Betrag der bezogenen kapazitiven Reaktanz bezeichnet.</p>",
+      "pages": "179–181",
+      "original": [
+        "4-5"
+      ]
+    }
+  ]
+}

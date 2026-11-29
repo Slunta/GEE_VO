@@ -146,6 +146,9 @@
       "prompts": [
         "Welche Möglichkeiten der elektrischen Energieübertragung kennen Sie?",
         "Warum werden zur Übertragung großer Leistungen praktisch ausschließlich leitungsgebundene Verfahren eingesetzt?"
+      ],
+      "original": [
+        "3-1"
       ]
     },
     {
@@ -162,6 +165,9 @@
         "Welche Vor- und Nachteile besitzt die Energieübertragung durch Gleichstromsysteme?",
         "Wo werden Gleichstromsysteme in der Energieübertragung heute eingesetzt, und in welchem Bereich liegen typische Spannungen, Leistungen und Entfernungen?",
         "Warum sind die meisten Seekabelverbindungen in DC-Technik ausgeführt?"
+      ],
+      "original": [
+        "3-2"
       ]
     },
     {
@@ -178,6 +184,9 @@
         "Welche Vorteile besitzt die Energieübertragung durch Drehstromsysteme gegenüber einsträngigen Wechselstromsystemen?",
         "Wodurch ist die Leistung bei einem einsträngigen Anschluss in Österreich typisch begrenzt?",
         "Welcher Vorteil ist allen Wechselstromsystemen gegenüber Gleichstromsystemen gemeinsam?"
+      ],
+      "original": [
+        "3-3"
       ]
     },
     {
@@ -194,6 +203,9 @@
         "Was ist unter den Begriffen Strang, Sternschaltung, Dreieckschaltung, Außenleiter, Sternpunktleiter, Strangspannung und Strangstrom zu verstehen?",
         "Wann spricht man von einem Neutralleiter?",
         "Welche Größe ist gemeint, wenn eine Spannung ohne Index angegeben ist?"
+      ],
+      "original": [
+        "3-5"
       ]
     },
     {
@@ -205,6 +217,9 @@
       "apply": "Ein Verbraucher zwischen L1 und N liegt an <span class=\"math-inline\" data-tex=\"230\\,\\mathrm{V}\">230 V</span>. Zwischen L1 und L2 liegen <span class=\"math-inline\" data-tex=\"400\\,\\mathrm{V}\">400 V</span>. Die Periodendauer beträgt <span class=\"math-inline\" data-tex=\"\\frac{1}{50}\\,\\mathrm s=20\\,\\mathrm{ms}\">1/50 s = 20 ms</span>.",
       "prompts": [
         "Was bedeutet die Angabe 3/N AC 400/230 V 50 Hz?"
+      ],
+      "original": [
+        "3-9"
       ]
     },
     {
@@ -220,6 +235,9 @@
       ],
       "prompts": [
         "Was verstehen Sie unter einem Drehstromsystem, was ist ein symmetrisches Drehstromsystem (Zeigerdiagramm, Zeitverlauf)?"
+      ],
+      "original": [
+        "3-4"
       ]
     },
     {
@@ -235,6 +253,9 @@
       "prompts": [
         "Leiten Sie einen Ausdruck für die Stromsumme beim symmetrischen Drehstromsystem her.",
         "Welche Konsequenz hat das Ergebnis für den Rückleiter?"
+      ],
+      "original": [
+        "3-6"
       ]
     },
     {
@@ -246,7 +267,8 @@
       "apply": "Halbierst du f bei sonst gleichen Bedingungen, braucht der Transformator im einfachen Modell den doppelten Eisenquerschnitt. Verdoppelst du f bei unveränderter Polpaarzahl und Geometrie, steigt die Synchrondrehzahl auf das Doppelte und die Fliehkraft auf das Vierfache.",
       "prompts": [
         "Warum werden in elektrischen Energiesystemen Frequenzen von 50 Hz bzw. 60 Hz verwendet? Was spricht gegen deutlich höhere bzw. deutlich niedrigere Frequenzen?"
-      ]
+      ],
+      "original": []
     },
     {
       "n": 9,
@@ -262,6 +284,9 @@
       "prompts": [
         "Wie hängen in einem symmetrischen Drehstromsystem die komplexen Effektivwerte der Sternspannungen bzw. der Außenleiterspannungen der drei Stränge untereinander zusammen? Gilt dies auch für unsymmetrische Drehstromsysteme (Zeigerdiagramm)?",
         "Wie ist der Drehoperator a definiert und welche Eigenschaften besitzt er?"
+      ],
+      "original": [
+        "3-7"
       ]
     },
     {
@@ -277,6 +302,9 @@
       ],
       "prompts": [
         "Wie hängen in einem symmetrischen Drehstromsystem bei einer Dreieckschaltung die komplexen Effektivwerte der Außenleiterströme mit den Strangströmen zusammen (Zeigerdiagramm)?"
+      ],
+      "original": [
+        "3-8"
       ]
     },
     {
@@ -290,6 +318,10 @@
         "Wie sind bei einem symmetrischen Drehstromsystem die komplexe Scheinleistung, die Wirkleistung, die Blindleistung sowie der Leistungsfaktor definiert?",
         "Welche Bedeutung haben diese Größen?",
         "Ist die Leistung im symmetrischen Drehstromsystem zeitlich konstant? Kann die Blindleistung dann als Pendelleistung zwischen Quelle und Last gedeutet werden?"
+      ],
+      "original": [
+        "3-10",
+        "3-11"
       ]
     },
     {
@@ -307,6 +339,10 @@
         "Zeichnen Sie das Zeigerdiagramm für eine ohmsch-induktive Last und zerlegen Sie den Strom in Wirk- und Blindstrom.",
         "Warum benötigt man zur Definition des Blindstroms einen Referenzspannungszeiger, und welches Vorzeichen hat der Blindstrom bei induktiver bzw. kapazitiver Last im Verbraucherbezugssystem?",
         "Warum belastet ein Blindstrom die Leitungen, obwohl er keine Wirkleistung überträgt?"
+      ],
+      "original": [
+        "3-10",
+        "3-11"
       ]
     },
     {
@@ -321,6 +357,9 @@
       ],
       "prompts": [
         "Welche Vorzeichen nehmen Wirk- und Blindleistung bei einer ohmschen, induktiven sowie kapazitiv wirkenden Quelle bzw. Last an? Welchen Einfluss hat dabei das verwendete Bezugssystem?"
+      ],
+      "original": [
+        "3-12"
       ]
     },
     {
@@ -336,6 +375,9 @@
       "prompts": [
         "Was ist eine Blindleistungskompensation und warum wird sie angewandt?",
         "Wie unterscheiden sich Kompensation in Stern- und in Dreieckschaltung hinsichtlich der benötigten Kapazität und der Bemessungsspannung der Kondensatoren?"
+      ],
+      "original": [
+        "3-13"
       ]
     },
     {
@@ -351,6 +393,9 @@
       ],
       "prompts": [
         "Was ist eine Stern-Dreieck-Transformation und auf welche Art können Sie die dazugehörigen Impedanz- bzw. Admittanzbeziehungen herleiten?"
+      ],
+      "original": [
+        "3-20"
       ]
     },
     {
@@ -367,6 +412,9 @@
       "prompts": [
         "Leiten Sie die Impedanzbeziehungen der Stern-Dreieck-Transformation für eine symmetrische Last her. Wie verhalten sich die Leistungen, wenn eine idente Last einmal in Stern und einmal in Dreieck an ein symmetrisches Drehstromsystem geschaltet wird?",
         "Wie wird dies beim Anlauf von Motoren genutzt, und welcher Nachteil ist damit verbunden?"
+      ],
+      "original": [
+        "3-21"
       ]
     },
     {
@@ -383,6 +431,9 @@
         "Was ist eine einsträngige Ersatzschaltung und wozu wird sie verwendet?",
         "Welche Voraussetzungen müssen dafür erfüllt sein?",
         "Welcher Zusammenhang besteht zwischen der Leistung im einsträngigen Ersatzschaltbild und der Drehstromleistung?"
+      ],
+      "original": [
+        "3-14"
       ]
     },
     {
@@ -402,6 +453,9 @@
         "Leiten Sie die einsträngige Ersatzschaltung einer symmetrischen Längsimpedanz, Querimpedanz, Sternschaltung und Dreieckschaltung her.",
         "Welchen Einfluss haben die Kopplungen zwischen den Strängen auf die Betriebsimpedanz bzw. Betriebsadmittanz?",
         "Warum geht die Impedanz des Sternpunktleiters nicht in die einsträngige Ersatzschaltung ein, obwohl im Ersatzstrang E1 der volle Strom fließt?"
+      ],
+      "original": [
+        "3-15"
       ]
     },
     {
@@ -417,6 +471,9 @@
       "prompts": [
         "Wodurch unterscheidet sich ein symmetrisches von einem unsymmetrischen Drehstromsystem? Welche Bedingung für die Außenleiterspannungen muss bei beiden Systemen erfüllt sein?",
         "Nennen Sie typische Fälle, in denen ein Drehstromsystem unsymmetrisch wird."
+      ],
+      "original": [
+        "3-16"
       ]
     },
     {
@@ -431,6 +488,9 @@
       ],
       "prompts": [
         "Welche Beziehungen bestehen bei einem unsymmetrischen Drehstromsystem zwischen den komplexen Effektivwerten der Sternspannungen und den Außenleiterspannungen? Gelten diese Beziehungen auch für die reellen Effektivwerte? Was bedeutet in diesem Zusammenhang „Nullspannung“?"
+      ],
+      "original": [
+        "3-17"
       ]
     },
     {
@@ -450,7 +510,8 @@
         "Wie werden die Strangströme berechnet?",
         "Was ändert sich, wenn ein Sternpunktleiter angeschlossen ist, und wann fließt in diesem ein Strom?",
         "Welche Folgen hat eine Unterbrechung des Neutralleiters im Vierleiternetz für die angeschlossenen einsträngigen Verbraucher?"
-      ]
+      ],
+      "original": []
     },
     {
       "n": 22,
@@ -464,6 +525,9 @@
       ],
       "prompts": [
         "Welche Beziehungen bestehen in einem unsymmetrischen Drehstromsystem bei einer Dreieckschaltung zwischen den komplexen Effektivwerten der Außenleiterströme und der Strangströme? Was bedeutet in diesem Zusammenhang „Nullstrom“?"
+      ],
+      "original": [
+        "3-18"
       ]
     },
     {
@@ -479,6 +543,9 @@
       "prompts": [
         "Wie berechnet sich in einem unsymmetrischen Drehstromsystem mit und ohne Sternpunktleiter die komplexe Scheinleistung, die Wirkleistung, die Blindleistung sowie der Leistungsfaktor? Kann der Leistungsfaktor als „cos φ“ interpretiert werden?",
         "Wie kann die Wirkleistung in einem Dreileiternetz mit nur zwei Wattmetern gemessen werden?"
+      ],
+      "original": [
+        "3-19"
       ]
     }
   ]

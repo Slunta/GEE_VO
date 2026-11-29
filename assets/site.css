@@ -128,12 +128,24 @@ input[type="checkbox"] { width: 1.05rem; height: 1.05rem; accent-color: var(--bl
 .when-open, details[open] .when-closed { display: none; }
 details[open] .when-open { display: inline; }
 .review { grid-column: 2; grid-row: auto; justify-self: end; padding-inline: .45rem; margin: 0 .75rem .25rem 0; color: var(--muted); }
-.question:has(details:not([open])) .review { margin-top: -44px; align-self: start; }
+.question:has(> details:not([open])) .review { margin-top: -44px; align-self: start; }
 .answer { padding: .95rem 1.1rem 1.1rem; border-top: 1px solid var(--line); }
-.answer h4 { margin: 1.05rem 0 .32rem; color: var(--blue); font-size: .87rem; letter-spacing: .025em; }
-.answer h4:first-child { margin-top: 0; }
+.answer h4 { margin: 0 0 .55rem; color: var(--blue); font-size: 1rem; }
+.answer h5 { margin: .9rem 0 .3rem; color: var(--muted); font-size: .9rem; }
 .answer p, .answer ul, .answer ol { max-width: 75ch; margin: .28rem 0 .7rem; }
 .answer li + li { margin-top: .3rem; }
+.answer-heading { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .15rem .8rem; }
+.answer-heading a { font-size: .9rem; }
+.script-answer { scroll-margin-top: 1.25rem; }
+.original-answer + .script-answer { border-top: 1px solid var(--line); margin-top: 1.05rem; padding-top: .95rem; }
+.source-note { color: var(--muted); font-size: .9rem; }
+.source-excerpt + .source-excerpt { margin-top: .9rem; }
+.source-excerpt .source-page { margin-block: .6rem; padding: .55rem; background: #fff; }
+.source-page .figure-link img { width: 100%; max-height: none; }
+.question .source-transcription summary { margin-inline-start: 0; }
+.source-transcription p { color: var(--muted); font-size: .88rem; }
+.source-transcription pre { margin: .4rem 0 .85rem; padding: .75rem; border-radius: 6px; background: var(--canvas); white-space: pre-wrap; overflow-wrap: anywhere; font: .9rem/1.55 ui-monospace, monospace; }
+.difference { padding: .65rem .75rem; border-inline-start: 3px solid var(--orange); background: #fff8ed; }
 .math-inline { overflow-wrap: normal; }
 .math-inline .katex { font-size: 1.08em; }
 .math-display {
@@ -159,6 +171,7 @@ figcaption { margin-top: .65rem; color: var(--muted); font-size: .86rem; }
 .chapter-source p { color: var(--muted); font-size: .93rem; }
 .table-wrap { overflow-x: auto; }
 table { width: 100%; border-collapse: collapse; text-align: left; font-size: .92rem; }
+caption { color: var(--muted); font-size: .88rem; text-align: start; padding-bottom: .35rem; }
 th, td { border: 1px solid var(--line); padding: .55rem; vertical-align: top; }
 thead { background: var(--pale); }
 .site-footer { border-top: 1px solid var(--line); padding: 1.2rem 0; color: var(--muted); font-size: .9rem; }
@@ -177,7 +190,7 @@ thead { background: var(--pale); }
 }
 @media print {
   :root { background: white; font-size: 10.5pt; }
-  .site-header, .sidebar, .controls, .review, .skip, .question details summary, .zoom-hint { display: none !important; }
+  .site-header, .sidebar, .controls, .review, .skip, .question details summary, .zoom-hint, .answer-heading a { display: none !important; }
   .shell { width: 100%; }
   .hero { background: white; color: black; padding: 0 0 .5rem; }
   .home-hero { display: block; min-height: 0; }
@@ -185,7 +198,7 @@ thead { background: var(--pale); }
   .hero p:last-of-type, .eyebrow { color: black; }
   .study-layout, .question { display: block; }
   .question { border: 0; border-top: 1px solid #bbb; }
-  .question h3, h4 { break-after: avoid; }
+  .question h3, h4, h5 { break-after: avoid; }
   .answer { border: 0; }
   .math-display { break-inside: avoid; background: white; }
   figure { break-inside: avoid; }

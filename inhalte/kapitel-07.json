@@ -1,0 +1,233 @@
+{
+  "slug": "kapitel-07",
+  "number": 7,
+  "title": "Schaltanlagen und Schaltgeräte",
+  "summary": "Schaltgeräte nach ihrer Aufgabe unterscheiden, Lichtbogenlöschung erklären und Schaltfelder lesen.",
+  "source": "Robert Schürhuber, Grundlagen der Elektrischen Energiesysteme (432.000), Fassung vom 12.11.2026",
+  "questionPages": "426–427",
+  "heroFigure": 34,
+  "searchExample": "z. B. Trennschalter, Kurzschluss, B16",
+  "sections": [
+    [
+      1,
+      "Allgemeines"
+    ],
+    [
+      2,
+      "Schaltgeräte"
+    ],
+    [
+      11,
+      "Schaltanlagen"
+    ]
+  ],
+  "figures": {
+    "15": [
+      400,
+      "Aufbau eines Leitungsschutzschalters"
+    ],
+    "34": [
+      413,
+      "Doppelsammelschienenanlage"
+    ],
+    "37": [
+      418,
+      "Industrielle Niederspannungsschaltanlage"
+    ],
+    "38": [
+      419,
+      "Luftisolierte Mittelspannungsschaltanlage"
+    ],
+    "39": [
+      419,
+      "Leistungsschalterfeld einer Mittelspannungsschaltanlage"
+    ],
+    "32": [
+      414,
+      "Schaltfeld einer 380-kV-Anlage mit Foto und Schaltbild"
+    ]
+  },
+  "questions": [
+    {
+      "n": 1,
+      "prompts": [
+        "Welche Aufgaben erfüllen Schaltanlagen im elektrischen Energienetz, aus welchen prinzipiellen Komponenten bestehen sie?",
+        "Was versteht man unter Primär- und Sekundärtechnik?"
+      ],
+      "explanation": "<p>Schaltanlagen verbinden und trennen Leitungen, Transformatoren und Sammelschienen im normalen Betrieb und bei Fehlern. Primärtechnik liegt im Hauptstromkreis, etwa Leistungsschalter, Trenner, Sammelschienen und Wandler. Sekundärtechnik misst, überwacht, schützt und steuert, etwa durch Relais, Leittechnik und Hilfsstromversorgung.</p>",
+      "pages": "387–388",
+      "original": [
+        "7-1"
+      ]
+    },
+    {
+      "n": 2,
+      "prompts": [
+        "Welche Anforderungen werden an ein Schaltgerät im offenen und im geschlossenen Zustand sowie beim Schalten gestellt?"
+      ],
+      "explanation": "<p>Geschlossen muss ein Schaltgerät den Bemessungsstrom verlustarm und die festgelegten Kurzzeitströme thermisch und dynamisch tragen. Offen muss die Schaltstrecke ausreichend isolieren. Beim Ein- und Ausschalten sind die für den Gerätetyp zulässigen Ströme, Lichtbögen sowie Stoß- und Wiederkehrspannungen zu beherrschen. Stromtragfähigkeit, Einschaltvermögen und Ausschaltvermögen sind verschiedene Kenngrößen.</p>",
+      "pages": "387–390",
+      "original": []
+    },
+    {
+      "n": 3,
+      "prompts": [
+        "Welche Aufgaben erfüllen ein Trennschalter, ein Lasttrennschalter, ein Lastschalter und ein Schütz?"
+      ],
+      "explanation": "<p>Ein Trenner schafft eine sichere Trennstrecke, schaltet im Regelfall stromlos. Ein Lastschalter kann Betriebsströme schalten. Ein Lasttrennschalter verbindet Lastschalt- mit Trennfunktion. Ein Schütz ist für häufiges, meist elektromagnetisch betätigtes Schalten von Betriebsströmen gedacht. Das Abschalten von Kurzschlussströmen erfordert dafür bemessene Schutz- bzw. Leistungsschaltgeräte.</p>",
+      "pages": "388–390",
+      "original": [
+        "7-2"
+      ]
+    },
+    {
+      "n": 4,
+      "prompts": [
+        "Wodurch können Kurzschlüsse entstehen und welche Auswirkungen haben diese?"
+      ],
+      "explanation": "<p>Isolationsfehler, mechanische Beschädigung, Verschmutzung, Überspannung oder Fehlhandlungen können eine niederohmige Verbindung erzeugen. Hohe Fehlerströme belasten Leiter thermisch proportional zu <span class=\"math-inline\" data-tex=\"\\int i^2\\,\\mathrm dt\">\\int i^2\\,\\mathrm dt</span> und dynamisch durch elektromagnetische Kräfte. Spannungseinbruch, Störlichtbogen und Anlagenunterbrechung können folgen.</p>",
+      "pages": "390–393",
+      "original": [
+        "7-3"
+      ]
+    },
+    {
+      "n": 5,
+      "prompts": [
+        "Was ist die prinzipielle Problematik beim Ausschalten hoher Ströme?"
+      ],
+      "explanation": "<p>Beim Trennen der Kontakte kann der induktive Strom nicht sprunghaft verschwinden. Zwischen den Kontakten entsteht ein leitfähiges Plasma. Der Schalter muss den Strom zum Erlöschen bringen und danach den schnellen Anstieg der wiederkehrenden Spannung ohne Wiederzündung beherrschen.</p>",
+      "pages": "390–393",
+      "original": [
+        "7-4"
+      ]
+    },
+    {
+      "n": 6,
+      "prompts": [
+        "Erklären Sie das Gleichstromlöschprinzip und das Wechselstromlöschprinzip.",
+        "Was versteht man unter strombegrenzendem Ausschalten?"
+      ],
+      "explanation": "<p>Beim Gleichstromlöschprinzip wird eine ausreichend hohe Lichtbogenspannung aufgebaut, damit der Strom aktiv abnimmt. Beim Wechselstromlöschprinzip nutzt man den natürlichen Stromnulldurchgang; die Schaltstrecke muss danach schnell genug wieder isolieren. Strombegrenzend heißt, dass der tatsächlich erreichte Spitzenstrom unter dem unbeeinflussten Kurzschluss-Scheitel bleibt.</p>",
+      "pages": "392–395",
+      "original": [
+        "7-5"
+      ]
+    },
+    {
+      "n": 7,
+      "prompts": [
+        "Wie funktioniert ein Niederspannungs-Leistungsschalter?",
+        "Was versteht man unter Sofortverfestigung?"
+      ],
+      "explanation": "<p>Ein Auslöser öffnet die Kontakte; der Lichtbogen wandert in die Löschkammer, wird aufgeteilt und gekühlt. Sofortverfestigung bezeichnet die sehr schnelle Wiederherstellung der Isolationsfestigkeit nach dem Stromnulldurchgang. Die wiederkehrende Spannung darf die momentane Festigkeit der Kontaktstrecke nicht übersteigen, damit der Bogen nicht erneut zündet.</p>",
+      "pages": "395–400",
+      "original": [
+        "7-6"
+      ]
+    },
+    {
+      "n": 8,
+      "prompts": [
+        "Wofür wird ein Leitungsschutzschalter eingesetzt und wie ist er aufgebaut?",
+        "Wie wirken thermischer und elektromagnetischer Auslöser, und wie wird der Lichtbogen gelöscht?",
+        "Was bedeuten die Auslösecharakteristiken B, C und D, und was gibt die Bezeichnung B16 an?"
+      ],
+      "explanation": "<p>Der Leitungsschutzschalter schützt Leitungen gegen Überlast und Kurzschluss. Ein Bimetall spricht thermisch verzögert bei Überlast an, der elektromagnetische Auslöser schnell bei hohen Kurzschlussströmen. Löschbleche teilen und kühlen den Lichtbogen. Magnetische Ansprechbereiche im Skript: B 3–5, C 5–10, D 10–20 mal Bemessungsstrom. B16 bedeutet Charakteristik B und 16 A Bemessungsstrom.</p>",
+      "pages": "399–401",
+      "fig": [
+        15
+      ],
+      "original": []
+    },
+    {
+      "n": 9,
+      "prompts": [
+        "Welche Typen von Leistungsschaltern werden im Mittel- und Hochspannungsbereich verwendet? Erklären Sie deren prinzipielle Funktionsweise.",
+        "Wie unterscheiden sich Live-Tank- und Dead-Tank-Leistungsschalter?"
+      ],
+      "explanation": "<p>Vakuum ist in der Mittelspannung verbreitet; der Metalldampf des Bogens kondensiert nach dem Nulldurchgang rasch. Bei Gas-Leistungsschaltern kühlt und entionisiert das Löschgas die Strecke. Live-Tank: Löschkammer auf Hochspannungspotential, isoliert vom Fundament. Dead-Tank: Kammer im geerdeten Gehäuse, elektrische Anschlüsse über Durchführungen.</p>",
+      "pages": "401–407",
+      "original": [
+        "7-7"
+      ]
+    },
+    {
+      "n": 10,
+      "prompts": [
+        "Wie funktioniert eine Sicherung, welche Typen kennen Sie für verschiedene Einsatzbereiche?",
+        "Welche Kennlinien beschreiben das Verhalten von Sicherungen und wozu werden sie benötigt?"
+      ],
+      "explanation": "<p>Bei Überstrom schmilzt der Einsatz, der entstehende Bogen wird meist im Quarzsand gelöscht. D/D0 und NH sind typische NS-Bauformen, HH-Einsätze werden in MS-Anlagen eingesetzt. Die Zeit-Strom-Kennlinie zeigt Schmelz- bzw. Ausschaltzeit. Durchlassstrom- und <span class=\"math-inline\" data-tex=\"I^2t\">I^2t</span>-Kennlinien helfen bei Kurzschlussfestigkeit, Schutzkoordination und Selektivität.</p>",
+      "pages": "407–411",
+      "original": [
+        "7-8"
+      ]
+    },
+    {
+      "n": 11,
+      "prompts": [
+        "Skizzieren Sie ein typisches Schaltfeld einer Hochspannungsschaltanlage und geben Sie die Funktion der einzelnen Komponenten an."
+      ],
+      "explanation": "<p>Zeichne vom Leitungsabgang aus Überspannungsableiter, Wandler, Erdungsschalter, Leitungs- und Sammelschienentrenner, Leistungsschalter und Sammelschienen passend zur Vorlage. Der Leistungsschalter unterbricht den Fehlerstrom; Trenner erzeugen die Trennstrecke; Erdungsschalter erden freigeschaltete Teile; Strom- und Spannungswandler liefern Messwerte für Schutz und Betrieb. Der Überspannungsableiter begrenzt Überspannungen und leitet Stoßströme gegen Erde ab.</p>",
+      "pages": "411–414",
+      "fig": [
+        32
+      ],
+      "original": [
+        "7-9"
+      ]
+    },
+    {
+      "n": 12,
+      "prompts": [
+        "Welche Schaltanlagentopologien kennen Sie? Was ist die in Zentraleuropa häufigste Topologie und welchen Vorteil besitzt sie?"
+      ],
+      "explanation": "<p>Einfachsammelschiene, sektionierte Einfachschiene, Doppelsammelschiene, Umgehungsschiene und 1½-Leistungsschalter-Anordnung sind typische Varianten. In Zentraleuropa ist die Doppelsammelschiene besonders üblich. Abgänge lassen sich zwischen zwei Schienen aufteilen bzw. umlegen; Wartung und Fehler bleiben so auf weniger Anlagenteile beschränkt.</p>",
+      "pages": "411–415",
+      "fig": [
+        34
+      ],
+      "original": [
+        "7-10"
+      ]
+    },
+    {
+      "n": 13,
+      "prompts": [
+        "Wie sind Nieder- und Mittelspannungsschaltanlagen aufgebaut? Nennen Sie typische Bemessungsdaten."
+      ],
+      "explanation": "<p>NS: typischerweise 230/400-V-Verteiler mit L1–L3, N und PE, Sicherungen oder Leistungsschaltern und vielen Abgängen. Skriptrichtwerte 63 A beim Hausanschluss bis 6 300 A Einspeisung in großen Industrieanlagen, mit typischen Abgängen bis 630 A. MS: gekapselte Schaltfelder mit Schaltern, Messwandlern, Schutz und Druckentlastung. Richtwerte: Bemessungsspannung 15–36 kV, 630–4 000 A und Kurzzeitstrom 25–40 kA.</p>",
+      "pages": "418–419",
+      "fig": [
+        37,
+        38,
+        39
+      ],
+      "original": []
+    },
+    {
+      "n": 14,
+      "prompts": [
+        "Welche Typen von Hochspannungsschaltanlagen kennen Sie und welche Vor- bzw. Nachteile besitzen diese?",
+        "Welche Eigenschaften hat SF₆ und warum wird es durch andere Isoliergase ersetzt?"
+      ],
+      "explanation": "<p>AIS verwendet Luft und braucht größere Abstände; sie ist bei vorhandenem Platz häufig günstiger. GIS kapselt Komponenten gasisoliert, spart Platz und schützt vor Witterung, ist aber aufwendiger und teurer. Hybridanlagen kombinieren beide Prinzipien. SF₆ hat hohe elektrische Festigkeit und gute Lichtbogenlöscheigenschaften, ist aber ein sehr wirksames langlebiges Treibhausgas. Alternativen verwenden beispielsweise geeignete Gasgemische oder Vakuumschalter mit anderer Isolierung.</p>",
+      "pages": "419–425",
+      "original": [
+        "7-11"
+      ]
+    },
+    {
+      "n": 15,
+      "prompts": [
+        "Geben Sie Werte für die Abmessung der Gefahrenzone in Mittelspannungs- und Hochspannungsschaltanlagen an."
+      ],
+      "explanation": "<p>Tabelle 7.1 nennt für <span class=\"math-inline\" data-tex=\"D_L\">D_L</span> bei 10/20/30 kV 0,12/0,22/0,32 m, bei 110 kV 1 m, bei 220 kV 1,6 m und bei 380 kV 2,5 m. <span class=\"math-inline\" data-tex=\"D_V\">D_V</span> der Annäherungszone ist jeweils größer. Die Werte sind Tabellenbezug der Vorlesung; für Anlagen gelten die anwendbaren betrieblichen Schutzmaßnahmen.</p>",
+      "pages": "420–421",
+      "original": [
+        "7-12"
+      ]
+    }
+  ]
+}

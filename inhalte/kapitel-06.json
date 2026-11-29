@@ -1,0 +1,737 @@
+{
+  "slug": "kapitel-06",
+  "number": 6,
+  "title": "Energieerzeugung und Kraftwerke",
+  "summary": "Dampf-, Wasser-, Wind- und Solarkraftwerke verstehen und ihre Kenngrößen vergleichen.",
+  "source": "Robert Schürhuber, Grundlagen der Elektrischen Energiesysteme (432.000), Fassung vom 12.11.2026",
+  "questionPages": "382–385",
+  "heroFigure": 8,
+  "searchExample": "z. B. Betz, Rankine, Volllaststunden",
+  "sections": [
+    [
+      1,
+      "Grundbegriffe"
+    ],
+    [
+      5,
+      "Thermische Kraftwerke"
+    ],
+    [
+      17,
+      "Wasserkraftwerke"
+    ],
+    [
+      29,
+      "Windkraftanlagen"
+    ],
+    [
+      40,
+      "Photovoltaikanlagen"
+    ],
+    [
+      52,
+      "Vergleich der Kraftwerkstypen"
+    ]
+  ],
+  "figures": {
+    "5": [
+      266,
+      "Brutto-, Netto-, Nenn- und Engpassleistung"
+    ],
+    "8": [
+      270,
+      "Prinzipschaltbild eines Dampfkraftwerks"
+    ],
+    "79": [
+      342,
+      "Rotor-Momentenkennlinien und Steuerkennlinie"
+    ],
+    "80": [
+      343,
+      "Übergang auf einen neuen Betriebspunkt bei stärkerem Wind"
+    ],
+    "4": [
+      264,
+      "Jahresdauerlinien verschiedener Erzeugungsanlagen"
+    ],
+    "10": [
+      272,
+      "Clausius–Rankine-Prozess im p,v-Diagramm"
+    ],
+    "18": [
+      281,
+      "Joule-Prozess im p,v-Diagramm und vereinfachter Gasturbinenkreis"
+    ],
+    "28": [
+      296,
+      "Kernkraftwerk mit Druckwasserreaktor"
+    ],
+    "64": [
+      328,
+      "Dichte und Verteilungsfunktion der Windgeschwindigkeit"
+    ],
+    "70": [
+      335,
+      "Leistungsbeiwerte verschiedener Rotorbauarten über der Schnelllaufzahl"
+    ],
+    "78": [
+      339,
+      "Windkraftanlage mit Vollumrichter bzw. doppelt gespeister Asynchronmaschine"
+    ],
+    "81": [
+      345,
+      "Leistungskennlinien über der Rotordrehzahl"
+    ],
+    "82": [
+      346,
+      "Elektrische Leistung über der Windgeschwindigkeit"
+    ],
+    "98": [
+      360,
+      "Schaltsymbole und Ersatzschaltung einer Solarzelle"
+    ],
+    "99": [
+      361,
+      "Vierquadranten-Kennlinienfeld im Verbraucherbezugssystem"
+    ],
+    "101": [
+      361,
+      "Solarzellen-Kennlinien im Erzeugerbezugssystem"
+    ],
+    "116": [
+      375,
+      "Netzgekoppelte PV-Anlagen mit AC- und DC-gekoppelter Batterie"
+    ]
+  },
+  "questions": [
+    {
+      "n": 1,
+      "prompts": [
+        "Was ist eine Ganglinie und wie erhält man aus dieser die Dauerlinie? Skizzieren Sie typische Formen von Jahresdauerlinien für unterschiedliche Erzeugungseinheiten."
+      ],
+      "explanation": "<p>Die Ganglinie ordnet Leistung chronologisch. Für die Dauerlinie sortierst du dieselben Werte absteigend und liest auf der x-Achse die Überschreitungsdauer ab. Die Flächen bleiben gleich und entsprechen der Jahresarbeit. Skizziere ein relativ flaches Band für grundlastorientierte Erzeugung, einen steileren Abfall bei Wind und viele Nullstunden bei PV.</p>",
+      "pages": "261–265",
+      "fig": [
+        4
+      ],
+      "original": [
+        "6-1"
+      ]
+    },
+    {
+      "n": 2,
+      "prompts": [
+        "Definieren Sie die Begriffe Benutzungsgrad und Anzahl der Volllaststunden und geben Sie Richtwerte für unterschiedliche Erzeugungseinheiten an.",
+        "Was folgt daraus für die installierte Leistung volatiler Erzeugungsanlagen?"
+      ],
+      "explanation": "<p><span class=\"math-inline\" data-tex=\"t_\\mathrm V=W_a/P_r\">t_\\mathrm V=W_a/P_r</span> ist die Dauer, die man bei Nennleistung für dieselbe Jahresarbeit brauchte. <span class=\"math-inline\" data-tex=\"g_\\mathrm{ben}=t_\\mathrm V/8760\\,\\mathrm h\">g_\\mathrm{ben}=t_\\mathrm V/8760\\,\\mathrm h</span> im Normaljahr. Bei beispielsweise 25 % Wind und 12,5 % PV ergeben sich rund 2 190 bzw. 1 095 h. Zum Vergleich verwendet das Skript 7 500 h für ein Grundlastkraftwerk und 4 000 h für ein Laufwasserkraftwerk. Bei gleicher Jahresenergie gilt <span class=\"math-inline\" data-tex=\"P_r=W_a/t_\\mathrm V\">P_r=W_a/t_\\mathrm V</span>, also benötigen volatile Anlagen mit niedriger Auslastung wesentlich mehr installierte Leistung. Das sagt für sich wenig über ihre gesichert verfügbare Leistung aus.</p>",
+      "pages": "262–265",
+      "original": [
+        "6-2"
+      ]
+    },
+    {
+      "n": 3,
+      "prompts": [
+        "Was bedeuten die Begriffe Nennleistung, Engpassleistung, Brutto- und Nettoleistung sowie Regelarbeitsvermögen?"
+      ],
+      "explanation": "<p>Nennleistung bezeichnet den festgelegten Bezugs- oder Bemessungswert, Engpassleistung die unter den betrachteten Bedingungen dauerhaft verfügbare Höchstleistung. Brutto wird an den Generatorklemmen erfasst, netto nach Abzug des Kraftwerkseigenbedarfs. Das Regelarbeitsvermögen ist die erwartete Jahresarbeit unter langjährig repräsentativen Bedingungen, etwa für Abfluss oder Sonneneinstrahlung.</p>",
+      "pages": "265–266",
+      "fig": [
+        5
+      ],
+      "original": [
+        "6-3"
+      ]
+    },
+    {
+      "n": 4,
+      "prompts": [
+        "Was versteht man unter dem Erntefaktor und der energetischen Amortisationszeit? Geben Sie Richtwerte an."
+      ],
+      "explanation": "<p>Der Erntefaktor ist <span class=\"math-inline\" data-tex=\"\\varepsilon=E_\\mathrm{out}/E_\\mathrm{in}\">\\varepsilon=E_\\mathrm{out}/E_\\mathrm{in}</span> über die Nutzungszeit. Die Eingangsenergie umfasst gemäß Skript unter anderem Infrastruktur, Herstellung, Betrieb, Brennstoffbereitstellung und Entsorgung. Die energetische Amortisationszeit gibt an, wann die gelieferte Energie den anfänglichen Energieaufwand ausgleicht. Die Amortisationszeit entspricht im Skript dem Zeitpunkt, an dem der zeitbezogene Erntefaktor eins erreicht. Tabelle 6.6 nennt für Wind rund 20 und 0,5–1,5 Jahre, für PV 10–20 und 1–2 Jahre, für Wasserkraft rund 50 und 2–5 Jahre. Erntefaktor und momentaner Wirkungsgrad beantworten verschiedene Fragen.</p>",
+      "pages": "266–267, 380",
+      "original": []
+    },
+    {
+      "n": 5,
+      "prompts": [
+        "Aus welchen wesentlichen Komponenten besteht ein Dampfkraftwerk und welche Aufgaben erfüllen diese?"
+      ],
+      "explanation": "<p>Der Kessel überträgt Verbrennungswärme auf Wasser/Dampf, die Turbine liefert Wellenarbeit an den Generator, der Kondensator verflüssigt den Abdampf unter Wärmeabgabe, die Speisepumpe erhöht den Druck und schließt den Kreislauf. Im Schema Wärmequelle, Kühlkreis und elektrische Abgabe getrennt markieren.</p>",
+      "pages": "267–272",
+      "fig": [
+        8
+      ],
+      "original": [
+        "6-4"
+      ]
+    },
+    {
+      "n": 6,
+      "prompts": [
+        "Welcher thermodynamische Prozess läuft in einem Dampfkraftwerk ab und durch welche Komponenten werden die Prozessschritte realisiert?"
+      ],
+      "explanation": "<p>Clausius–Rankine: Kondensat wird gepumpt, bei hohem Druck vorgewärmt, verdampft und gegebenenfalls überhitzt. Es expandiert in der Turbine und kondensiert wieder bei niedrigem Druck. Pumpe und Turbine sind Arbeitsübertrager, Kessel und Kondensator Wärmeübertrager.</p>",
+      "pages": "269–274",
+      "fig": [
+        10
+      ],
+      "original": [
+        "6-5"
+      ]
+    },
+    {
+      "n": 7,
+      "prompts": [
+        "Skizzieren Sie das p,v-Diagramm von Wasser, bezeichnen Sie die einzelnen Bereiche und zeichnen Sie in die Skizze einen einfachen Clausius-Rankine-Prozess ein."
+      ],
+      "explanation": "<p>Im <span class=\"math-inline\" data-tex=\"p,v\">p,v</span>-Diagramm liegt das Nassdampfgebiet unter der Glocke zwischen Siede- und Taulinie. Links liegt komprimierte Flüssigkeit, rechts überhitzter Dampf. Die Pumpe erhöht p bei kleinem v, der Kessel führt bei annähernd konstantem Hochdruck über das Zweiphasengebiet, die Turbine expandiert zu größerem v, der Kondensator führt bei niedrigem Druck zurück.</p>",
+      "pages": "269–273",
+      "fig": [
+        10
+      ],
+      "original": [
+        "6-6"
+      ]
+    },
+    {
+      "n": 8,
+      "prompts": [
+        "Welche prinzipielle Grenze existiert bei der Energieumwandlung durch Wärmekraftmaschinen und wodurch ist diese in Dampfkraftwerken festgelegt?",
+        "Welche Wirkungsgrade erreichen Kohlekraftwerke praktisch?"
+      ],
+      "explanation": "<p>Die reversible Obergrenze ist <span class=\"math-inline\" data-tex=\"\\eta_\\mathrm{C}=1-T_\\mathrm{kalt}/T_\\mathrm{warm}\">\\eta_\\mathrm{C}=1-T_\\mathrm{kalt}/T_\\mathrm{warm}</span> mit absoluten Temperaturen. Dampfdaten und Werkstoffgrenzen begrenzen das obere Temperaturniveau, die Kühlung bestimmt das untere. Innere Verluste und endliche Temperaturdifferenzen senken den realen Wirkungsgrad. Tabelle 6.6 nennt für Kohlekraftwerke etwa 32–46 %.</p>",
+      "pages": "273–278, 380",
+      "original": [
+        "6-7"
+      ]
+    },
+    {
+      "n": 9,
+      "prompts": [
+        "Welche Daten benötigen Sie, um die bei einem Verbrennungsprozess emittierte Menge an CO₂ zu ermitteln, und wie gehen Sie dabei vor? Geben Sie Richtwerte für die Masse an CO₂ pro erzeugter elektrischer Kilowattstunde für verschiedene thermische Anlagentypen an."
+      ],
+      "explanation": "<p>Aus Brennstoffmasse und Kohlenstoff-Massenanteil folgt bei vollständiger Oxidation <span class=\"math-inline\" data-tex=\"m_{\\mathrm{CO}_2}=m_\\mathrm{Brennstoff}w_C\\,44/12\">m_{\\mathrm{CO}_2}=m_\\mathrm{Brennstoff}w_C\\,44/12</span>. Für g/kWh elektrisch wird durch die erzeugte Strommenge geteilt, die von Heizwert und Wirkungsgrad abhängt. Als Lebenszyklusrichtwerte nennt Tabelle 6.6 750–950 g/kWh für Steinkohle, 950–1 250 für Braunkohle und 350–650 für Gas-und-Dampf. Direkte Verbrennungsemissionen und Lebenszykluswerte sind verschieden.</p>",
+      "pages": "277–280, 380",
+      "original": [
+        "6-8"
+      ]
+    },
+    {
+      "n": 10,
+      "prompts": [
+        "Aus welchen wesentlichen Komponenten besteht ein Gaskraftwerk und welche Aufgaben erfüllen diese?",
+        "Welche Vor- und Nachteile besitzt ein Gaskraftwerk gegenüber einem Kohlekraftwerk?"
+      ],
+      "explanation": "<p>Verdichter, Brennkammer und Turbine liegen entlang des Gasstroms. Ein Teil der Turbinenarbeit treibt den Verdichter, der Rest den Generator. Vorteile gegenüber Kohle sind kurze Anfahrzeiten, weniger CO₂ je kWh und weniger Asche/Schwefelemissionen. Nachteile sind fossiles Gas und Preis-/Importabhängigkeit sowie geringerer Wirkungsgrad einer offenen Gasturbine gegenüber einem GuD-Kraftwerk.</p>",
+      "pages": "280–284",
+      "original": [
+        "6-9"
+      ]
+    },
+    {
+      "n": 11,
+      "prompts": [
+        "Welcher thermodynamische Prozess läuft in einem Gaskraftwerk ab und durch welche Komponenten werden die Prozessschritte realisiert?"
+      ],
+      "explanation": "<p>Der Joule- bzw. Brayton-Prozess besteht idealisiert aus isentroper Verdichtung, isobarer Wärmezufuhr, isentroper Expansion und isobarer Wärmeabfuhr. Im offenen Gasturbinenprozess verlässt das Abgas die Anlage und Umgebungsluft ersetzt es. Jede Kurve im Diagramm einem realen Bauteil zuordnen.</p>",
+      "pages": "280–282",
+      "fig": [
+        18
+      ],
+      "original": [
+        "6-10"
+      ]
+    },
+    {
+      "n": 12,
+      "prompts": [
+        "Was ist ein Gas- und Dampfkraftwerk und welche Vorteile besitzt es gegenüber einzelnen Dampf- bzw. Gaskraftwerken?"
+      ],
+      "explanation": "<p>Das Gasturbinenabgas erhitzt im Abhitzedampferzeuger den Dampf für einen zweiten Kreisprozess. Dadurch nutzt die Anlage auch einen Teil der sonst verlorenen Abgaswärme. Der elektrische Wirkungsgrad kann laut Skript bis etwa 60 % reichen. Der zusätzliche Dampfteil erhöht Anlagenaufwand und kann die kurzfristige Flexibilität begrenzen.</p>",
+      "pages": "285–289",
+      "original": [
+        "6-11"
+      ]
+    },
+    {
+      "n": 13,
+      "prompts": [
+        "Was verstehen Sie unter Kraft-Wärme-Kopplung? Geben Sie Beispiele für Anwendungen an."
+      ],
+      "explanation": "<p>KWK stellt Strom und verwertbare Wärme gleichzeitig bereit, etwa für Fernwärme oder industrielle Prozesswärme. Der Brennstoffnutzungsgrad betrachtet beide nutzbaren Energieströme. Eine tatsächlich vorhandene Wärmeabnahme auf geeignetem Temperaturniveau ist für den Vorteil entscheidend.</p>",
+      "pages": "290–292",
+      "original": [
+        "6-12"
+      ]
+    },
+    {
+      "n": 14,
+      "prompts": [
+        "Beschreiben Sie die physikalische Grundlage der Energieerzeugung in Kernkraftwerken."
+      ],
+      "explanation": "<p>Bei der Spaltung schwerer Kerne entstehen Fragmente, Neutronen und Energie. Die Bewegungsenergie der Fragmente wird zu Wärme. Neutronen können weitere Spaltungen auslösen. Regelung und sichere Nachwärmeabfuhr sind zentrale Betriebsaspekte. Die Wärmenutzung erfolgt über einen Dampfkreis.</p>",
+      "pages": "293–295",
+      "original": [
+        "6-13"
+      ]
+    },
+    {
+      "n": 15,
+      "prompts": [
+        "Wie ist der am häufigsten eingesetzte Typ von Kernkraftwerken prinzipiell aufgebaut?"
+      ],
+      "explanation": "<p>Beim Druckwasserreaktor hält hoher Druck das Wasser im Primärkreis flüssig. Im Dampferzeuger gibt es Wärme an einen getrennten Sekundärkreis ab. Dessen Dampf treibt Turbine und Generator. Der Kondensator und ein Kühlkreis führen Restwärme ab. Für die Prüfung die Kreisläufe und ihre Trennung beschriften.</p>",
+      "pages": "293–297",
+      "fig": [
+        28
+      ],
+      "original": [
+        "6-14"
+      ]
+    },
+    {
+      "n": 16,
+      "prompts": [
+        "Welche Vor- und Nachteile kennen Sie, die für bzw. gegen den Einsatz von Kernkraftwerken sprechen?"
+      ],
+      "explanation": "<p>Kernkraft kann große planbare Energiemengen mit niedrigen Lebenszyklus-CO₂-Emissionen liefern. Dagegen stehen großer Investitions- und Zeitaufwand, Anforderungen an Sicherheits- und Nachwärmesysteme sowie Umgang mit radioaktiven Abfällen und Rückbau. Die Abwägung hängt auch vom Netz und vom Bedarf an regelbarer Leistung ab.</p>",
+      "pages": "297–298, 380",
+      "original": [
+        "6-15"
+      ]
+    },
+    {
+      "n": 17,
+      "prompts": [
+        "Leiten Sie eine Formel für die nutzbare Leistung von Wasserkraftwerken her und geben Sie eine Näherungsformel für diese an."
+      ],
+      "explanation": "<p>Aus <span class=\"math-inline\" data-tex=\"\\dot m=\\rho Q\">\\dot m=\\rho Q</span> und der spezifischen Lageenergie <span class=\"math-inline\" data-tex=\"gH\">gH</span> folgt <span class=\"math-inline\" data-tex=\"P=\\eta\\rho gQH\">P=\\eta\\rho gQH</span> mit nutzbarer Fallhöhe. Für Wasser sind das ideal rund <span class=\"math-inline\" data-tex=\"9{,}81QH\\,\\mathrm{kW}\">9{,}81QH\\,\\mathrm{kW}</span> mit <span class=\"math-inline\" data-tex=\"Q\">Q</span> in m³/s und <span class=\"math-inline\" data-tex=\"H\">H</span> in m. Generator und Turbine sowie Leitungsverluste müssen bei der realen Nettonutzung berücksichtigt werden.</p>",
+      "pages": "298–300",
+      "original": [
+        "6-16"
+      ]
+    },
+    {
+      "n": 18,
+      "prompts": [
+        "Welche Typen von Wasserkraftwerken kennen Sie und wo werden diese zur Energieerzeugung eingesetzt?"
+      ],
+      "explanation": "<p>Laufkraftwerke nutzen laufenden Flussabfluss, Speicheranlagen verwenden einen bewirtschafteten Speicher mit größerer Fallhöhe und Pumpspeicher können Wasser zusätzlich wieder hochpumpen. Niederdruckanlagen passen zu großen Durchflüssen und kleinen Fallhöhen, Hochdruckanlagen häufig zu Gebirgsstandorten.</p>",
+      "pages": "299–310",
+      "original": [
+        "6-17"
+      ]
+    },
+    {
+      "n": 19,
+      "prompts": [
+        "Erklären Sie die Einsatzgebiete und Betriebsarten von Laufwasserkraftwerken und Speicherkraftwerken.",
+        "Was versteht man unter Schwellbetrieb, und welche ökologischen Auswirkungen hat er?"
+      ],
+      "explanation": "<p>Laufwasser folgt dem Zufluss und trägt häufig den Lastsockel. Speicherwasser lässt sich gezielt für Spitzen und Regelenergie einsetzen. Schwellbetrieb bedeutet zeitweises Zurückhalten und anschließendes rasches Abgeben von Wasser. Rascher Wechsel von Schwall und Sunk kann Uferlebensräume beeinträchtigen und Wasserorganismen stranden lassen.</p>",
+      "pages": "299–306",
+      "original": [
+        "6-18"
+      ]
+    },
+    {
+      "n": 20,
+      "prompts": [
+        "Erklären Sie die Funktion, die Einsatzgebiete und die verschiedenen Typen von Pumpspeicherkraftwerken.",
+        "Was versteht man unter dem Wälzwirkungsgrad?"
+      ],
+      "explanation": "<p>Im Pumpbetrieb wird Strom in potentielle Energie des Oberbeckens umgewandelt. Im Turbinenbetrieb wird ein Teil zurückgewonnen. Reversible Pumpturbinen und getrennte Pumpe/Turbine sind übliche Bauarten. <span class=\"math-inline\" data-tex=\"\\eta_\\mathrm{PT}=W_\\mathrm{ab}/W_\\mathrm{auf}\">\\eta_\\mathrm{PT}=W_\\mathrm{ab}/W_\\mathrm{auf}</span> ist der Zyklen- bzw. Wälzwirkungsgrad; das Skript nennt etwa 72–80 %.</p>",
+      "pages": "306–310",
+      "original": [
+        "6-19"
+      ]
+    },
+    {
+      "n": 21,
+      "prompts": [
+        "Welche Funktion haben bei einem Speicherkraftwerk die Druckrohrleitung und das Wasserschloss? Wie kann man einen Druckverlust in einen Verlust an Fallhöhe umrechnen?"
+      ],
+      "explanation": "<p>Die Druckrohrleitung führt Wasser unter Druck zur Turbine. Das Wasserschloss puffert Durchflussänderungen und entkoppelt einen Teil der Druckstöße vom langen Zulauf. <span class=\"math-inline\" data-tex=\"\\Delta H=\\Delta p/(\\rho g)\">\\Delta H=\\Delta p/(\\rho g)</span>, daher entsprechen 1 bar für Wasser rund 10,2 m Fallhöhe.</p>",
+      "pages": "303–306",
+      "original": [
+        "6-20"
+      ]
+    },
+    {
+      "n": 22,
+      "prompts": [
+        "Wie hängt die Drehzahl einer Wasserturbine mit der Netzfrequenz zusammen, welche Möglichkeiten kennen Sie, um die Drehzahl einzustellen?"
+      ],
+      "explanation": "<p>Beim direkt gekuppelten Synchrongenerator gilt <span class=\"math-inline\" data-tex=\"n=60f/p_z\">n=60f/p_z</span> in U/min mit <span class=\"math-inline\" data-tex=\"p_z\">p_z</span> Polpaaren. Die hydraulisch günstige Turbinendrehzahl wird mit Polpaarzahl, gegebenenfalls Getriebe oder Umrichter und Bauform an die elektrische Anforderung angepasst. Die Durchfluss- bzw. Momentenregelung hält den Betriebspunkt, während bei Netzsynchronität die Drehzahl ans Netz gebunden ist.</p>",
+      "pages": "311–313",
+      "original": [
+        "6-21"
+      ]
+    },
+    {
+      "n": 23,
+      "prompts": [
+        "Erklären Sie den Aufbau, die Funktionsweise, die Einsatzgebiete sowie die Möglichkeiten der Leistungsregelung bei Pelton-Turbinen.",
+        "Bei welcher Umfangsgeschwindigkeit wird die maximale Leistung entnommen?"
+      ],
+      "explanation": "<p>Pelton ist eine Gleichdruckturbine für große Fallhöhen und kleine Ströme. Ein Freistrahl wird in Doppelbechern umgelenkt. Düsennadel und Strahlablenker regeln Leistung und Reaktion bei Lastwechsel. Im idealisierten Impulsmodell ist die Leistungsentnahme bei <span class=\"math-inline\" data-tex=\"u\\approx c_1/2\">u\\approx c_1/2</span> maximal, die optimale reale Geschwindigkeit kann etwas darunter liegen.</p>",
+      "pages": "312–315",
+      "original": [
+        "6-22"
+      ]
+    },
+    {
+      "n": 24,
+      "prompts": [
+        "Erklären Sie den Aufbau, die Funktionsweise, die Einsatzgebiete sowie die Möglichkeiten der Leistungsregelung bei Kaplan-Turbinen."
+      ],
+      "explanation": "<p>Kaplan ist eine axial durchströmte Überdruckturbine für kleine Fallhöhen und große Abflüsse. Verstellbare Leit- und Laufschaufeln erlauben doppelte Regelung und guten Wirkungsgrad bei veränderlichem Zufluss. Im Schema Leitapparat, Laufrad und Saugrohr markieren.</p>",
+      "pages": "315–318",
+      "original": [
+        "6-23"
+      ]
+    },
+    {
+      "n": 25,
+      "prompts": [
+        "Erklären Sie den Aufbau, die Funktionsweise, die Einsatzgebiete sowie die Möglichkeiten der Leistungsregelung bei Francis-Turbinen."
+      ],
+      "explanation": "<p>Die Francis-Turbine ist eine Überdruckturbine für mittlere Fallhöhen. Spiralgehäuse und Leitapparat verteilen den Durchfluss, der Eintritt am Laufrad ist überwiegend radial und der Austritt axial. Verstellbare Leitschaufeln beeinflussen Durchfluss und Eintrittsdrall. Laufschaufeln sind typischerweise fest.</p>",
+      "pages": "318–320",
+      "original": [
+        "6-24"
+      ]
+    },
+    {
+      "n": 26,
+      "prompts": [
+        "Formulieren Sie die Eulersche Turbinenhauptgleichung. Welche Schlüsse bezüglich An- bzw. Abströmung kann man daraus ziehen?"
+      ],
+      "explanation": "<p>Mit positivem Turbinenarbeitsbezug gilt <span class=\"math-inline\" data-tex=\"w=u_1c_{u1}-u_2c_{u2}\">w=u_1c_{u1}-u_2c_{u2}</span> und <span class=\"math-inline\" data-tex=\"P=\\dot m w\">P=\\dot m w</span>. Nur die Umfangskomponente der absoluten Geschwindigkeit ändert den Drehimpuls. Geeigneter Eintrittsdrall liefert Moment, möglichst drallfreier Abfluss begrenzt ungenutzte kinetische Energie. Zählrichtung der Winkelgeschwindigkeit stets angeben.</p>",
+      "pages": "320–322",
+      "original": [
+        "6-25"
+      ]
+    },
+    {
+      "n": 27,
+      "prompts": [
+        "Was ist Kavitation und wie schränkt sie den Arbeitsbereich von Wasserturbinen ein?"
+      ],
+      "explanation": "<p>Sinkt der örtliche Druck unter den Dampfdruck, entstehen Dampfblasen. Sie kollabieren bei anschließend höherem Druck und können Material schädigen sowie Geräusche und Wirkungsgradverlust verursachen. Fallhöhe, Saughöhe, Temperatur und Betriebspunkt begrenzen deshalb den sicheren Arbeitsbereich.</p>",
+      "pages": "322–323",
+      "original": [
+        "6-26"
+      ]
+    },
+    {
+      "n": 28,
+      "prompts": [
+        "Welche Belastung tritt bei einem Lastabwurf auf und wie hoch kann die Drehzahl dabei ansteigen?"
+      ],
+      "explanation": "<p>Bei einem Lastabwurf verschwindet das elektrische Gegenmoment, der Wasserstrom treibt zunächst weiter und der Rotor beschleunigt. Die Fliehkräfte steigen mit dem Drehzahlquadrat. Zu schnelles Absperren erzeugt Druckstöße. Für die Durchgangsdrehzahl relativ zur Bemessungsdrehzahl nennt das Skript Pelton 1,7–1,9, Kaplan 2,2–2,7 und Francis 1,6–2,0.</p>",
+      "pages": "324",
+      "original": []
+    },
+    {
+      "n": 29,
+      "prompts": [
+        "Wo herrschen in Österreich die besten Voraussetzungen für Energieerzeugung durch Windkraftanlagen? Wie groß sind in etwa übliche mittlere Windgeschwindigkeiten und wie kann die stochastisch schwankende Windgeschwindigkeit mathematisch charakterisiert werden?"
+      ],
+      "explanation": "<p>Günstig sind freie, windreiche Gebiete insbesondere im Osten Österreichs, etwa im Burgenland und in Niederösterreich, sowie geeignete Höhenstandorte. Für Ertrag nennt man Windgeschwindigkeiten immer in einer konkreten Nabenhöhe; die Windkarte im Skript bezieht sich auf 50 m über Grund. Das Beispiel für das Burgenland hat einen Mittelwert von 7,1 m/s. Die Weibull-Verteilung verwendet dort eine Skala von 8 m/s und einen Formparameter von 2,2. Bei einer Dauerlinie wird aus der Verteilungsfunktion die Überschreitungswahrscheinlichkeit bestimmt.</p>",
+      "pages": "326–328",
+      "fig": [
+        64
+      ],
+      "original": [
+        "6-27"
+      ]
+    },
+    {
+      "n": 30,
+      "prompts": [
+        "Erklären Sie die physikalischen Grundlagen der Energieerzeugung durch Windkraftanlagen."
+      ],
+      "explanation": "<p>Der Rotor entzieht dem Luftstrom kinetische Energie und erzeugt Drehmoment. Die ungestörte Windleistung über die Rotorfläche ist <span class=\"math-inline\" data-tex=\"P_\\mathrm{Wind}=\\tfrac12\\rho A c^3\">P_\\mathrm{Wind}=\\tfrac12\\rho A c^3</span>; der nutzbare Anteil ist <span class=\"math-inline\" data-tex=\"c_P P_\\mathrm{Wind}\">c_P P_\\mathrm{Wind}</span>. Der Wind muss hinter dem Rotor weiterströmen und kann daher nicht vollständig abgebremst werden.</p>",
+      "pages": "328–333",
+      "original": [
+        "6-28"
+      ]
+    },
+    {
+      "n": 31,
+      "prompts": [
+        "Was ist das Betz-Limit, wodurch kommt es zustande und wie groß ist es?",
+        "Wie groß ist im Optimum die Geschwindigkeit in der Rotorebene und wie weitet sich die Stromröhre auf?"
+      ],
+      "explanation": "<p>Das ideale Betz-Limit ist <span class=\"math-inline\" data-tex=\"c_{P,\\max}=16/27\\approx59{,}3\\,\\%\">c_{P,\\max}=16/27\\approx59{,}3\\,\\%</span>. Im Optimum ist die Geschwindigkeit am Rotor <span class=\"math-inline\" data-tex=\"2c_1/3\">2c_1/3</span>, weit im Nachlauf <span class=\"math-inline\" data-tex=\"c_1/3\">c_1/3</span>. Wegen des konstanten Massenstroms weitet sich der Querschnitt gegenüber der Rotorebene im Fernnachlauf auf das Doppelte auf. Der reale Leistungsbeiwert liegt wegen Profil-, Drall- und weiterer Verluste darunter.</p>",
+      "pages": "329–333",
+      "original": [
+        "6-29"
+      ]
+    },
+    {
+      "n": 32,
+      "prompts": [
+        "Wie hängt die von einer Windkraftanlage erzeugte Leistung von den Parametern Windgeschwindigkeit, Rotordurchmesser und Nabenhöhe des Rotors ab?",
+        "Um welchen Faktor ändert sich die Leistung bei doppelter Windgeschwindigkeit bzw. doppeltem Rotordurchmesser?"
+      ],
+      "explanation": "<p>Bei konstantem <span class=\"math-inline\" data-tex=\"c_P\">c_P</span> und konstanter Luftdichte geht die Windgeschwindigkeit kubisch und der Rotordurchmesser über <span class=\"math-inline\" data-tex=\"A=\\pi d^2/4\">A=\\pi d^2/4</span> quadratisch ein. Doppelte Windgeschwindigkeit entspricht Faktor 8, doppelter Durchmesser Faktor 4. Größere Nabenhöhe kann schnelleren, weniger gestörten Wind erschließen. Oberhalb der Nennwindgeschwindigkeit begrenzt die Regelung die Leistung.</p>",
+      "pages": "328–334",
+      "original": [
+        "6-30"
+      ]
+    },
+    {
+      "n": 33,
+      "prompts": [
+        "Erklären Sie das Prinzip, nach dem das im Wind drehende Rotorblatt ein nutzbares Moment auf die Rotorwelle überträgt."
+      ],
+      "explanation": "<p>Die Relativströmung setzt sich aus Wind und der Gegenrichtung zur lokalen Blattgeschwindigkeit zusammen. Auftrieb steht senkrecht zur Relativströmung, Widerstand wirkt parallel. Die tangentiale Resultierende liefert am Radius r ein Moment, die axiale Komponente belastet den Rotor in Windrichtung.</p>",
+      "pages": "332–336",
+      "original": [
+        "6-31"
+      ]
+    },
+    {
+      "n": 34,
+      "prompts": [
+        "Was ist der Leistungsbeiwert und die Schnelllaufzahl und in welchem Verhältnis stehen sie zueinander (Skizze)? Erklären Sie prinzipiell den Verlauf der Kurve."
+      ],
+      "explanation": "<p><span class=\"math-inline\" data-tex=\"\\lambda=u_\\mathrm{Spitze}/c\">\\lambda=u_\\mathrm{Spitze}/c</span> ist die Schnelllaufzahl, <span class=\"math-inline\" data-tex=\"c_P=P_\\mathrm{Rotor}/P_\\mathrm{Wind}\">c_P=P_\\mathrm{Rotor}/P_\\mathrm{Wind}</span> der Leistungsbeiwert. Skizziere eine Kurve mit Anstieg, Maximum bei <span class=\"math-inline\" data-tex=\"\\lambda_\\mathrm{opt}\">\\lambda_\\mathrm{opt}</span> und anschließendem Abfall. Kleine und große Schnelllaufzahlen führen bei gleicher Blattstellung zu ungünstigen Anstellwinkeln bzw. erhöhten Verlusten.</p>",
+      "pages": "334–336",
+      "fig": [
+        70
+      ],
+      "original": [
+        "6-32"
+      ]
+    },
+    {
+      "n": 35,
+      "prompts": [
+        "Was versteht man unter der Auslegungsschnelllaufzahl? Warum hängt der Leistungsbeiwert bei unveränderter Blattstellung nur von der Schnelllaufzahl und nicht von der Windgeschwindigkeit ab?",
+        "Wie muss die Drehzahl nachgeführt werden, damit die Anlage stets mit dem maximalen Leistungsbeiwert arbeitet?"
+      ],
+      "explanation": "<p>Die Blattform und Verdrillung sind auf eine konstruktive Schnelllaufzahl <span class=\"math-inline\" data-tex=\"\\lambda_A\">\\lambda_A</span> optimiert. Bei gleichem <span class=\"math-inline\" data-tex=\"\\lambda\">\\lambda</span> bleiben die Winkel des lokalen Geschwindigkeitsdreiecks gleich, weil Wind- und Umfangsgeschwindigkeiten proportional skaliert werden. Daher folgt im idealisierten Modell <span class=\"math-inline\" data-tex=\"c_P=c_P(\\lambda)\">c_P=c_P(\\lambda)</span> bei unveränderter Blattstellung. Für das Maximum gilt <span class=\"math-inline\" data-tex=\"n\\propto c\">n\\propto c</span>, bis die Bemessungsgrenzen erreicht werden.</p>",
+      "pages": "339–341",
+      "original": [
+        "6-32"
+      ]
+    },
+    {
+      "n": 36,
+      "prompts": [
+        "Erklären Sie den prinzipiellen Aufbau einer Windkraftanlage und geben Sie die beiden wichtigsten Varianten des Netzanschlusses an."
+      ],
+      "explanation": "<p>Rotor, Triebstrang, Generator, Leistungselektronik, Transformator sowie Regelung und mechanische Tragstruktur bilden die Kette. Beim Vollumrichter gelangt die gesamte Generatorleistung über die Leistungselektronik ans Netz; bei der doppelt gespeisten Asynchronmaschine liegt der Stator am Netz und der Rotor ist über einen Teilumrichter angebunden.</p>",
+      "pages": "336–339",
+      "fig": [
+        78
+      ],
+      "original": [
+        "6-33"
+      ]
+    },
+    {
+      "n": 37,
+      "prompts": [
+        "Skizzieren Sie die Momentenkennlinien des Rotors für unterschiedliche Windgeschwindigkeiten sowie die Steuerkennlinie der Anlage. Wie stellt sich bei einer Änderung der Windgeschwindigkeit der neue Betriebspunkt ein?",
+        "Warum liegt das Momentenmaximum bei einer kleineren Drehzahl als das Leistungsmaximum?",
+        "Warum ist der Schnittpunkt von aerodynamischem und elektrischem Moment stabil?",
+        "Warum eignet sich die gemessene Windgeschwindigkeit nicht als Istwert für die Regelung im Teillastbetrieb?"
+      ],
+      "explanation": "<p><strong>Skizze.</strong> Zeichne für mehrere Windgeschwindigkeiten Rotor-Momentenkennlinien und die steigende Steuerkennlinie <span class=\"math-inline\" data-tex=\"T_\\mathrm{el}=k_\\mathrm{opt}n^2\">T_\\mathrm{el}=k_\\mathrm{opt}n^2</span>. Ihre Schnittpunkte liegen bei maximalem <span class=\"math-inline\" data-tex=\"c_P\">c_P</span>.</p><p><strong>Betriebspunkt.</strong> Nach einem Windsprung ändert sich zuerst das aerodynamische Moment, dann beschleunigt der Rotor bis zum neuen Schnittpunkt. Oberhalb wirkt ein bremsendes Moment, unterhalb ein beschleunigendes.</p><p><strong>Maxima.</strong> Am Momentenmaximum gilt <span class=\"math-inline\" data-tex=\"\\mathrm dT/\\mathrm d\\omega=0\">\\mathrm dT/\\mathrm d\\omega=0</span>, also ist <span class=\"math-inline\" data-tex=\"\\mathrm dP/\\mathrm d\\omega=T+\\omega\\,\\mathrm dT/\\mathrm d\\omega=T&gt;0\">\\mathrm dP/\\mathrm d\\omega=T+\\omega\\,\\mathrm dT/\\mathrm d\\omega=T&gt;0</span>. Die Leistung steigt dort noch an.</p><p>Lokale Windmessung ist von Turbulenz, Rotor und räumlicher Windverteilung beeinflusst; die Regelung nutzt deshalb die Drehzahl als robuste Istgröße.</p>",
+      "pages": "340–344",
+      "fig": [
+        79,
+        80
+      ],
+      "original": [
+        "6-33"
+      ],
+      "difference": "Die verwandte Antwort der Ausarbeitung erläutert Aufbau und Leistungskennlinien. Die hier ausdrücklich geforderten Momentenkennlinien zeigen Abb. 6.79 und 6.80."
+    },
+    {
+      "n": 38,
+      "prompts": [
+        "Skizzieren und erklären Sie den Verlauf der von einer Windkraftanlage abgegebenen Leistung über der Drehzahl bzw. der Windgeschwindigkeit.",
+        "Wie läuft die Anlage an, und wie wird sie im Teillast- bzw. im Volllastbetrieb geregelt?",
+        "Was unterscheidet die Leistungsbegrenzung durch Pitch- und durch Stallregelung?"
+      ],
+      "explanation": "<p>Unter Anlaufwind (typisch 3–4 m/s) bleibt die Anlage aus. Ab dem Anlauf kommt der Rotor auf die vorgesehene Drehzahl, bevor er verwertbare Leistung liefert. In Teillast folgt die Drehzahl dem optimalen <span class=\"math-inline\" data-tex=\"\\lambda\">\\lambda</span>, so wächst die Leistung ideal mit <span class=\"math-inline\" data-tex=\"c^3\">c^3</span>. Bei Nennwind (typisch 12–14 m/s) wird die Leistung begrenzt, jenseits der Abschaltwindgeschwindigkeit (typisch 25 m/s) stoppt die Anlage. Pitch verstellt die Blätter aktiv; Stall nutzt Strömungsablösung zur Begrenzung des aerodynamischen Moments, passiv oder durch geregeltes Herbeiführen.</p>",
+      "pages": "339–347",
+      "fig": [
+        81,
+        82
+      ],
+      "original": [
+        "6-33"
+      ]
+    },
+    {
+      "n": 39,
+      "prompts": [
+        "Welche Auswirkungen auf Umwelt und Menschen hat der Einsatz von Windkraftanlagen?"
+      ],
+      "explanation": "<p>Windkraft verursacht im Betrieb geringe Treibhausgasemissionen, benötigt aber Material, Flächen und Netzanbindung. Für Anwohner sind Schall, Schattenwurf und Landschaftsbild relevant; bei Tieren insbesondere Kollision und Lebensraumveränderung. Standortplanung, Abstände, zeitweilige Abschaltung und Monitoring mindern Auswirkungen.</p>",
+      "pages": "346–351",
+      "original": [
+        "6-34"
+      ]
+    },
+    {
+      "n": 40,
+      "prompts": [
+        "Was ist die Bestrahlungsstärke und von welchen Einflussfaktoren hängt sie ab? Nennen Sie Richtwerte für Österreich."
+      ],
+      "explanation": "<p>Bestrahlungsstärke ist momentane Strahlungsleistung je Fläche in W/m². Sie hängt von Sonnenhöhe, Einfallswinkel, Luftmasse, Bewölkung, Höhe und Oberflächenorientierung ab. Rund 1 000 W/m² ist ein guter Richtwert für hohe Einstrahlung und für STC. Für Jahresenergie wird sie über die Zeit integriert.</p>",
+      "pages": "349–354",
+      "original": [
+        "6-35"
+      ]
+    },
+    {
+      "n": 41,
+      "prompts": [
+        "Wie ist die Globalstrahlung definiert und aus welchen Anteilen setzt sie sich zusammen?"
+      ],
+      "explanation": "<p>Globalstrahlung auf einer horizontalen Fläche ist direkte Einstrahlung auf diese Fläche plus diffuse Himmelsstrahlung. Auf geneigten Modulen ist zusätzlich vom Boden reflektierte Einstrahlung relevant. Bestrahlungsstärke in W/m² und jährliche Einstrahlungsenergie in kWh/m² auseinanderhalten.</p>",
+      "pages": "351–355",
+      "original": [
+        "6-36"
+      ]
+    },
+    {
+      "n": 42,
+      "prompts": [
+        "Nennen Sie Richtwerte für folgende Größen: Leistung eines Solarmoduls pro Quadratmeter, Jahresenergie pro kWpeak bzw. pro m² in Österreich."
+      ],
+      "explanation": "<p>Bei 1 000 W/m² Einstrahlung und etwa 15–22 % Modulwirkungsgrad sind etwa 150–220 Wp/m² plausibel. Für Österreich nennt die Karte auf S. 355 rund 1 000 kWh je kWp und Jahr bzw. rund 150 kWh je m² und Jahr als Richtwerte. Beispiel: Ein Modul mit 150 Wp/m² liefert bei 1 000 kWh/kWp rund 150 kWh je m² und Jahr. Standort, Ausrichtung, Verschattung und Systemverluste verändern den Ertrag.</p>",
+      "pages": "353–355, 380",
+      "original": []
+    },
+    {
+      "n": 43,
+      "prompts": [
+        "Erklären Sie den Aufbau und die prinzipielle Funktion einer Solarzelle. Warum kann von ihr nicht die gesamte spektrale Bestrahlungsstärke genutzt werden?"
+      ],
+      "explanation": "<p>Photonen ausreichender Energie erzeugen Elektron-Loch-Paare. Das Feld des pn-Übergangs trennt die Ladungsträger, Kontakte führen Strom ab. Photonen unterhalb der Bandlücke werden nicht wirksam absorbiert; ein Teil überschüssiger Energie oberhalb der Lücke wird zu Wärme.</p>",
+      "pages": "355–360",
+      "original": [
+        "6-37"
+      ]
+    },
+    {
+      "n": 44,
+      "prompts": [
+        "Geben Sie den Strom/Spannungszusammenhang einer Solarzelle an und beschreiben Sie die dabei auftretenden Größen."
+      ],
+      "explanation": "<p>Im idealisierten Erzeugerbezug gilt <span class=\"math-inline\" data-tex=\"I=I_\\mathrm{ph}-I_0[\\exp(U/(nU_T))-1]\">I=I_\\mathrm{ph}-I_0[\\exp(U/(nU_T))-1]</span>. <span class=\"math-inline\" data-tex=\"I_\\mathrm{ph}\">I_\\mathrm{ph}</span> hängt vor allem von der Einstrahlung ab, <span class=\"math-inline\" data-tex=\"I_0\">I_0</span> ist der Diodensättigungsstrom, <span class=\"math-inline\" data-tex=\"n\">n</span> der Idealitätsfaktor und <span class=\"math-inline\" data-tex=\"U_T=kT/q\">U_T=kT/q</span> die Temperaturspannung. Ein reales Modell berücksichtigt Serien- und Parallelwiderstand. Serienwiderstand führt zu ohmschem Spannungsabfall, der Parallelpfad zu Leckstrom.</p>",
+      "pages": "359–365",
+      "original": [
+        "6-38"
+      ]
+    },
+    {
+      "n": 45,
+      "prompts": [
+        "Geben Sie die Ersatzschaltung und das Kennlinienfeld einer Solarzelle im Erzeuger- und Verbraucherbezugssystem an. Wo liegt dabei der Betriebsbereich?"
+      ],
+      "explanation": "<p>Skizziere Photostromquelle und Diode parallel sowie in der realen Ersatzschaltung den Parallel- und Serienwiderstand. Bei positiver Klemmenspannung liefert die Solarzelle im Erzeugerbezug positiven Strom zwischen Kurzschluss und Leerlauf. Der Stromzählpfeil im Verbraucherbezug ist entgegengesetzt; die Erzeugung liegt dort bei positiver Spannung und negativem Strom.</p>",
+      "pages": "360–365",
+      "fig": [
+        98,
+        99,
+        101
+      ],
+      "original": [
+        "6-39"
+      ]
+    },
+    {
+      "n": 46,
+      "prompts": [
+        "Definieren Sie die wichtigsten Kenngrößen einer Solarzelle und zeichnen Sie diese im Kennlinienfeld ein."
+      ],
+      "explanation": "<p>Im Kennlinienfeld sind <span class=\"math-inline\" data-tex=\"I_\\mathrm{SC}\">I_\\mathrm{SC}</span> bei <span class=\"math-inline\" data-tex=\"U=0\">U=0</span> und <span class=\"math-inline\" data-tex=\"U_\\mathrm{OC}\">U_\\mathrm{OC}</span> bei <span class=\"math-inline\" data-tex=\"I=0\">I=0</span> die Achsenschnittpunkte. Der MPP maximiert <span class=\"math-inline\" data-tex=\"P=UI\">P=UI</span> nahe dem Knick. Der Füllfaktor ist <span class=\"math-inline\" data-tex=\"FF=U_\\mathrm{MPP}I_\\mathrm{MPP}/(U_\\mathrm{OC}I_\\mathrm{SC})\">FF=U_\\mathrm{MPP}I_\\mathrm{MPP}/(U_\\mathrm{OC}I_\\mathrm{SC})</span>. Im Diagramm stellt das Rechteck bis zum MPP die Leistung dar.</p>",
+      "pages": "362–365",
+      "fig": [
+        101
+      ],
+      "original": [
+        "6-40"
+      ]
+    },
+    {
+      "n": 47,
+      "prompts": [
+        "Durch welche Größen ist der Wirkungsgrad einer Solarzelle bestimmt und wie hängen er sowie die wichtigsten Kenngrößen der Solarzelle vom Bandabstand E_g ab?"
+      ],
+      "explanation": "<p><span class=\"math-inline\" data-tex=\"\\eta=P_\\mathrm{MPP}/(GA)\">\\eta=P_\\mathrm{MPP}/(GA)</span> mit Bestrahlungsstärke G und aktiver Fläche A. Eine größere Bandlücke ermöglicht tendenziell höhere Spannung, absorbiert aber weniger Photonen und senkt den erreichbaren Strom. Zu kleine Bandlücken erhöhen Thermalisierungsverluste bzw. begrenzen das Spannungsniveau. Der optimale Wirkungsgrad ergibt sich aus dem Kompromiss.</p>",
+      "pages": "364–368",
+      "original": [
+        "6-41"
+      ]
+    },
+    {
+      "n": 48,
+      "prompts": [
+        "Wie hängen Leistung und Wirkungsgrad einer Solarzelle von der Temperatur ab? Was ist die wichtigste Einflussgröße?"
+      ],
+      "explanation": "<p>Mit steigender Zelltemperatur wächst der Strom nur wenig, während Leerlaufspannung und MPP-Spannung deutlich fallen. Der Spannungsrückgang dominiert, Leistung und Wirkungsgrad sinken. Für den Vergleich Zellen bei gleicher Bestrahlungsstärke betrachten; die Temperaturkoeffizienten sind technologiespezifisch.</p>",
+      "pages": "365–367",
+      "original": [
+        "6-42"
+      ]
+    },
+    {
+      "n": 49,
+      "prompts": [
+        "Wie ist ein Solarmodul aus Solarzellen aufgebaut und wie erhält man die Kennlinie des Moduls?"
+      ],
+      "explanation": "<p>Bei Reihenschaltung addieren sich Spannungen bei gleichem Strom, beim Parallelverbund Ströme bei gleicher Spannung. So entstehen aus Zellkennlinien die Modul- und Stringkennlinien. Bei ungleichen Zellen begrenzt der schwächere Zweig die Reihenkette, bevor Bypassdioden eingreifen.</p>",
+      "pages": "368–370",
+      "original": [
+        "6-43"
+      ]
+    },
+    {
+      "n": 50,
+      "prompts": [
+        "Wie wirkt sich Beschattung auf die vom Solarmodul gelieferte Leistung aus und was kann man unternehmen, um die auftretende Leistungsverminderung zu verringern?"
+      ],
+      "explanation": "<p>Eine verschattete Zelle in einem beleuchteten Strang kann rückwärts beansprucht werden und sich als Hotspot erwärmen. Bypassdioden überbrücken betroffene Teilstrings. In der Leistungskennlinie können dadurch mehrere lokale Maxima auftreten. Verschattungsarme Planung, passende Stringaufteilung oder geeignete Leistungselektronik verringern Verluste.</p>",
+      "pages": "370–375",
+      "original": [
+        "6-44"
+      ]
+    },
+    {
+      "n": 51,
+      "prompts": [
+        "Skizzieren Sie prinzipielle Anordnungen zum Netzanschluss von PV-Anlagen.",
+        "Welche Möglichkeiten zur Einbindung eines Batteriespeichers gibt es?"
+      ],
+      "explanation": "<p>Die PV-Module speisen über MPP-Tracker und Wechselrichter ins AC-Netz. Bei AC-Kopplung besitzt der Speicher einen eigenen Batteriewechselrichter. Bei DC-Kopplung teilen PV und Batterie einen DC-Zwischenkreis bzw. Hybridwechselrichter, wobei ein Batteriewandler den Strom regelt. Im Blockbild Gleich- und Wechselspannungsseite kennzeichnen.</p>",
+      "pages": "374–378",
+      "fig": [
+        116
+      ],
+      "original": [
+        "6-45"
+      ]
+    },
+    {
+      "n": 52,
+      "prompts": [
+        "Vergleichen Sie die wichtigsten Kraftwerkstypen hinsichtlich Wirkungsgrad, Regelbarkeit (Mindestlast), Benutzungsgrad, Erntefaktor und CO₂-Emissionen über die Lebensdauer."
+      ],
+      "explanation": "<div class=\"table-wrap\" tabindex=\"0\" role=\"region\" aria-label=\"Vergleich der Kraftwerkstypen\"><table><caption>Richtwerte aus Tabelle 6.6 des Skripts</caption><thead><tr><th scope=\"col\">Kraftwerkstyp</th><th scope=\"col\">Wirkungsgrad</th><th scope=\"col\">Mindestlast</th><th scope=\"col\">Benutzungsgrad</th><th scope=\"col\">Erntefaktor</th><th scope=\"col\">Lebenszyklus-CO₂ in g/kWhₑₗ</th></tr></thead><tbody><tr><th scope=\"row\">Kohle (Stein/Braun)</th><td>32–46 %</td><td>25–40 %</td><td>75–90 %</td><td>20–30</td><td>750–950 / 950–1 250</td></tr><tr><th scope=\"row\">Kernkraft</th><td>32–36 %</td><td>40–50 %</td><td>90 %</td><td>60–100</td><td>5–15</td></tr><tr><th scope=\"row\">Gas und Dampf</th><td>40–60 %</td><td>40–50 %</td><td>20–60 %</td><td>30</td><td>350–650</td></tr><tr><th scope=\"row\">Wasser</th><td>70–85 %</td><td>30–50 %</td><td>40–50 %</td><td>50</td><td>10–40</td></tr><tr><th scope=\"row\">Wind</th><td>30–50 %</td><td>0 %</td><td>20–30 % an Land, 35–50 % auf See</td><td>20</td><td>20–30</td></tr><tr><th scope=\"row\">Photovoltaik</th><td>15–22 %</td><td>0 %</td><td>10–15 %</td><td>10–20</td><td>30–50</td></tr></tbody></table></div><p>Die Mindestlast gibt an, wie weit sich die Leistung bei laufender Anlage senken lässt. Wind und PV können ihre Einspeisung bis auf null abregeln, ihre verfügbare Leistung hängt vom Wetter ab. Der Wirkungsgrad bezieht sich auf die jeweils zugeführte Energie, der Erntefaktor auf den Energieaufwand über die Lebensdauer. Beide Größen beantworten unterschiedliche Fragen.</p>",
+      "pages": "379–381",
+      "original": []
+    }
+  ]
+}

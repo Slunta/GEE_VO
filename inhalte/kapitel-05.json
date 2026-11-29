@@ -1,0 +1,431 @@
+{
+  "slug": "kapitel-05",
+  "number": 5,
+  "title": "Transformatoren",
+  "summary": "Ideale und reale Transformatoren erklären, Ersatzschaltbilder auswerten und Drehstrom-Schaltgruppen erkennen.",
+  "source": "Robert Schürhuber, Grundlagen der Elektrischen Energiesysteme (432.000), Fassung vom 12.11.2026",
+  "questionPages": "257–259",
+  "heroFigure": 2,
+  "searchExample": "z. B. Kurzschlussspannung, Dyn5, 13",
+  "sections": [
+    [
+      1,
+      "Einleitung und Funktionsweise"
+    ],
+    [
+      3,
+      "Der ideale Transformator"
+    ],
+    [
+      5,
+      "Der reale Transformator"
+    ],
+    [
+      18,
+      "Drehstromtransformatoren"
+    ],
+    [
+      24,
+      "Sonstige Aspekte"
+    ]
+  ],
+  "figures": {
+    "2": [
+      187,
+      "Aufbau und Flussführung im Zweiwicklungstransformator"
+    ],
+    "10": [
+      199,
+      "Magnetisierungskennlinie eines Transformatorblechs"
+    ],
+    "19": [
+      209,
+      "Kappsches Dreieck und Spannungsänderung bei verschiedenen Leistungsfaktoren"
+    ],
+    "42": [
+      236,
+      "Stundendiagramm der Schaltgruppe Dyn5"
+    ],
+    "13": [
+      201,
+      "T-Ersatzschaltbild des realen Transformators"
+    ],
+    "14": [
+      202,
+      "Vereinfachtes Ersatzschaltbild für den Lastbetrieb"
+    ],
+    "15": [
+      203,
+      "Zeigerdiagramm des belasteten Transformators"
+    ],
+    "16": [
+      205,
+      "Leerlauf- und Kurzschlussversuch"
+    ],
+    "37": [
+      227,
+      "Drehstromtransformator mit Stern- und Dreieckswicklung"
+    ],
+    "50": [
+      244,
+      "Zylinderwicklung mit Isolierung und Streufeld"
+    ],
+    "58": [
+      252,
+      "Frequenzgang eines leerlaufenden Leistungstransformators"
+    ]
+  },
+  "questions": [
+    {
+      "n": 1,
+      "prompts": [
+        "Warum sind Transformatoren in der elektrischen Energieübertragung und -verteilung unerlässlich, welche energietechnischen Anwendungen kennen Sie?",
+        "Warum kann eine Leistung von 1 000 MW nicht bei Generatorspannung über größere Entfernungen übertragen werden?"
+      ],
+      "explanation": "<p>Beim symmetrischen Drehstromtransport ist <span class=\"math-inline\" data-tex=\"I=P/(\\sqrt3 U\\cos\\varphi)\">I=P/(\\sqrt3 U\\cos\\varphi)</span>. Eine Übertragung von 1 GW bei 20 kV und cos φ = 1 erfordert etwa 28,9 kA, bei 380 kV etwa 1,52 kA. Für gleichen Leiterwiderstand sinken die ohmschen Verluste im Verhältnis der Stromquadrate. Generator-, Netzkuppel- und Ortsnetztransformatoren passen die Spannungen an Erzeugung, Transport und Verbrauch an.</p>",
+      "pages": "185–187",
+      "original": [
+        "5-1"
+      ]
+    },
+    {
+      "n": 2,
+      "prompts": [
+        "Erklären Sie den prinzipiellen Aufbau und die wesentliche Funktionsweise eines Transformators (Skizze).",
+        "Warum ist der Eisenkern aus Blechen aufgebaut?",
+        "Welche Bezeichnungen für die Wicklungen sind gebräuchlich und welche ist eindeutig?"
+      ],
+      "explanation": "<p>Beide Wicklungen umschließen den ferromagnetischen Kern. Der Wechselstrom erzeugt veränderlichen Fluss, der in beiden Wicklungen Spannungen induziert. Gegeneinander isolierte Bleche begrenzen Wirbelströme. Primär und sekundär beziehen sich auf die betrachtete Einspeiserichtung. Oberspannungs- und Unterspannungswicklung sind über die Bemessungsspannungen eindeutig.</p>",
+      "pages": "187–189",
+      "fig": [
+        2
+      ],
+      "original": [
+        "5-2"
+      ]
+    },
+    {
+      "n": 3,
+      "prompts": [
+        "Definieren Sie einen idealen Transformator und leiten Sie die Beziehungen zwischen den Spannungen, Strömen, Leistungen und Impedanzen auf beiden Seiten her.",
+        "Welchen Einfluss hat die Wahl des Bezugssystems auf der Sekundärseite?",
+        "Gelten die Beziehungen auch für Gleichgrößen?"
+      ],
+      "explanation": "<p>Im idealen Transformator verkettet derselbe Fluss beide Wicklungen. Das Induktionsgesetz liefert das Verhältnis der Windungszahlen. Der magnetische Spannungsabfall im idealen Kern ist null und die Amperewindungen heben sich auf. Mit <span class=\"math-inline\" data-tex=\"t=N_1/N_2\">t=N_1/N_2</span> gilt für gleich orientierte Spannungen <span class=\"math-inline\" data-tex=\"U_1=tU_2\">U_1=tU_2</span>. Der Sekundärstrom ist betragsmäßig um <span class=\"math-inline\" data-tex=\"t\">t</span> größer. Zählen beide Strompfeile in das Bauteil, gilt <span class=\"math-inline\" data-tex=\"N_1I_1+N_2I_2=0\">N_1I_1+N_2I_2=0</span>; bei Sekundär-Erzeugerbezug verschwindet dieses Minus im Übersetzungsverhältnis. Für zwei Verbraucherzählrichtungen gilt <span class=\"math-inline\" data-tex=\"S_1+S_2=0\">S_1+S_2=0</span>. Liegt die Last auf der Sekundärseite, ergibt Spannung durch Laststrom, jeweils primärseitig bezogen, <span class=\"math-inline\" data-tex=\"Z&#x27;_2=t^2Z_2\">Z&#x27;_2=t^2Z_2</span>. Ein realer Transformator kann stationäre Gleichspannung mangels Flussänderung nicht übertragen, und Dauer-Gleichstrom kann die Wicklung überlasten.</p>",
+      "pages": "188–193",
+      "original": [
+        "5-3"
+      ]
+    },
+    {
+      "n": 4,
+      "prompts": [
+        "Leiten Sie die Transformatorgleichung her und interpretieren Sie diese.",
+        "Wie hängen Baugröße und Betriebsfrequenz eines Transformators zusammen?"
+      ],
+      "explanation": "<p>Aus <span class=\"math-inline\" data-tex=\"u=N\\,\\mathrm d\\Phi/\\mathrm dt\">u=N\\,\\mathrm d\\Phi/\\mathrm dt</span> und sinusförmigem Fluss folgt für den Effektivwert <span class=\"math-inline\" data-tex=\"U=4{,}44 fN\\hat\\Phi=4{,}44 fNA_\\mathrm{Fe}\\hat B\">U=4{,}44 fN\\hat\\Phi=4{,}44 fNA_\\mathrm{Fe}\\hat B</span>. Bei gleichem U und N benötigt eine niedrigere Frequenz mehr Kernquerschnitt, wenn die zulässige Flussdichte eingehalten werden soll.</p>",
+      "pages": "193–194",
+      "original": [
+        "5-4"
+      ]
+    },
+    {
+      "n": 5,
+      "prompts": [
+        "Wodurch unterscheidet sich das Modell eines realen Transformators von einem idealen Transformator, für welche Untersuchungen wird es verwendet?"
+      ],
+      "explanation": "<p>Das reale Modell berücksichtigt Wicklungswiderstände, Streuinduktivitäten und einen Querzweig für Magnetisierung und Eisenverluste. Damit lassen sich Leerlauf, Lastspannungsabfall, Kurzschluss, Verluste und abhängig vom Modell auch Sättigung oder Transienten abschätzen.</p>",
+      "pages": "195–201",
+      "fig": [
+        13
+      ],
+      "original": [
+        "5-5"
+      ]
+    },
+    {
+      "n": 6,
+      "prompts": [
+        "Was verstehen Sie unter der Streuinduktivität und der Hauptinduktivität eines Transformators?",
+        "Warum ist die Streuinduktivität der wichtigste Parameter, und warum darf sie weder zu klein noch zu groß sein?",
+        "Warum ist die Aufteilung der Streuinduktivität auf Primär- und Sekundärseite willkürlich?"
+      ],
+      "explanation": "<p>Hauptfluss verkettet beide Wicklungen, Streufluss nur eine oder beide unvollständig. Die Streureaktanz begrenzt den Kurzschlussstrom, erhöht aber bei Last den Spannungsabfall. Die auf eine Seite bezogene Gesamtstreuung ist durch den Kurzschlussversuch identifizierbar. Ihre Zerlegung in die zwei Zweige hängt von der gewählten Modellierung und dem Bezugsverhältnis ab.</p>",
+      "pages": "196–197",
+      "original": [
+        "5-6"
+      ]
+    },
+    {
+      "n": 7,
+      "prompts": [
+        "Wie beeinflusst die Magnetisierung eines Transformators sein Betriebsverhalten?",
+        "Wie groß ist der Magnetisierungsstrom bei Leistungstransformatoren typischerweise?"
+      ],
+      "explanation": "<p>Der Hauptfluss wird näherungsweise von der angelegten Spannung und Frequenz bestimmt. Bei zu großem <span class=\"math-inline\" data-tex=\"U/f\">U/f</span> steigt die Flussdichte bis zur Sättigung, worauf der Magnetisierungsstrom stark zunimmt und sich verzerrt. Bei Leistungstransformatoren liegt der normale Magnetisierungsstrom meist in der Größenordnung von Bruchteilen eines Prozents bis wenigen Prozent des Bemessungsstroms.</p>",
+      "pages": "197–199",
+      "original": [
+        "5-7"
+      ]
+    },
+    {
+      "n": 8,
+      "prompts": [
+        "Skizzieren Sie eine Magnetisierungskennlinie und geben Sie die Arbeitsbereiche an."
+      ],
+      "explanation": "<p>Trage H oder Magnetisierungsstrom auf der x-Achse und B oder Flussverkettung auf der y-Achse auf. Im näherungsweise linearen Arbeitsbereich ist die Steigung groß; am Knie beginnt die Sättigung, darüber ist für weitere Flusszunahme viel H nötig. Je nach Aufgabe Hystereseschleife und Remanenz kenntlich machen.</p>",
+      "pages": "197–200",
+      "fig": [
+        10
+      ],
+      "original": [
+        "5-8"
+      ]
+    },
+    {
+      "n": 9,
+      "prompts": [
+        "Erklären Sie den Zusammenhang zwischen Magnetisierungskennlinie und Stromoberschwingungen. Warum sind diese unerwünscht?"
+      ],
+      "explanation": "<p>Eine sinusförmige Spannung erzwingt näherungsweise sinusförmigen Fluss. Die nichtlineare Kennlinie führt im Sättigungsbereich zu Stromspitzen. Ein symmetrischer Magnetisierungsstrom enthält vor allem ungerade Oberschwingungen, häufig stark die dritte. Sie belasten Netz und Wicklungen und können zusätzliche Verluste oder Spannungsverzerrung verursachen.</p>",
+      "pages": "198–201",
+      "original": [
+        "5-9"
+      ]
+    },
+    {
+      "n": 10,
+      "prompts": [
+        "Wodurch sind die Eisenverluste eines Transformators charakterisiert und wie kann man sie verringern?"
+      ],
+      "explanation": "<p>Hystereseverluste entstehen durch Ummagnetisierung und hängen unter anderem von der Schleifenfläche und Frequenz ab. Wirbelstromverluste steigen mit Flussdichte, Frequenz und Blechdicke. Schmale Hystereseschleifen durch geeignete Elektrobleche und dünne elektrisch isolierte Schichten verringern die Verluste.</p>",
+      "pages": "199–201",
+      "original": [
+        "5-10"
+      ]
+    },
+    {
+      "n": 11,
+      "prompts": [
+        "Zeichnen Sie das T-Ersatzschaltbild eines Transformators und interpretieren Sie die darin auftretenden Parameter. In welchen Betriebsarten kann mit einem vereinfachten Ersatzschaltbild gearbeitet werden?",
+        "Wie konstruiert man das Zeigerdiagramm des belasteten Transformators?"
+      ],
+      "explanation": "<p>Im T-Modell liegen Wicklungswiderstände und Streureaktanzen in den beiden Serienarmen. Der Querzweig modelliert Eisenverluste und Hauptinduktivität. Für Leerlauf dominiert der Querzweig, für Kurzschluss die Serienimpedanz. Unter Last lässt sich der Querzweig zur Näherung weglassen, wenn sein Strom klein gegenüber dem Laststrom ist. Für das Zeigerbild vom bezogenen Lastspannungszeiger ausgehen, Laststrom gemäß Lastwinkel antragen und die ohmschen und induktiven Spannungsfälle mit ihren Richtungen addieren.</p>",
+      "pages": "201–204",
+      "fig": [
+        13,
+        14,
+        15
+      ],
+      "original": [
+        "5-11"
+      ]
+    },
+    {
+      "n": 12,
+      "prompts": [
+        "Wie können die Kenngrößen des Transformator-Ersatzschaltbildes ermittelt werden?",
+        "Was wird beim Leerlaufversuch bzw. beim Kurzschlussversuch gemessen und welche Vereinfachungen sind jeweils zulässig?",
+        "Wie sind Bemessungsleistung und Bemessungsspannung eines Transformators definiert?"
+      ],
+      "explanation": "<p>Leerlauf bei Bemessungsspannung: Spannung, Leerlaufstrom und Wirkleistung liefern Querzweig und Eisenverlust. Der Serienabfall ist klein. Beim Kurzschlussversuch die angelegte Spannung bis zum Bemessungsstrom erhöhen und U, I, P messen. Wegen der niedrigen Spannung ist der Querzweig vernachlässigbar; der Versuch liefert Serienimpedanz und Lastverluste. Bemessungsleistung bezeichnet die Scheinleistung im festgelegten Betrieb, Bemessungsspannung den zugehörigen Effektivwert an den Klemmen der jeweiligen Wicklung.</p>",
+      "pages": "203–208",
+      "fig": [
+        16
+      ],
+      "original": [
+        "5-12"
+      ]
+    },
+    {
+      "n": 13,
+      "prompts": [
+        "Was ist die Kurzschlussspannung und welche Größenordnung besitzt sie bei einem Leistungstransformator?",
+        "Wie groß ist der Kurzschlussstrom eines Transformators und welchen Phasenwinkel hat er?"
+      ],
+      "explanation": "<p>Die Kurzschlussspannung ist die anteilige Spannung, die bei kurzgeschlossener Gegenseite den Bemessungsstrom hervorruft. Bei Leistungstransformatoren liegt sie häufig in der Größenordnung einiger bis etwa 20 %. Das Skript nennt für Drehstromtransformatoren 4–20 %, mit höheren Werten bei großen Einheiten. Bei steifem Netz und Bemessungsspannung näherungsweise <span class=\"math-inline\" data-tex=\"I_k\\approx I_r/u_k\">I_k\\approx I_r/u_k</span>. Der Strom eilt der Spannung um den Impedanzwinkel der Serienimpedanz nach. Bei überwiegend induktiver Streuung liegt dieser nahe 90°. Beispiel: <span class=\"math-inline\" data-tex=\"u_k=0{,}10\">u_k=0{,}10</span> ergibt bei vernachlässigbarer Netzimpedanz etwa den zehnfachen Bemessungsstrom.</p>",
+      "pages": "205–207, 233",
+      "original": [
+        "5-13"
+      ]
+    },
+    {
+      "n": 14,
+      "prompts": [
+        "Erklären Sie das Kappsche Dreieck und geben Sie den Zusammenhang mit den Spannungen am Transformator bei Belastung an.",
+        "Was zeigt das Sicheldiagramm?"
+      ],
+      "explanation": "<p>Das Kappsche Dreieck setzt sich aus dem ohmschen Fall <span class=\"math-inline\" data-tex=\"RI\">RI</span> entlang des Laststroms und dem induktiven Fall <span class=\"math-inline\" data-tex=\"jXI\">jXI</span> senkrecht dazu zusammen. Deren Zeigersumme verbindet Last- und Leerlaufspannungszeiger bei passender Bezugsrichtung. Das Sicheldiagramm zeigt, wie sich der Betrag der Sekundärspannung mit dem Lastwinkel ändert.</p>",
+      "pages": "208–212",
+      "fig": [
+        19
+      ],
+      "original": [
+        "5-14"
+      ]
+    },
+    {
+      "n": 15,
+      "prompts": [
+        "Wie hängt beim Leistungstransformator die Spannungsänderung mit der übertragenen Wirk- und Blindleistung zusammen? Veranschaulichen Sie den Zusammenhang anhand eines Zeigerdiagramms.",
+        "Wie wirkt sich eine Einspeisung durch PV-Anlagen auf die Spannung aus und wie kann man gegensteuern?"
+      ],
+      "explanation": "<p>Für kleine Spannungsänderungen ist in passender Drehstrombasis der lastbedingte Spannungsfall näherungsweise <span class=\"math-inline\" data-tex=\"\\Delta U\\approx(RP+XQ)/U\">\\Delta U\\approx(RP+XQ)/U</span>. Einspeisung kehrt den Wirkfluss um und kann die lokale Spannung anheben. Blindleistungsaufnahme, Stufensteller, Einspeisebegrenzung oder Netzverstärkung sind mögliche Gegenmaßnahmen, abhängig vom wirksamen R/X-Verhältnis.</p>",
+      "pages": "209–218",
+      "fig": [
+        19
+      ],
+      "original": [
+        "5-15"
+      ]
+    },
+    {
+      "n": 16,
+      "prompts": [
+        "Geben Sie die Elementgleichungen zweier gekoppelter Spulen an und beschreiben Sie die prinzipielle Vorgehensweise, wie man aus diesen das T-Ersatzschaltbild eines Transformators erhalten kann."
+      ],
+      "explanation": "<p>Setze <span class=\"math-inline\" data-tex=\"u_1=R_1i_1+\\mathrm d(L_1i_1+Mi_2)/\\mathrm dt\">u_1=R_1i_1+\\mathrm d(L_1i_1+Mi_2)/\\mathrm dt</span> und <span class=\"math-inline\" data-tex=\"u_2=R_2i_2+\\mathrm d(Mi_1+L_2i_2)/\\mathrm dt\">u_2=R_2i_2+\\mathrm d(Mi_1+L_2i_2)/\\mathrm dt</span> für gleichsinnig markierte Bezugsrichtungen an. Beziehe die Sekundärseite auf die Primärseite. Der gemeinsame Anteil der beiden Flussverkettungen wird ein Querzweig, die übrigen Eigenanteile bilden die Serien-Streuinduktivitäten.</p>",
+      "pages": "219–221",
+      "original": [
+        "5-16"
+      ]
+    },
+    {
+      "n": 17,
+      "prompts": [
+        "Beschreiben Sie die Begriffe Windungspolarität, Links- und Rechtsspule sowie die Bedeutung des Punktes beim Schaltzeichen von Transformatoren."
+      ],
+      "explanation": "<p>Der Punkt markiert gleichnamige Wicklungsanschlüsse: Bei gleichsinniger Flussänderung sind die Momentanpolaritäten an den Punkten gleich. Ein Strom in einen Markierungspunkt legt die positive Flussrichtung im gewählten Bezug fest. Links- und Rechtsspule unterscheiden sich durch Wicklungssinn und Blickrichtung. Für die Vorzeichen bei Kopplung ist der Punkt zusammen mit den Zählpfeilen entscheidend.</p>",
+      "pages": "222–224",
+      "original": [
+        "5-17"
+      ]
+    },
+    {
+      "n": 18,
+      "prompts": [
+        "Wie ist ein Drehstromtransformator konstruktiv aufgebaut, warum kann er mit deutlich weniger Materialaufwand als drei Einphasentransformatoren gebaut werden?",
+        "Wann werden trotzdem drei Einphasentransformatoren eingesetzt?"
+      ],
+      "explanation": "<p>Bei symmetrischen Strömen ist die Summe der drei Hauptflüsse null. Ein Dreischenkelkern kann deshalb die Rückführung jeweils über die beiden anderen Schenkel übernehmen. Drei Einphaseneinheiten können bei sehr großen Leistungen, starken Transportbeschränkungen oder Anforderungen an modulare Ersatzhaltung sinnvoll sein.</p>",
+      "pages": "224–226",
+      "original": [
+        "5-18"
+      ]
+    },
+    {
+      "n": 19,
+      "prompts": [
+        "Wie übertragen sich Spannungen, Ströme, Leistungen und Impedanzen eines symmetrischen Drehstromsystems über einen Drehstromtransformator?",
+        "Wie sind Bemessungsspannung, Bemessungsleistung und Bemessungsübersetzung beim Drehstromtransformator definiert?",
+        "Welche Voraussetzungen gelten für die einsträngige Ersatzschaltung?"
+      ],
+      "explanation": "<p>Eine einsträngige Ersatzschaltung setzt einen symmetrischen Aufbau und einen symmetrischen Betriebszustand voraus. Die Bemessungsspannung ist beim Drehstromtransformator die Außenleiterspannung, die Bemessungsleistung die dreisträngige Scheinleistung. Mit der komplexen Übersetzung <span class=\"math-inline\" data-tex=\"t\">t</span> gilt im idealen Teil <span class=\"math-inline\" data-tex=\"U_\\mathrm{OS}=tU_\\mathrm{US}\">U_\\mathrm{OS}=tU_\\mathrm{US}</span>. Bei einspeisendem OS-Strom und dem aus dem Trafo gerichteten US-Laststrom folgt <span class=\"math-inline\" data-tex=\"I_\\mathrm{OS}=I_\\mathrm{US}/t^*\">I_\\mathrm{OS}=I_\\mathrm{US}/t^*</span>. Die komplexe Leistung bleibt gleich. Eine US-Lastimpedanz erscheint auf der OS-Seite als <span class=\"math-inline\" data-tex=\"|t|^2Z_\\mathrm{US}\">|t|^2Z_\\mathrm{US}</span>. Die Bemessungsübersetzung ist das Verhältnis der Bemessungsspannungen. Bei Y/Δ-Verbindungen kommen Schaltungsfaktoren und Phasenverschiebungen hinzu, weshalb das Klemmenverhältnis vom reinen Windungszahlverhältnis abweichen kann.</p>",
+      "pages": "225–234",
+      "original": [
+        "5-19"
+      ]
+    },
+    {
+      "n": 20,
+      "prompts": [
+        "Was ist die Schaltgruppe eines Drehstromtransformators und wie sind die einzelnen Bezeichnungen zu interpretieren?",
+        "Wie entsteht die Phasendrehung, z. B. bei der Schaltgruppe YNd1?",
+        "Welche Bedingung muss bei der Parallelschaltung von Transformatoren erfüllt sein?"
+      ],
+      "explanation": "<p>Großbuchstaben bezeichnen die Oberspannungs-, Kleinbuchstaben die Unterspannungswicklung. Y/y ist Stern, D/d Dreieck, Z/z Zickzack, N/n ein herausgeführter Sternpunkt. Die Uhrzahl zählt die Verschiebung in 30°-Schritten. Bei YNd1 eilt der entsprechende Unterspannungszeiger nach Uhrdarstellung 30° nach; die Verschiebung entsteht aus den unterschiedlichen Verknüpfungen von Strang- und Außenleiterzeigern. Parallele Einheiten brauchen gleiche Klemmen-Phasenlage und Übersetzung, für gute Lastteilung auch ähnliche Kurzschlussimpedanzen.</p>",
+      "pages": "226–228, 236",
+      "fig": [
+        37,
+        42
+      ],
+      "original": [
+        "5-20"
+      ]
+    },
+    {
+      "n": 21,
+      "prompts": [
+        "Geben Sie die wichtigsten baulichen Varianten des Kerns eines Drehstromtransformators an. Wie sind die Wicklungen üblicherweise am Kern angeordnet, wo bildet sich das Streufeld aus?",
+        "Wie unterscheiden sich die Kernbauformen bei unsymmetrischer Belastung?"
+      ],
+      "explanation": "<p>Drei- und Fünfschenkel- sowie Mantelkerne kommen vor. Üblicherweise liegt die Unterspannungswicklung kernnah und die Oberspannungswicklung außen. Das Streufeld liegt besonders im Kanal dazwischen und an den Wicklungsenden. Der Nullsystemfluss muss beim Dreischenkelkern überwiegend außerhalb des Eisens zurückfließen. Fünfschenkel- und Mantelkerne bieten hierfür einen magnetischen Rückweg.</p>",
+      "pages": "241–244",
+      "original": [
+        "5-21"
+      ]
+    },
+    {
+      "n": 22,
+      "prompts": [
+        "Welche weiteren Komponenten besitzt ein Leistungstransformator und welche Aufgabe haben sie?"
+      ],
+      "explanation": "<p>Kessel und Isolierflüssigkeit isolieren und führen Wärme ab. Durchführungen leiten Anschlüsse isoliert durch den geerdeten Kessel. Ein Ausdehnungsgefäß nimmt Ölvolumenänderungen auf, ein Buchholzrelais erkennt Gasbildung oder Ölströmung bei inneren Fehlern. Stufenschalter passen das Übersetzungsverhältnis an. Radiatoren, Lüfter und Pumpen unterstützen die Kühlung, Temperaturfühler überwachen den Betrieb. In Abb. 5.50 lässt sich der Weg von der kernnahen Unterspannungswicklung durch den Streukanal zur äußeren Oberspannungswicklung verfolgen.</p>",
+      "pages": "243–245",
+      "fig": [
+        50
+      ],
+      "original": []
+    },
+    {
+      "n": 23,
+      "prompts": [
+        "Geben Sie Beispiele für die Verwendung von Transformatoren im elektrischen Energienetz an."
+      ],
+      "explanation": "<p>Typische Positionen sind Blocktransformator am Kraftwerk, Kuppeltransformator zwischen Netzebenen, Ortsnetztransformator vor dem 400-V-Netz und Transformatoren an Industrie- oder Erzeugeranschlüssen. Übersetzung, Schaltgruppe und Kühlung richten sich nach Einsatz und Netzbedingungen.</p>",
+      "pages": "245–248",
+      "original": [
+        "5-22"
+      ]
+    },
+    {
+      "n": 24,
+      "prompts": [
+        "Warum ist die Kühlung leistungsstarker Transformatoren schwierig? Welche Methoden kommen dabei zum Einsatz und wie werden diese bezeichnet?",
+        "Wie wirkt sich eine Übertemperatur auf die Lebensdauer aus?"
+      ],
+      "explanation": "<p>Verluste erwärmen besonders die Wicklungen, deren Hotspot die Alterung der Isolation treibt. ONAN verwendet natürlichen Öl- und Luftumlauf, ONAF natürlichen Ölumlauf mit Lüftern; weitere Stufen nutzen erzwungenen oder gerichteten Ölstrom und Luft- oder Wasserkühlung. Steigende Hotspot-Temperatur beschleunigt die Alterung stark. Als Faustwert nennt das Skript etwa 6 K mehr für eine Halbierung der Lebensdauer der Papierisolation.</p>",
+      "pages": "248–250",
+      "original": [
+        "5-23"
+      ]
+    },
+    {
+      "n": 25,
+      "prompts": [
+        "Was sind die Ursachen der Geräuschentwicklung von Leistungstransformatoren und welche Maßnahmen kann man dagegen treffen?"
+      ],
+      "explanation": "<p>Magnetostriktion in den Blechen verursacht Körperschall, oft dominant bei doppelter Netzfrequenz. Elektromagnetische Kräfte in den Wicklungen und Pumpen/Lüfter können hinzukommen. Material- und Kernaufbau, schwingungsentkoppelte Befestigung und Kühlsysteme mit geringer Geräuschemission helfen.</p>",
+      "pages": "250–251",
+      "original": [
+        "5-24"
+      ]
+    },
+    {
+      "n": 26,
+      "prompts": [
+        "Wie sieht der typische Frequenzgang eines Leistungstransformators aus und welche Auswirkungen hat dies auf die Modellierung bei energietechnischen Anwendungen?"
+      ],
+      "explanation": "<p>Bei niedriger Frequenz dominiert im Leerlauf die Hauptfeldinduktivität, bei sehr hoher die Windungskapazität gegen Erde. Dazwischen treten mehrere Resonanzen auf. Die erste kann bei einigen hundert Hz bis einigen kHz liegen und ist vom Anschlusszustand abhängig. Das stationäre T-Modell ist im Netzfrequenzbereich geeignet. Bei Schalt- oder Blitztransienten werden frequenzabhängige oder verteilte Wicklungsmodelle mit Kapazitäten benötigt.</p>",
+      "pages": "251–252",
+      "fig": [
+        58
+      ],
+      "original": [
+        "5-25"
+      ]
+    },
+    {
+      "n": 27,
+      "prompts": [
+        "Welche Verlustarten kennen Sie bei einem Transformator? Von welchen Parametern hängen Verluste und Wirkungsgrad ab?",
+        "Bei welcher Belastung ist der Wirkungsgrad maximal?"
+      ],
+      "explanation": "<p>Leerlaufverluste sind vor allem Eisenverluste. Lastverluste umfassen Wicklungsverluste und lastabhängige Zusatzverluste. Bei konstanter U, f und konstantem Leistungsfaktor setzt das Wirkungsgradmaximum näherungsweise gleiche Leerlauf- und Lastverluste voraus. Mit Lastfaktor <span class=\"math-inline\" data-tex=\"b\">b</span> gilt <span class=\"math-inline\" data-tex=\"b_\\mathrm{opt}=\\sqrt{P_0/P_{k,r}}\">b_\\mathrm{opt}=\\sqrt{P_0/P_{k,r}}</span>.</p>",
+      "pages": "252–256",
+      "original": [
+        "5-26"
+      ]
+    }
+  ]
+}

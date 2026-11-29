@@ -91,6 +91,9 @@
         "Welche Vor- und Nachteile besitzt elektrische Energie gegenüber anderen Energieformen bei der Energieversorgung?",
         "Welche Konsequenzen hat die fehlende direkte Speicherbarkeit für den Netzbetrieb und die Dimensionierung der Betriebsmittel?",
         "Welche Möglichkeiten gibt es, Energie für einen saisonalen Ausgleich zu speichern, und warum ist das problematisch?"
+      ],
+      "original": [
+        "2-1"
       ]
     },
     {
@@ -107,6 +110,9 @@
       "prompts": [
         "Aus welchen Hauptkomponenten besteht das elektrische Energiesystem?",
         "Wie kann ein elektrisches Energiesystem gegenüber anderen Systemen abgegrenzt werden?"
+      ],
+      "original": [
+        "2-2"
       ]
     },
     {
@@ -119,6 +125,9 @@
       "prompts": [
         "Benennen Sie einige der Herausforderungen, welche durch die Energiewende für das elektrische Energiesystem entstehen.",
         "Warum entlastet eine PV-Anlage auf dem Dach zwar den Energiebezug eines Haushalts, nicht aber zwangsläufig das Verteilernetz?"
+      ],
+      "original": [
+        "2-3"
       ]
     },
     {
@@ -134,7 +143,8 @@
       ],
       "prompts": [
         "Erklären Sie die Begriffe Spitzenlast, Grundlast und Residuallast."
-      ]
+      ],
+      "original": []
     },
     {
       "n": 5,
@@ -151,6 +161,9 @@
         "Durch welche Quellen wird in Österreich die Netzlast abgedeckt und von welchen Faktoren hängt dies ab?",
         "Beschreiben Sie den typischen Tagesverlauf der Netzlast. Wodurch unterscheiden sich Sommer und Winter bzw. Wochentag und Wochenende?",
         "Skizzieren Sie qualitativ die Erzeugung an einem Sommertag. Welche Rolle übernehmen dabei die Pumpspeicherkraftwerke?"
+      ],
+      "original": [
+        "2-4"
       ]
     },
     {
@@ -162,7 +175,8 @@
       "apply": "Ein Auto soll bis 7 Uhr <span class=\"math-inline\" data-tex=\"22\\,\\mathrm{kWh}\">22 kWh</span> laden. Statt mit <span class=\"math-inline\" data-tex=\"11\\,\\mathrm{kW}\">11 kW</span> gleichzeitig mit der Abendspitze zu starten, kann es bei zeitlichem Spielraum später oder langsamer laden. Wenn viele Geräte gleichzeitig in dasselbe günstige Zeitfenster wechseln, kann dort eine neue Spitze entstehen. Koordinierung hilft, die Leistung tatsächlich zu verteilen.",
       "prompts": [
         "Was versteht man unter Lastmanagement (demand-side management)?"
-      ]
+      ],
+      "original": []
     },
     {
       "n": 7,
@@ -177,7 +191,11 @@
       "prompts": [
         "Definieren Sie die Begriffe Spannungsebene, Netznennspannung, höchste Spannung für Betriebsmittel, Verteilernetz, Übertragungsnetz und Netzebene und geben Sie dafür Beispiele an.",
         "Warum sind die Netznutzungstarife in Netzebene 7 am höchsten?"
-      ]
+      ],
+      "original": [
+        "2-5"
+      ],
+      "difference": "Die Ausarbeitung verwendet „Nennspannung“ und „Maximalspannung“. Das Skript nennt dieselben Bezugswerte „Netznennspannung“ und „höchste Spannung für Betriebsmittel“."
     },
     {
       "n": 8,
@@ -189,7 +207,8 @@
       "prompts": [
         "Ein Netzbetreiber plant eine neue 380-kV-Verbindung. Welche Argumente sprechen für eine Freileitung, welche für ein Kabel?",
         "Wie ist die Nichtverfügbarkeit definiert, und warum schneiden Kabel dabei oft schlechter ab?"
-      ]
+      ],
+      "original": []
     },
     {
       "n": 9,
@@ -202,6 +221,9 @@
         "Wie hängen die Übertragungsverluste elektrischer Energie mit der Netznennspannung zusammen?",
         "Wie ändern sich die relativen Verluste bei einer Verdopplung der Spannung, wenn der Querschnitt bzw. die Stromdichte vorgegeben ist?",
         "Was versteht man unter der wirtschaftlichen Stromdichte und warum liegt sie unter der thermischen Grenzstromdichte?"
+      ],
+      "original": [
+        "2-6"
       ]
     },
     {
@@ -213,7 +235,8 @@
       "apply": "Das Skript nennt für sehr lange AC-Freileitungen etwa <span class=\"math-inline\" data-tex=\"1\\,000\\,\\mathrm{km}\">1 000 km</span> als groben wirtschaftlichen Richtwert. Die tatsächliche Grenze hängt von Spannung, Leistung und Technik ab. Bei langen Unterwasser- oder Erdkabeln kann sich HGÜ schon bei deutlich kürzeren Entfernungen lohnen.",
       "prompts": [
         "Warum kann man die Übertragungsspannung nicht beliebig erhöhen, und wie werden sehr große Entfernungen überbrückt?"
-      ]
+      ],
+      "original": []
     },
     {
       "n": 11,
@@ -230,6 +253,9 @@
       "prompts": [
         "Beschreiben Sie die wichtigsten Netztopologien (Skizze) zusammen mit den jeweiligen Vor- und Nachteilen und geben Sie Beispiele für ihre Anwendung an.",
         "Warum werden Maschennetze vor allem in der Hoch- und Höchstspannungsebene eingesetzt, kaum jedoch in Mittel- und Niederspannungsnetzen?"
+      ],
+      "original": [
+        "2-7"
       ]
     },
     {
@@ -245,7 +271,8 @@
       ],
       "prompts": [
         "Beschreiben Sie den Ablauf nach einem Leitungsfehler in einem offen betriebenen Ringnetz. Welche Konsequenz ergibt sich daraus für die zulässige Auslastung der Leitungen im Normalbetrieb?"
-      ]
+      ],
+      "original": []
     },
     {
       "n": 13,
@@ -262,6 +289,9 @@
       "prompts": [
         "Was ist das (n − 1)-Kriterium und wo wird es angewandt?",
         "Ein Kunde benötigt eine sehr hohe Versorgungszuverlässigkeit. Welche Netztopologie und Anschlussebene würden Sie empfehlen, und welche Nachteile nimmt man dafür in Kauf?"
+      ],
+      "original": [
+        "2-8"
       ]
     },
     {
@@ -285,6 +315,9 @@
         "Wie ist das europäische Verbundnetz organisiert und welche Vorteile bietet der Verbundbetrieb gegenüber regionalen Netzen?",
         "Welche Gruppen mit einheitlicher Frequenz gibt es in Europa und wie sind diese miteinander verbunden?",
         "Was passiert, wenn in Österreich plötzlich ein großes Kraftwerk ausfällt, und warum ist das Risiko eines Blackouts hier vergleichsweise gering?"
+      ],
+      "original": [
+        "2-9"
       ]
     },
     {
@@ -297,6 +330,9 @@
       "prompts": [
         "Was versteht man unter einem Smart Grid und was sind seine Vorteile?",
         "Welche Probleme entstehen im Verteilernetz durch Prosumer, Wärmepumpen und Elektromobilität?"
+      ],
+      "original": [
+        "2-10"
       ]
     },
     {
@@ -311,7 +347,8 @@
       ],
       "prompts": [
         "Zeigen Sie, dass zwischen zwei Spannungsquellen unterschiedlicher Frequenz im Mittel keine Wirkleistung übertragen wird."
-      ]
+      ],
+      "original": []
     },
     {
       "n": 17,
@@ -328,6 +365,9 @@
         "Welche Größe müssen Sie am Generator verändern, um mehr Wirkleistung ins Netz zu speisen, und welche für mehr Blindleistung?",
         "Was passiert, wenn der Übertragungswinkel zu groß wird?",
         "Wie groß ist die maximal übertragbare Wirkleistung zwischen zwei Netzknoten, die über eine Reaktanz X verbunden sind?"
+      ],
+      "original": [
+        "2-12"
       ]
     },
     {
@@ -351,6 +391,9 @@
         "Die Netzfrequenz sinkt von 50 Hz auf 49,9 Hz. Was sagt Ihnen das über den Zustand des Netzes, und welche Maßnahmen werden ergriffen?",
         "Warum wird die Frequenz global, die Spannung hingegen lokal geregelt? Wer ist in Österreich jeweils dafür verantwortlich?",
         "Mit welchen Betriebsmitteln bzw. Maßnahmen kann die Spannung im Netz geregelt werden?"
+      ],
+      "original": [
+        "2-11"
       ]
     }
   ]

@@ -145,6 +145,9 @@
         "Was versteht man unter einem offenen, geschlossenen, isolierten bzw. adiabaten System?",
         "Ordnen Sie eine Rohrturbine, einen Kolben, eine Thermoskanne und einen Bleiakkumulator diesen Systemen zu.",
         "Wie ist ein Bleiakkumulator als System einzuordnen, wenn an ihn ein Verbraucher angeschlossen ist?"
+      ],
+      "original": [
+        "1-1"
       ]
     },
     {
@@ -159,6 +162,9 @@
       ],
       "prompts": [
         "Was sind extensive bzw. intensive Zustandsgrößen? Geben Sie Beispiele an."
+      ],
+      "original": [
+        "1-2"
       ]
     },
     {
@@ -171,6 +177,9 @@
       "prompts": [
         "Wie kann der Begriff der Energie definiert werden und welche wesentlichen Eigenschaften besitzt sie?",
         "Warum lässt sich Energie nicht einfach auf andere physikalische Größen zurückführen?"
+      ],
+      "original": [
+        "1-3"
       ]
     },
     {
@@ -188,6 +197,10 @@
         "Wie sind kinetische und potentielle Energie definiert? Geben Sie Beispiele an.",
         "Wie hängen potentielle Energie und Kraft zusammen und was versteht man unter einer konservativen Kraft?",
         "Warum ist die Rotationsenergie für die Elektrotechnik besonders wichtig?"
+      ],
+      "original": [
+        "1-4",
+        "1-12"
       ]
     },
     {
@@ -203,6 +216,10 @@
       "prompts": [
         "Was versteht man unter der inneren Energie und wie hängt sie im einfachsten Fall mit der Temperatur zusammen?",
         "Was ist latente Wärme? Warum bleibt die Temperatur beim Sieden von Wasser konstant, obwohl Energie zugeführt wird?"
+      ],
+      "original": [
+        "1-5",
+        "1-7"
       ]
     },
     {
@@ -215,6 +232,9 @@
       "prompts": [
         "Was ist der Heizwert bzw. der Brennwert?",
         "Welche Größenordnung hat der Energieinhalt von Diesel im Vergleich zu einem LithiumIonen-Akkumulator, und welche Folgerung ziehen Sie daraus?"
+      ],
+      "original": [
+        "1-6"
       ]
     },
     {
@@ -227,6 +247,9 @@
       "prompts": [
         "Geben Sie Ausdrücke für die Energiedichte des elektrischen und des magnetischen Feldes an.",
         "Unter welchen Voraussetzungen gelten diese Ausdrücke?"
+      ],
+      "original": [
+        "1-8"
       ]
     },
     {
@@ -240,7 +263,8 @@
         "Welche weiteren Energieformen kennen Sie neben kinetischer, potentieller, thermischer und chemischer Energie?",
         "Warum kann die Kernenergie als die für uns fundamentalste Energieform angesehen werden?",
         "Was versteht man unter Dissipationsenergie? Nennen Sie Beispiele."
-      ]
+      ],
+      "original": []
     },
     {
       "n": 9,
@@ -251,7 +275,8 @@
       "apply": "Bewegt sich <span class=\"math-inline\" data-tex=\"q=+2\\,\\mathrm C\">q = +2 C</span> von <span class=\"math-inline\" data-tex=\"5\\,\\mathrm{V}\">5 V</span> auf <span class=\"math-inline\" data-tex=\"2\\,\\mathrm{V}\">2 V</span>, sinkt ihre potentielle Energie um <span class=\"math-inline\" data-tex=\"6\\,\\mathrm{J}\">6 J</span>. Die Feldkräfte verrichten dabei <span class=\"math-inline\" data-tex=\"+6\\,\\mathrm{J}\">+6 J</span> Arbeit.",
       "prompts": [
         "Wie hängt das elektrostatische Potential mit der potentiellen Energie zusammen?"
-      ]
+      ],
+      "original": []
     },
     {
       "n": 10,
@@ -262,6 +287,9 @@
       "apply": "In einem Kreisprozess ist <span class=\"math-inline\" data-tex=\"\\Delta U=0\">ΔU = 0</span>. Trotzdem können Q und W einzeln ungleich null sein. Für ein geschlossenes System gilt dann <span class=\"math-inline\" data-tex=\"Q=-W\">Q = −W</span> bei der Vorzeichenkonvention des Skripts.",
       "prompts": [
         "Was ist der Unterschied zwischen Zustandsgrößen und Prozessgrößen? Geben Sie Beispiele an."
+      ],
+      "original": [
+        "1-9"
       ]
     },
     {
@@ -281,6 +309,10 @@
         "Warum ist die Arbeit bei einer Radrunde mit Start gleich Ziel nicht null, beim Heben einer Last über eine schiefe Ebene aber unabhängig vom Weg?",
         "Welche Vorzeichenkonvention für die Arbeit verwenden wir?",
         "Wie groß ist die Reibungskraft beim Gleiten und welche Arbeit wird gegen sie verrichtet? Welches elektrische Bauelement verhält sich energetisch wie die Reibung?"
+      ],
+      "original": [
+        "1-11",
+        "1-12"
       ]
     },
     {
@@ -298,6 +330,9 @@
         "Wie sind mechanische Arbeit, Verformungsarbeit, Beschleunigungsarbeit und elektrische Arbeit definiert?",
         "Was bedeutet die Aussage „Die Energie eines Systems entspricht seinem Vermögen, Arbeit zu verrichten“?",
         "Was ist die Volumenänderungsarbeit und wo tritt sie auf?"
+      ],
+      "original": [
+        "1-10"
       ]
     },
     {
@@ -312,6 +347,10 @@
         "Wie heißt die Einheit der Leistung und was bedeutet 1 kWh?",
         "Ein Motor gibt bei 1 500 rpm ein Drehmoment von 100 Nm ab. Wie groß ist seine Leistung?",
         "Warum ist die Leistung für die Kosten eines Betriebsmittels entscheidend?"
+      ],
+      "original": [
+        "1-13",
+        "1-14"
       ]
     },
     {
@@ -325,6 +364,9 @@
         "Leiten Sie einen Ausdruck für den Energieinhalt eines Kondensators bzw. einer Spule her.",
         "Was passiert mit der elektrischen Arbeit, die einem ohmschen Widerstand zugeführt wird?",
         "Wie ändert sich die magnetische Energie bei zwei gekoppelten Spulen?"
+      ],
+      "original": [
+        "1-15"
       ]
     },
     {
@@ -341,6 +383,9 @@
         "Wie ist der Wirkungsgrad definiert und wie bestimmt sich der Wirkungsgrad einer Prozesskette?",
         "Worin unterscheiden sich Wirkungsgrad und Nutzungsgrad?",
         "Warum sollte eine Anlage nicht überdimensioniert werden?"
+      ],
+      "original": [
+        "1-16"
       ]
     },
     {
@@ -352,6 +397,9 @@
       "apply": "Aus <span class=\"math-inline\" data-tex=\"10\\,\\mathrm{kWh}\">10 kWh</span> direkt zugeführter Energie entstehen bei den Richtwerten etwa <span class=\"math-inline\" data-tex=\"3\\,\\mathrm{kWh}\">3 kWh</span> bzw. <span class=\"math-inline\" data-tex=\"9\\,\\mathrm{kWh}\">9 kWh</span> Wellenarbeit. Für einen Gesamtvergleich kommen beispielsweise Kraftstoffaufbereitung, Stromerzeugung und Ladeverluste hinzu.",
       "prompts": [
         "Wie groß ist in etwa der Wirkungsgrad eines Ottomotors bzw. eines Elektromotors? Wodurch erklärt sich der große Unterschied?"
+      ],
+      "original": [
+        "1-17"
       ]
     },
     {
@@ -364,6 +412,9 @@
       "prompts": [
         "Warum nimmt Wärme unter den Energieformen eine Sonderstellung ein?",
         "Wann kann ein Vorgang als adiabat angenommen werden?"
+      ],
+      "original": [
+        "1-18"
       ]
     },
     {
@@ -375,7 +426,8 @@
       "apply": "Für <span class=\"math-inline\" data-tex=\"q=+1\\,\\mathrm C\">q = +1 C</span> von <span class=\"math-inline\" data-tex=\"\\varphi_1=2\\,\\mathrm V\">φ₁ = 2 V</span> nach <span class=\"math-inline\" data-tex=\"\\varphi_2=5\\,\\mathrm V\">φ₂ = 5 V</span> gilt <span class=\"math-inline\" data-tex=\"U_{12}=-3\\,\\mathrm V\">U₁₂ = −3 V</span>. Das Feld verrichtet <span class=\"math-inline\" data-tex=\"-3\\,\\mathrm{J}\">−3 J</span> Arbeit. Von außen müssen <span class=\"math-inline\" data-tex=\"+3\\,\\mathrm{J}\">+3 J</span> zugeführt werden. Die potentielle Energie steigt um <span class=\"math-inline\" data-tex=\"3\\,\\mathrm{J}\">3 J</span>.",
       "prompts": [
         "Wie ist die elektrische Spannung über die Arbeit definiert? Wie unterscheiden sich die Arbeit der Feldkräfte und die Arbeit gegen die Feldkräfte?"
-      ]
+      ],
+      "original": []
     },
     {
       "n": 19,
@@ -389,7 +441,8 @@
       ],
       "prompts": [
         "Was beschreibt die chemische Arbeit, und wie unterscheidet sich die Nutzarbeit an einer Kolbenstange von der Volumenänderungsarbeit?"
-      ]
+      ],
+      "original": []
     },
     {
       "n": 20,
@@ -404,7 +457,8 @@
       ],
       "prompts": [
         "Nennen Sie Größenordnungen typischer Leistungen und Energien aus der Energietechnik."
-      ]
+      ],
+      "original": []
     },
     {
       "n": 21,
@@ -415,7 +469,8 @@
       "apply": "Bei <span class=\"math-inline\" data-tex=\"100\\,\\mathrm{MW}\">100 MW</span> Eingangsleistung bedeuten 99 % Wirkungsgrad <span class=\"math-inline\" data-tex=\"1\\,\\mathrm{MW}\">1 MW</span> Verlustwärme. Bei 95 % sind es bereits <span class=\"math-inline\" data-tex=\"5\\,\\mathrm{MW}\">5 MW</span>. Vier Prozentpunkte Unterschied verändern die erforderliche Kühlleistung hier um <span class=\"math-inline\" data-tex=\"4\\,\\mathrm{MW}\">4 MW</span>.",
       "prompts": [
         "Warum ist ein hoher Wirkungsgrad bei leistungsstarken Anlagen nicht nur aus wirtschaftlichen Gründen, sondern auch für die Funktion der Anlage unerlässlich?"
-      ]
+      ],
+      "original": []
     },
     {
       "n": 22,
@@ -427,6 +482,9 @@
       "prompts": [
         "Geben Sie den Ersten Hauptsatz der Thermodynamik für geschlossene Systeme an.",
         "Wie lautet der Energieerhaltungssatz für abgeschlossene bzw. offene Systeme ohne Wärmeübertragung?"
+      ],
+      "original": [
+        "1-19"
       ]
     },
     {
@@ -443,6 +501,9 @@
       "prompts": [
         "Wie kann der Erste Hauptsatz für stationäre Fließprozesse formuliert werden? Warum sind diese Prozesse für die Energietechnik besonders wichtig?",
         "Was versteht man unter der Verschiebearbeit und der technischen Arbeit?"
+      ],
+      "original": [
+        "1-20"
       ]
     },
     {
@@ -454,7 +515,8 @@
       "apply": "Bei einem Ball, der ohne Reibung aus der Ruhe um h fällt, wähle Ball und Erde gemeinsam als mechanisches System. Dann gilt <span class=\"math-inline\" data-tex=\"\\tfrac12mc^2=mgh\">½mc² = mgh</span>, also <span class=\"math-inline\" data-tex=\"c=\\sqrt{2gh}\">c = √(2gh)</span>. Bei der Wahl allein des Balls wäre die Gravitation als äußere Arbeit zu berücksichtigen.",
       "prompts": [
         "Wie gehen Sie bei der Lösung einer Aufgabe mit Hilfe des Energieerhaltungssatzes vor?"
-      ]
+      ],
+      "original": []
     },
     {
       "n": 25,
@@ -469,6 +531,9 @@
       "prompts": [
         "Was verstehen Sie unter Primärenergie, Bruttoinlandsverbrauch, Sekundärenergie, Endenergie und Nutzenergie? Was ist graue Energie?",
         "Warum ist die Rede vom „Energieverbrauch“ physikalisch eigentlich ungenau?"
+      ],
+      "original": [
+        "1-21"
       ]
     },
     {
@@ -484,6 +549,9 @@
       "prompts": [
         "Welcher Anteil der Primärenergie wird im Mittel tatsächlich genutzt? Diskutieren Sie mögliche Einsparungspotentiale.",
         "Warum ist der Verlust zwischen Primär- und Endenergie in Österreich geringer als im weltweiten Durchschnitt?"
+      ],
+      "original": [
+        "1-22"
       ]
     },
     {
@@ -501,6 +569,9 @@
       "prompts": [
         "Wie setzt sich der Primärenergieverbrauch global bzw. in Österreich aus den verschiedenen Energieträgern zusammen (Richtwerte)?",
         "Wie wird sich der globale Energiebedarf und insbesondere der Bedarf an elektrischer Energie bis 2050 entwickeln, und warum?"
+      ],
+      "original": [
+        "1-23"
       ]
     },
     {
@@ -517,7 +588,11 @@
       "prompts": [
         "Wie setzt sich der Endenergieverbrauch nach Sektoren zusammen (Richtwerte)? Wie groß ist in etwa der Anteil der elektrischen Energie?",
         "Warum reicht es für die Klimaneutralität nicht aus, nur die Stromerzeugung auf Erneuerbare umzustellen?"
-      ]
+      ],
+      "original": [
+        "1-24"
+      ],
+      "difference": "Die Ausarbeitung nennt für Österreich etwa ein Drittel. Das Vorlesungsskript setzt den österreichischen Stromanteil an der Endenergie an dieser Stelle größenordnungsmäßig mit einem Fünftel an."
     },
     {
       "n": 29,
@@ -531,6 +606,9 @@
       ],
       "prompts": [
         "Was sind Reserven bzw. Ressourcen? Geben Sie Richtwerte für die Reichweite in Jahren an."
+      ],
+      "original": [
+        "1-25"
       ]
     },
     {
@@ -542,7 +620,8 @@
       "apply": "Sind <span class=\"math-inline\" data-tex=\"1\\,000\\,\\mathrm{PJ}\">1 000 PJ</span> Bruttoinlandsverbrauch gegeben und gehen <span class=\"math-inline\" data-tex=\"60\\,\\mathrm{PJ}\">60 PJ</span> in stoffliche Nutzung, bleiben <span class=\"math-inline\" data-tex=\"940\\,\\mathrm{PJ}\">940 PJ</span> finaler Primärenergieverbrauch. Endenergie ist eine spätere Bilanzstufe nach Umwandlung und Verteilung.",
       "prompts": [
         "Was ist der Unterschied zwischen Bruttoinlandsverbrauch und finalem Primärenergieverbrauch?"
-      ]
+      ],
+      "original": []
     },
     {
       "n": 31,
@@ -557,7 +636,8 @@
       "prompts": [
         "Wie setzt sich die elektrische Energieerzeugung in Österreich zusammen? Warum reicht ein hoher erneuerbarer Anteil an der Jahresenergie allein nicht aus?",
         "Warum schwankt der Nettoimport elektrischer Energie von Jahr zu Jahr?"
-      ]
+      ],
+      "original": []
     },
     {
       "n": 32,
@@ -573,6 +653,9 @@
         "Welche Möglichkeiten der Energiespeicherung für große Energiemengen kennen Sie? Nennen Sie jeweils Vor- und Nachteile sowie Richtwerte.",
         "Wie lange könnten die österreichischen Pumpspeicher das Land etwa versorgen?",
         "Welche Arten von Wärmespeichern gibt es?"
+      ],
+      "original": [
+        "1-26"
       ]
     },
     {
@@ -585,6 +668,9 @@
       "prompts": [
         "Geben Sie Richtwerte für den Wirkungsgrad beim Energietransport durch verschiedene Energieträger an.",
         "Warum lässt sich Fernwärme nur über begrenzte Entfernungen transportieren?"
+      ],
+      "original": [
+        "1-27"
       ]
     },
     {
@@ -610,6 +696,9 @@
       "prompts": [
         "Diskutieren Sie, welche Maßnahmen aus energetischer Sicht notwendig sind, um den Treibhauseffekt zu begrenzen. Welche technischen Herausforderungen stellen sich dadurch?",
         "Welche Ziele haben sich die EU bzw. Österreich für die Klimaneutralität gesetzt?"
+      ],
+      "original": [
+        "1-28"
       ]
     }
   ]

@@ -1,0 +1,852 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Mit per-unit-Größen rechnen, Bezugsgrößen wechseln und Transformatoren sowie Maschinen normieren.">
+<title>Bezogene Größen · GEE Lernskript</title>
+<link rel="stylesheet" href="../assets/katex/katex.min.css">
+<script src="../assets/katex/katex.min.js" defer></script>
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/study.js" defer></script>
+</head>
+<body class="chapter-page">
+<a class="skip" href="#inhalt">Zum Inhalt</a>
+<header class="site-header"><div class="shell header-inner">
+  <a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true">GEE</span><span>Lernskript</span></a>
+  <a class="header-link" href="../index.html#kapitel">Kapitelübersicht</a>
+</div></header>
+
+<main id="inhalt" data-chapter="kapitel-04">
+  <section class="hero hero-with-figure"><div class="shell chapter-hero-layout">
+    <div>
+      <p class="eyebrow">Kapitel 04 <span aria-hidden="true">/</span> 10 Kontrollfragen</p>
+      <h1>Bezogene Größen</h1>
+      <p>Mit per-unit-Größen rechnen, Bezugsgrößen wechseln und Transformatoren sowie Maschinen normieren.</p>
+    </div>
+    <figure class="hero-figure">
+  <a class="figure-link" href="../assets/kapitel-04/abb-4-1.webp" target="_blank" rel="noopener" aria-label="Abb. 4.1 in voller Größe öffnen">
+    <img src="../assets/kapitel-04/abb-4-1.webp" fetchpriority="high" alt="Harmonische Schwingung in physikalischen und bezogenen Größen">
+  </a>
+  <figcaption>Abb. 4.1 · Harmonische Schwingung in physikalischen und bezogenen Größen · Skript S. 166</figcaption>
+</figure>
+  </div></section>
+  <div class="shell study-layout">
+    <aside class="sidebar">
+      <details class="topic-menu" open>
+        <summary>Themen im Kapitel</summary>
+        <nav aria-label="Themen im Kapitel"><a href="#thema-1"><span>Motivation</span><span class="topic-range">1–3</span></a><a href="#thema-4"><span>Bezogene Darstellung in der Energietechnik</span><span class="topic-range">4–5</span></a><a href="#thema-6"><span>Wechsel des Bezugssystems</span><span class="topic-range">6</span></a><a href="#thema-7"><span>Bezogene Größen und Transformatoren</span><span class="topic-range">7</span></a><a href="#thema-8"><span>Spitzenwerte als Bezugswerte</span><span class="topic-range">8–10</span></a></nav>
+      </details>
+      <div class="progress-panel" hidden>
+        <label for="progress">Lernfortschritt</label>
+        <progress id="progress" value="0" max="10"></progress>
+        <span id="progress-label" aria-live="polite">0 von 10 sicher</span>
+      </div>
+    </aside>
+    <div class="study">
+      <div class="controls" hidden>
+        <label class="search-label" for="search">Kontrollfragen durchsuchen</label>
+        <input id="search" type="search" placeholder="z. B. Bezugsimpedanz, pu, 7" autocomplete="off">
+        <div class="control-row">
+          <label class="filter"><input type="checkbox" id="remaining"> Nur unmarkierte Fragen</label>
+          <button type="button" id="random">Zufallsfrage</button>
+          <button type="button" id="answers-toggle" aria-pressed="false">Antworten öffnen</button>
+        </div>
+        <p class="search-status" id="search-status" role="status"></p>
+      </div>
+      <section class="topic" id="thema-1"><h2>Motivation</h2>
+<article class="question" id="frage-1">
+  <h3><a class="q-number" href="#frage-1" aria-label="Direktlink zu Frage 1">01</a><span>Wie sind bezogene Größen definiert und warum werden sie verwendet?</span></h3>
+  <ul class='subquestions'><li>Wie werden bezogene Größen gekennzeichnet?</li><li>Was ist beim Rechnen mit bezogenen Größen in Prozent zu beachten?</li></ul>
+  <details>
+    <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
+    <div class="answer">
+      <section class="original-answer">
+      <div class="answer-heading">
+        <h4>Antwort aus der Ausarbeitung</h4>
+        <a href="#erklaerung-1">Zur Erklärung</a>
+      </div>
+
+    <div class="source-excerpt">
+
+      <figure class="source-page">
+        <a class="figure-link" href="../assets/ausarbeitung/4-1-47.webp" target="_blank" rel="noopener" aria-label="Ausarbeitung · Kapitel 4, Frage 1 · S. 47 vergrößern">
+          <img src="../assets/ausarbeitung/4-1-47.webp" width="1047" height="991" loading="lazy" alt="Ausarbeitung · Kapitel 4, Frage 1 · S. 47">
+        </a>
+        <figcaption>Ausarbeitung · Kapitel 4, Frage 1 · S. 47 <span class="zoom-hint">· Zum Vergrößern öffnen</span></figcaption>
+      </figure>
+      <details class="source-transcription">
+        <summary>Text zum Kopieren</summary>
+        <p>Aus dem PDF extrahiert. Formeln, Abbildungen und Layout stehen im Ausschnitt oben.</p>
+        <pre>1. Wie sind bezogene Größen definiert und warum werden sie verwendet?
+   Eine bezogene Größe ist das Verhältnis einer physikalischen Größe zu einer passend gewählten Bezugsgröße.
+
+                                                         X
+                                                    x=
+                                                         XB
+   Dabei ist:
+
+     • X die tatsächliche physikalische Größe,
+     • XB die Bezugsgröße,
+     • x die bezogene Größe.
+
+   Die bezogene Größe besitzt keine Einheit, weil im Zähler und im Nenner dieselbe Einheit steht.
+   Beispielsweise wird die bezogene Spannung durch
+
+                                                         U
+                                                    u=
+                                                         UB
+   und der bezogene Strom durch
+
+                                                          I
+                                                    i=
+                                                         IB
+   bestimmt.
+   Als Bezugswerte werden in der Energietechnik meistens die Bemessungswerte eines Betriebsmittels
+   oder charakteristische Werte des elektrischen Systems verwendet. Ein bezogener Wert von 1 bedeutet
+   daher, dass die betrachtete Größe genau ihrem Bezugswert entspricht.
+   Bezogene Größen werden verwendet, weil dadurch Berechnungen einfacher und übersichtlicher werden.
+   Außerdem können Betriebsmittel mit unterschiedlichen Leistungen und Spannungen leichter miteinan-
+   der verglichen werden.
+   Die Zahlenwerte der bezogenen Größen liegen meistens in einem gut überschaubaren Bereich in der
+   Nähe von 1. Dadurch können Rechenfehler leichter erkannt und sehr große oder sehr kleine Zahlen
+   vermieden werden.
+   Ein weiterer wichtiger Vorteil ist, dass Berechnungen in Netzen mit Transformatoren vereinfacht wer-
+   den. Bei einer passenden Wahl der Bezugswerte müssen Spannungen, Ströme und Impedanzen nicht
+   bei jedem Transformator auf die andere Seite umgerechnet werden.</pre>
+      </details>
+    </div>
+    </section>
+      <section class="script-answer" id="erklaerung-1"><h4>Ergänzung zum Skript</h4><p>Eine bezogene Größe ist der Quotient aus physikalischer Größe und gleichartiger Bezugsgröße. Beispiel: <span class="math-inline" data-tex="u=U/U_\mathrm{B}=0{,}95\,\mathrm{pu}=95\,\%">u=U/U_\mathrm{B}=0{,}95\,\mathrm{pu}=95\,\%</span>. Kleinbuchstaben, ein Überstrich oder die Angabe pu kennzeichnen bezogene Werte. Beim Rechnen 95 % als 0,95 einsetzen. Bei einer Rückrechnung mit der Bezugsgröße multiplizieren.</p></section>
+      <figure>
+  <a class="figure-link" href="../assets/kapitel-04/abb-4-1.webp" target="_blank" rel="noopener" aria-label="Abb. 4.1 in voller Größe öffnen">
+    <img src="../assets/kapitel-04/abb-4-1.webp" loading="lazy" alt="Harmonische Schwingung in physikalischen und bezogenen Größen">
+  </a>
+  <figcaption>Abb. 4.1 · Harmonische Schwingung in physikalischen und bezogenen Größen · Skript S. 166 <span class="zoom-hint">· Zum Vergrößern öffnen</span></figcaption>
+</figure>
+      <div class="answer-footer"><span>Skript S. 165–166</span></div>
+    </div>
+  </details>
+  <label class="review" hidden><input type="checkbox" aria-label="Frage 1 als sicher markieren"> Kann ich</label>
+</article>
+
+<article class="question" id="frage-2">
+  <h3><a class="q-number" href="#frage-2" aria-label="Direktlink zu Frage 2">02</a><span>Was sind die Vor- und Nachteile bei Verwendung bezogener Größen?</span></h3>
+
+  <details>
+    <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
+    <div class="answer">
+      <section class="original-answer">
+      <div class="answer-heading">
+        <h4>Antwort aus der Ausarbeitung</h4>
+        <a href="#erklaerung-2">Zur Erklärung</a>
+      </div>
+
+    <div class="source-excerpt">
+
+      <figure class="source-page">
+        <a class="figure-link" href="../assets/ausarbeitung/4-2-47.webp" target="_blank" rel="noopener" aria-label="Ausarbeitung · Kapitel 4, Frage 2 · S. 47 vergrößern">
+          <img src="../assets/ausarbeitung/4-2-47.webp" width="1020" height="442" loading="lazy" alt="Ausarbeitung · Kapitel 4, Frage 2 · S. 47">
+        </a>
+        <figcaption>Ausarbeitung · Kapitel 4, Frage 2 · S. 47 <span class="zoom-hint">· Zum Vergrößern öffnen</span></figcaption>
+      </figure>
+      <figure class="source-page">
+        <a class="figure-link" href="../assets/ausarbeitung/4-2-48.webp" target="_blank" rel="noopener" aria-label="Ausarbeitung · Kapitel 4, Frage 2 · S. 48 vergrößern">
+          <img src="../assets/ausarbeitung/4-2-48.webp" width="993" height="393" loading="lazy" alt="Ausarbeitung · Kapitel 4, Frage 2 · S. 48">
+        </a>
+        <figcaption>Ausarbeitung · Kapitel 4, Frage 2 · S. 48 <span class="zoom-hint">· Zum Vergrößern öffnen</span></figcaption>
+      </figure>
+      <details class="source-transcription">
+        <summary>Text zum Kopieren</summary>
+        <p>Aus dem PDF extrahiert. Formeln, Abbildungen und Layout stehen im Ausschnitt oben.</p>
+        <pre>2. Was sind die Vor- und Nachteile bei der Verwendung bezogener Größen?
+   Vorteile:
+  - Durch die Verwendung bezogener Größen werden die physikalischen Größen auf einen für die jeweilige
+  Aufgabe günstigen Maßstab skaliert. Dadurch können Gleichungen oft vereinfacht werden.
+
+  - Bezogene Größen sind einheitenlos. Deshalb müssen bei der Rechnung keine Einheiten mitgeführt
+  werden.
+
+  - In der elektrischen Energietechnik liegen die bezogenen Impedanzen verschiedener Betriebsmittel trotz
+  unterschiedlicher Bemessungsleistungen und Bemessungsspannungen meistens in einem ähnlichen Wer-
+  tebereich. Dadurch können fehlerhafte Angaben leichter erkannt werden.
+
+  - Falls genaue Daten eines Betriebsmittels nicht bekannt sind, können typische Richtwerte verwendet
+  werden. Dies ist besonders bei der Untersuchung großer Netze oder Kraftwerke nützlich, da dort häufig
+  nicht alle Daten vollständig bekannt sind.
+
+- Außerdem können bezogene Größen in Netzen mit mehreren Spannungsebenen einfach miteinander
+verglichen werden. Werden die Spannungen auf die jeweiligen Netznennspannungen bezogen, liegen
+ihre Werte im gesamten Netz ungefähr bei
+
+                                              u ≈ 1 pu.
+
+Nachteile:
+- Da bezogene Größen einheitenlos sind, ist keine Kontrolle der Rechnung mithilfe der Einheiten mehr
+möglich. Dadurch können Fehler entstehen, beispielsweise wenn unterschiedliche physikalische Größen
+unzulässig miteinander addiert werden.
+
+- Zusätzlich muss immer eindeutig angegeben werden, welches Bezugssystem verwendet wird. Bei einer
+Angabe in Prozent muss das Prozentzeichen ausdrücklich angegeben werden. Besondere Vorsicht ist
+bei der Multiplikation von Prozentwerten erforderlich.</pre>
+      </details>
+    </div>
+    </section>
+      <section class="script-answer" id="erklaerung-2"><h4>Ergänzung zum Skript</h4><p>Die Normierung macht Werte verschiedener Spannungsebenen vergleichbar, hält Impedanzen oft in einem übersichtlichen Zahlenbereich und kann ideale Transformatoren aus dem Ersatznetz entfernen. Bezugsgrößen müssen dokumentiert und bei unterschiedlichen Basen umgerechnet werden. Auch wenn beide Werte einheitenlos aussehen, darf man etwa eine bezogene Spannung und einen bezogenen Strom nicht addieren.</p></section>
+
+      <div class="answer-footer"><span>Skript S. 165–169</span></div>
+    </div>
+  </details>
+  <label class="review" hidden><input type="checkbox" aria-label="Frage 2 als sicher markieren"> Kann ich</label>
+</article>
+
+<article class="question" id="frage-3">
+  <h3><a class="q-number" href="#frage-3" aria-label="Direktlink zu Frage 3">03</a><span>Wie kann eine Differentialgleichung durch geschickte Wahl der Bezugsgrößen vereinfacht werden?</span></h3>
+
+  <details>
+    <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
+    <div class="answer">
+      <p class="source-note">Für diese Frage gibt es keinen passenden Antwortabschnitt in der Ausarbeitung.</p>
+      <section class="script-answer" id="erklaerung-3"><h4>Antwort zum Skript</h4><p>Setze <span class="math-inline" data-tex="y=i/I_\mathrm{B}">y=i/I_\mathrm{B}</span>, <span class="math-inline" data-tex="x=u_q/U_\mathrm{B}">x=u_q/U_\mathrm{B}</span> und <span class="math-inline" data-tex="\tau=t/t_\mathrm{B}">\tau=t/t_\mathrm{B}</span>. Aus der Maschengleichung folgt nach Differenzieren <span class="math-inline" data-tex="LC\,\ddot i+RC\,\dot i+i=C\,\dot u_q">LC\,\ddot i+RC\,\dot i+i=C\,\dot u_q</span>. Nach der Kettenregel wird jede Ableitung nach <span class="math-inline" data-tex="t">t</span> zu <span class="math-inline" data-tex="t_\mathrm{B}^{-1}\mathrm d/\mathrm d\tau">t_\mathrm{B}^{-1}\mathrm d/\mathrm d\tau</span>. Beim RLC-Reihenschwingkreis werden mit <span class="math-inline" data-tex="t_\mathrm{B}=L/R">t_\mathrm{B}=L/R</span> und <span class="math-inline" data-tex="U_\mathrm{B}/I_\mathrm{B}=R">U_\mathrm{B}/I_\mathrm{B}=R</span> zwei Koeffizienten gleich eins. Ableitung nach der bezogenen Zeit kennzeichnest du mit einem Strich. Es bleibt <span class="math-inline" data-tex="y&#x27;&#x27;+y&#x27;+[L/(R^2C)]y=x&#x27;">y&#x27;&#x27;+y&#x27;+[L/(R^2C)]y=x&#x27;</span>. Das Beispiel zeigt den Vorteil: Die Zahl der unabhängigen dimensionslosen Parameter sinkt.</p></section>
+      <figure>
+  <a class="figure-link" href="../assets/kapitel-04/abb-4-2.webp" target="_blank" rel="noopener" aria-label="Abb. 4.2 in voller Größe öffnen">
+    <img src="../assets/kapitel-04/abb-4-2.webp" loading="lazy" alt="RLC-Reihenschwingkreis">
+  </a>
+  <figcaption>Abb. 4.2 · RLC-Reihenschwingkreis · Skript S. 166 <span class="zoom-hint">· Zum Vergrößern öffnen</span></figcaption>
+</figure>
+      <div class="answer-footer"><span>Skript S. 166–167</span></div>
+    </div>
+  </details>
+  <label class="review" hidden><input type="checkbox" aria-label="Frage 3 als sicher markieren"> Kann ich</label>
+</article>
+</section><section class="topic" id="thema-4"><h2>Bezogene Darstellung in der Energietechnik</h2>
+<article class="question" id="frage-4">
+  <h3><a class="q-number" href="#frage-4" aria-label="Direktlink zu Frage 4">04</a><span>Welche Bezugsgrößen sind in der elektrischen Energietechnik üblich?</span></h3>
+  <ul class='subquestions'><li>Wie viele Bezugsgrößen können frei gewählt werden?</li><li>Wie unterscheiden sich ein- und dreisträngige Bezugsgrößen, und wann werden sie jeweils verwendet?</li><li>Wie wird eine Impedanz von Ohm in pu umgerechnet?</li></ul>
+  <details>
+    <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
+    <div class="answer">
+      <section class="original-answer">
+      <div class="answer-heading">
+        <h4>Antwort aus der Ausarbeitung</h4>
+        <a href="#erklaerung-4">Zur Erklärung</a>
+      </div>
+
+    <div class="source-excerpt">
+
+      <figure class="source-page">
+        <a class="figure-link" href="../assets/ausarbeitung/4-3-48.webp" target="_blank" rel="noopener" aria-label="Ausarbeitung · Kapitel 4, Frage 3 · S. 48 vergrößern">
+          <img src="../assets/ausarbeitung/4-3-48.webp" width="1057" height="1166" loading="lazy" alt="Ausarbeitung · Kapitel 4, Frage 3 · S. 48">
+        </a>
+        <figcaption>Ausarbeitung · Kapitel 4, Frage 3 · S. 48 <span class="zoom-hint">· Zum Vergrößern öffnen</span></figcaption>
+      </figure>
+      <figure class="source-page">
+        <a class="figure-link" href="../assets/ausarbeitung/4-3-49.webp" target="_blank" rel="noopener" aria-label="Ausarbeitung · Kapitel 4, Frage 3 · S. 49 vergrößern">
+          <img src="../assets/ausarbeitung/4-3-49.webp" width="1118" height="1048" loading="lazy" alt="Ausarbeitung · Kapitel 4, Frage 3 · S. 49">
+        </a>
+        <figcaption>Ausarbeitung · Kapitel 4, Frage 3 · S. 49 <span class="zoom-hint">· Zum Vergrößern öffnen</span></figcaption>
+      </figure>
+      <details class="source-transcription">
+        <summary>Text zum Kopieren</summary>
+        <p>Aus dem PDF extrahiert. Formeln, Abbildungen und Layout stehen im Ausschnitt oben.</p>
+        <pre>3. Welche Bezugsgrößen sind in der elektrischen Energietechnik üblich?
+   In der elektrischen Energietechnik werden Bezugsgrößen für Spannung, Strom, Leistung und Impedanz
+   verwendet:
+
+                                      UB ,      IB ,    SB ,       ZB .
+
+  Von diesen vier Größen können nur zwei unabhängig gewählt werden. Die beiden anderen Größen
+  ergeben sich aus dem ohmschen Gesetz und aus der Leistungsbeziehung.
+  Symmetrisches Drehstromsystem
+  Bei einem symmetrischen Drehstromsystem werden meistens die Außenleiterspannung und die dreisträngige
+  Scheinleistung als Bezugswerte verwendet.
+
+                                                UB = UB,LL
+
+  Dabei ist UB,LL der Effektivwert der Außenleiterspannung.
+                                                         √
+                                         SB = SB,3p =        3 UB IB
+
+  Dabei ist SB,3p die Summe der Scheinleistungen aller drei identischen Stränge.
+  Der Bezugsstrom ergibt sich zu
+
+                                                      SB
+                                                IB = √      .
+                                                       3 UB
+  Die Bezugsimpedanz lautet
+                                                      √
+                                                  UB / 3  U2
+                                             ZB =        = B.
+                                                    IB    SB
+  Für die bezogenen Größen gilt
+
+                                                U                  S
+                                      u[pu] =      ,     s[pu] =      ,
+                                                UB                 SB
+
+                                                 I                 Z
+                                      i[pu] =      ,    z[pu] =       .
+                                                IB                 ZB
+  Unsymmetrisches Drehstromsystem
+  Bei einem unsymmetrischen Drehstromsystem werden meistens die Sternspannung und die einsträngige
+  Scheinleistung als Bezugswerte verwendet.
+
+                                                         UB,LL
+                                             UB = UB,LE = √
+                                                            3
+
+Dabei ist UB,LE der Effektivwert der Sternspannung.
+
+                                                           SB,3p
+                                            SB = SB,1p =         .
+                                                             3
+Dabei ist SB,1p die Scheinleistung eines einzelnen Stranges.
+Der Bezugsstrom ergibt sich zu
+
+                                                        SB
+                                                IB =       .
+                                                        UB
+Die Bezugsimpedanz lautet wieder
+
+                                                      UB  U2
+                                             ZB =        = B.
+                                                      IB  SB
+Für die bezogenen Größen gilt ebenfalls
+
+                                               U                     S
+                                     u[pu] =      ,      s[pu] =        ,
+                                               UB                    SB
+
+                                                I                    Z
+                                     i[pu] =      ,      z[pu] =        .
+                                               IB                    ZB
+Die Bezugsimpedanz hat bei beiden Systemen dieselbe Form:
+
+                                                        UB2
+                                                ZB =        .
+                                                        SB
+Bei Netzberechnungen wird als Bezugsspannung meistens die Netznennspannung gewählt:
+
+                                                 UB = Un .
+
+Die Bezugsleistung wird passend zur Aufgabe gewählt, zum Beispiel die Bemessungsleistung eines
+Transformators oder
+
+                                              SB = 100 MVA.
+
+Bei elektrischen Maschinen werden meistens die Bemessungsscheinleistung und die Bemessungs-Außenleiterspannung
+als Bezugswerte verwendet.</pre>
+      </details>
+    </div>
+    </section>
+      <section class="script-answer" id="erklaerung-4"><h4>Ergänzung zum Skript</h4><p>Von <span class="math-inline" data-tex="U_\mathrm{B},I_\mathrm{B},S_\mathrm{B},Z_\mathrm{B}">U_\mathrm{B},I_\mathrm{B},S_\mathrm{B},Z_\mathrm{B}</span> sind zwei frei wählbar. Bei drei Strängen sind <span class="math-inline" data-tex="U_\mathrm{B}">U_\mathrm{B}</span> die Außenleiterspannung und <span class="math-inline" data-tex="S_\mathrm{B}">S_\mathrm{B}</span> die Gesamtscheinleistung, also <span class="math-inline" data-tex="I_\mathrm{B}=S_\mathrm{B}/(\sqrt3U_\mathrm{B})">I_\mathrm{B}=S_\mathrm{B}/(\sqrt3U_\mathrm{B})</span> und <span class="math-inline" data-tex="Z_\mathrm{B}=U_\mathrm{B}^2/S_\mathrm{B}">Z_\mathrm{B}=U_\mathrm{B}^2/S_\mathrm{B}</span>. Einsträngig verwendet man Sternspannung und Strangleistung (Gesamtleistung durch drei), dann <span class="math-inline" data-tex="I_\mathrm{B}=S_\mathrm{B}/U_\mathrm{B}">I_\mathrm{B}=S_\mathrm{B}/U_\mathrm{B}</span>. Beide führen zur gleichen Bezugsimpedanz. Eine Impedanz in Ohm wird durch Division durch <span class="math-inline" data-tex="Z_\mathrm{B}">Z_\mathrm{B}</span> zu pu.</p></section>
+      <figure>
+  <a class="figure-link" href="../assets/kapitel-04/abb-4-4.webp" target="_blank" rel="noopener" aria-label="Abb. 4.4 in voller Größe öffnen">
+    <img src="../assets/kapitel-04/abb-4-4.webp" loading="lazy" alt="Einlinienschaltbild und einsträngige Ersatzschaltung">
+  </a>
+  <figcaption>Abb. 4.4 · Einlinienschaltbild und einsträngige Ersatzschaltung · Skript S. 171 <span class="zoom-hint">· Zum Vergrößern öffnen</span></figcaption>
+</figure>
+      <div class="answer-footer"><span>Skript S. 168–170</span></div>
+    </div>
+  </details>
+  <label class="review" hidden><input type="checkbox" aria-label="Frage 4 als sicher markieren"> Kann ich</label>
+</article>
+
+<article class="question" id="frage-5">
+  <h3><a class="q-number" href="#frage-5" aria-label="Direktlink zu Frage 5">05</a><span>Wie lauten das ohmsche Gesetz und die Leistungsbeziehung im pu-System?</span></h3>
+
+  <details>
+    <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
+    <div class="answer">
+      <section class="original-answer">
+      <div class="answer-heading">
+        <h4>Antwort aus der Ausarbeitung</h4>
+        <a href="#erklaerung-5">Zur Erklärung</a>
+      </div>
+
+    <div class="source-excerpt">
+
+      <figure class="source-page">
+        <a class="figure-link" href="../assets/ausarbeitung/4-3-48.webp" target="_blank" rel="noopener" aria-label="Ausarbeitung · Kapitel 4, Frage 3 · S. 48 vergrößern">
+          <img src="../assets/ausarbeitung/4-3-48.webp" width="1057" height="1166" loading="lazy" alt="Ausarbeitung · Kapitel 4, Frage 3 · S. 48">
+        </a>
+        <figcaption>Ausarbeitung · Kapitel 4, Frage 3 · S. 48 <span class="zoom-hint">· Zum Vergrößern öffnen</span></figcaption>
+      </figure>
+      <figure class="source-page">
+        <a class="figure-link" href="../assets/ausarbeitung/4-3-49.webp" target="_blank" rel="noopener" aria-label="Ausarbeitung · Kapitel 4, Frage 3 · S. 49 vergrößern">
+          <img src="../assets/ausarbeitung/4-3-49.webp" width="1118" height="1048" loading="lazy" alt="Ausarbeitung · Kapitel 4, Frage 3 · S. 49">
+        </a>
+        <figcaption>Ausarbeitung · Kapitel 4, Frage 3 · S. 49 <span class="zoom-hint">· Zum Vergrößern öffnen</span></figcaption>
+      </figure>
+      <details class="source-transcription">
+        <summary>Text zum Kopieren</summary>
+        <p>Aus dem PDF extrahiert. Formeln, Abbildungen und Layout stehen im Ausschnitt oben.</p>
+        <pre>3. Welche Bezugsgrößen sind in der elektrischen Energietechnik üblich?
+   In der elektrischen Energietechnik werden Bezugsgrößen für Spannung, Strom, Leistung und Impedanz
+   verwendet:
+
+                                      UB ,      IB ,    SB ,       ZB .
+
+  Von diesen vier Größen können nur zwei unabhängig gewählt werden. Die beiden anderen Größen
+  ergeben sich aus dem ohmschen Gesetz und aus der Leistungsbeziehung.
+  Symmetrisches Drehstromsystem
+  Bei einem symmetrischen Drehstromsystem werden meistens die Außenleiterspannung und die dreisträngige
+  Scheinleistung als Bezugswerte verwendet.
+
+                                                UB = UB,LL
+
+  Dabei ist UB,LL der Effektivwert der Außenleiterspannung.
+                                                         √
+                                         SB = SB,3p =        3 UB IB
+
+  Dabei ist SB,3p die Summe der Scheinleistungen aller drei identischen Stränge.
+  Der Bezugsstrom ergibt sich zu
+
+                                                      SB
+                                                IB = √      .
+                                                       3 UB
+  Die Bezugsimpedanz lautet
+                                                      √
+                                                  UB / 3  U2
+                                             ZB =        = B.
+                                                    IB    SB
+  Für die bezogenen Größen gilt
+
+                                                U                  S
+                                      u[pu] =      ,     s[pu] =      ,
+                                                UB                 SB
+
+                                                 I                 Z
+                                      i[pu] =      ,    z[pu] =       .
+                                                IB                 ZB
+  Unsymmetrisches Drehstromsystem
+  Bei einem unsymmetrischen Drehstromsystem werden meistens die Sternspannung und die einsträngige
+  Scheinleistung als Bezugswerte verwendet.
+
+                                                         UB,LL
+                                             UB = UB,LE = √
+                                                            3
+
+Dabei ist UB,LE der Effektivwert der Sternspannung.
+
+                                                           SB,3p
+                                            SB = SB,1p =         .
+                                                             3
+Dabei ist SB,1p die Scheinleistung eines einzelnen Stranges.
+Der Bezugsstrom ergibt sich zu
+
+                                                        SB
+                                                IB =       .
+                                                        UB
+Die Bezugsimpedanz lautet wieder
+
+                                                      UB  U2
+                                             ZB =        = B.
+                                                      IB  SB
+Für die bezogenen Größen gilt ebenfalls
+
+                                               U                     S
+                                     u[pu] =      ,      s[pu] =        ,
+                                               UB                    SB
+
+                                                I                    Z
+                                     i[pu] =      ,      z[pu] =        .
+                                               IB                    ZB
+Die Bezugsimpedanz hat bei beiden Systemen dieselbe Form:
+
+                                                        UB2
+                                                ZB =        .
+                                                        SB
+Bei Netzberechnungen wird als Bezugsspannung meistens die Netznennspannung gewählt:
+
+                                                 UB = Un .
+
+Die Bezugsleistung wird passend zur Aufgabe gewählt, zum Beispiel die Bemessungsleistung eines
+Transformators oder
+
+                                              SB = 100 MVA.
+
+Bei elektrischen Maschinen werden meistens die Bemessungsscheinleistung und die Bemessungs-Außenleiterspannung
+als Bezugswerte verwendet.</pre>
+      </details>
+    </div>
+    </section>
+      <section class="script-answer" id="erklaerung-5"><h4>Ergänzung zum Skript</h4><p>Bei konsistenten Bezugsgrößen werden <span class="math-inline" data-tex="\Delta u=zi">\Delta u=zi</span> und <span class="math-inline" data-tex="\underline{s}=\underline{u}\,\underline{i}^{*}">\underline{s}=\underline{u}\,\underline{i}^{*}</span> im einsträngigen Modell dimensionslos. Die Faktoren <span class="math-inline" data-tex="3">3</span> bzw. <span class="math-inline" data-tex="\sqrt3">\sqrt3</span> in den physikalischen Leistungsbeziehungen kürzen sich bei passenden Drehstrombasen. Bei einem Phasor der Außenleiterspannung ist sein relativer Winkel zur Sternspannung weiterhin zu beachten.</p></section>
+
+      <div class="answer-footer"><span>Skript S. 169–171</span></div>
+    </div>
+  </details>
+  <label class="review" hidden><input type="checkbox" aria-label="Frage 5 als sicher markieren"> Kann ich</label>
+</article>
+</section><section class="topic" id="thema-6"><h2>Wechsel des Bezugssystems</h2>
+<article class="question" id="frage-6">
+  <h3><a class="q-number" href="#frage-6" aria-label="Direktlink zu Frage 6">06</a><span>Wie wird die bezogene Impedanz beim Wechsel des Bezugssystems umgerechnet?</span></h3>
+  <ul class='subquestions'><li>Warum ist eine Umrechnung notwendig?</li></ul>
+  <details>
+    <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
+    <div class="answer">
+      <section class="original-answer">
+      <div class="answer-heading">
+        <h4>Antwort aus der Ausarbeitung</h4>
+        <a href="#erklaerung-6">Zur Erklärung</a>
+      </div>
+
+    <div class="source-excerpt">
+
+      <figure class="source-page">
+        <a class="figure-link" href="../assets/ausarbeitung/4-4-49.webp" target="_blank" rel="noopener" aria-label="Ausarbeitung · Kapitel 4, Frage 4 · S. 49 vergrößern">
+          <img src="../assets/ausarbeitung/4-4-49.webp" width="1021" height="510" loading="lazy" alt="Ausarbeitung · Kapitel 4, Frage 4 · S. 49">
+        </a>
+        <figcaption>Ausarbeitung · Kapitel 4, Frage 4 · S. 49 <span class="zoom-hint">· Zum Vergrößern öffnen</span></figcaption>
+      </figure>
+      <figure class="source-page">
+        <a class="figure-link" href="../assets/ausarbeitung/4-4-50.webp" target="_blank" rel="noopener" aria-label="Ausarbeitung · Kapitel 4, Frage 4 · S. 50 vergrößern">
+          <img src="../assets/ausarbeitung/4-4-50.webp" width="1037" height="1193" loading="lazy" alt="Ausarbeitung · Kapitel 4, Frage 4 · S. 50">
+        </a>
+        <figcaption>Ausarbeitung · Kapitel 4, Frage 4 · S. 50 <span class="zoom-hint">· Zum Vergrößern öffnen</span></figcaption>
+      </figure>
+      <details class="source-transcription">
+        <summary>Text zum Kopieren</summary>
+        <p>Aus dem PDF extrahiert. Formeln, Abbildungen und Layout stehen im Ausschnitt oben.</p>
+        <pre>4. Wie wird die bezogene Impedanz beim Wechsel des Bezugssystems sowie über einen Transformator
+   umgerechnet?
+
+  Für Berechnungen im per-unit-System müssen alle Impedanzen auf dasselbe Bezugssystem bezogen
+  sein. Eine Impedanz, die im ersten Bezugssystem durch
+
+                                                     Z
+                                             z1 =
+                                                    ZB1
+  gegeben ist, wird zunächst in die physikalische Impedanz Z umgerechnet und danach auf die neue
+  Bezugsimpedanz ZB2 bezogen:
+
+                                                     Z
+                                            z2 =        .
+                                                    ZB2
+  Mit
+
+                                                     UB2
+                                             ZB =
+                                                     SB
+
+ergibt sich:
+
+                                                      2
+                                                     UB1 SB2
+                                          z2 = z1     2
+                                                     UB2 SB1
+
+Bei gleichen Bezugsspannungen sind die bezogenen Impedanzen somit proportional zu den Bezugsleis-
+tungen:
+
+                                                                     SB2
+                                   UB1 = UB2         ⇒     z2 = z1       .
+                                                                     SB1
+
+Über einen Transformator wird eine physikalische Impedanz mit dem Quadrat des Übersetzungsverhältnisses
+transformiert. Mit
+
+                                                     UHV
+                                               t=
+                                                     ULV
+gilt:
+                                                                    2
+                                                 2             UHV
+                                     Z1 = Z2 t = Z2                       .
+                                                               ULV
+
+Werden auf beiden Seiten des Transformators unterschiedliche Bezugssysteme verwendet, so ergibt sich
+für die bezogenen Impedanzen:
+
+                                                          2            2
+                                           SB1       UB2          UHV
+                                   z1 = z2
+                                           SB2       UB1          ULV
+
+Wird innerhalb des gesamten Netzes dieselbe Bezugsleistung verwendet und werden die Bezugsspan-
+nungen entsprechend dem Übersetzungsverhältnis des Transformators gewählt,
+
+                                          SB1 = SB2 = SB
+
+und
+
+                                          UB1   UHV
+                                              =     = t,
+                                          UB2   ULV
+dann sind die bezogenen Impedanzen auf beiden Seiten des Transformators gleich:
+
+                                                 z1 = z2
+
+Dadurch muss der ideale Transformator bei einer Netzberechnung im per-unit-System nicht ausdrücklich
+berücksichtigt werden.</pre>
+      </details>
+    </div>
+    </section>
+      <section class="script-answer" id="erklaerung-6"><h4>Ergänzung zum Skript</h4><p>Zuerst die physikalische Impedanz bestimmen oder gedanklich beibehalten: <span class="math-inline" data-tex="Z=z_\text{alt}U_\text{alt}^{2}/S_\text{alt}">Z=z_\text{alt}U_\text{alt}^{2}/S_\text{alt}</span>. Danach durch die neue Basis teilen: <span class="math-inline" data-tex="z_\text{neu}=z_\text{alt}(S_\text{neu}/S_\text{alt})(U_\text{alt}/U_\text{neu})^2">z_\text{neu}=z_\text{alt}(S_\text{neu}/S_\text{alt})(U_\text{alt}/U_\text{neu})^2</span>. Die Umrechnung ist nötig, damit Netzkomponenten auf derselben Basis addiert werden.</p></section>
+
+      <div class="answer-footer"><span>Skript S. 172–173</span></div>
+    </div>
+  </details>
+  <label class="review" hidden><input type="checkbox" aria-label="Frage 6 als sicher markieren"> Kann ich</label>
+</article>
+</section><section class="topic" id="thema-7"><h2>Bezogene Größen und Transformatoren</h2>
+<article class="question" id="frage-7">
+  <h3><a class="q-number" href="#frage-7" aria-label="Direktlink zu Frage 7">07</a><span>Wie wird die bezogene Impedanz über einen Transformator umgerechnet?</span></h3>
+  <ul class='subquestions'><li>Unter welchen Bedingungen sind die pu-Impedanzen auf beiden Seiten eines Transformators gleich, und welchen Vorteil bietet das?</li><li>Was ist zu beachten, wenn die Übersetzung eines Transformators nicht dem Verhältnis der Bezugsspannungen entspricht?</li></ul>
+  <details>
+    <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
+    <div class="answer">
+      <section class="original-answer">
+      <div class="answer-heading">
+        <h4>Antwort aus der Ausarbeitung</h4>
+        <a href="#erklaerung-7">Zur Erklärung</a>
+      </div>
+
+    <div class="source-excerpt">
+
+      <figure class="source-page">
+        <a class="figure-link" href="../assets/ausarbeitung/4-4-49.webp" target="_blank" rel="noopener" aria-label="Ausarbeitung · Kapitel 4, Frage 4 · S. 49 vergrößern">
+          <img src="../assets/ausarbeitung/4-4-49.webp" width="1021" height="510" loading="lazy" alt="Ausarbeitung · Kapitel 4, Frage 4 · S. 49">
+        </a>
+        <figcaption>Ausarbeitung · Kapitel 4, Frage 4 · S. 49 <span class="zoom-hint">· Zum Vergrößern öffnen</span></figcaption>
+      </figure>
+      <figure class="source-page">
+        <a class="figure-link" href="../assets/ausarbeitung/4-4-50.webp" target="_blank" rel="noopener" aria-label="Ausarbeitung · Kapitel 4, Frage 4 · S. 50 vergrößern">
+          <img src="../assets/ausarbeitung/4-4-50.webp" width="1037" height="1193" loading="lazy" alt="Ausarbeitung · Kapitel 4, Frage 4 · S. 50">
+        </a>
+        <figcaption>Ausarbeitung · Kapitel 4, Frage 4 · S. 50 <span class="zoom-hint">· Zum Vergrößern öffnen</span></figcaption>
+      </figure>
+      <details class="source-transcription">
+        <summary>Text zum Kopieren</summary>
+        <p>Aus dem PDF extrahiert. Formeln, Abbildungen und Layout stehen im Ausschnitt oben.</p>
+        <pre>4. Wie wird die bezogene Impedanz beim Wechsel des Bezugssystems sowie über einen Transformator
+   umgerechnet?
+
+  Für Berechnungen im per-unit-System müssen alle Impedanzen auf dasselbe Bezugssystem bezogen
+  sein. Eine Impedanz, die im ersten Bezugssystem durch
+
+                                                     Z
+                                             z1 =
+                                                    ZB1
+  gegeben ist, wird zunächst in die physikalische Impedanz Z umgerechnet und danach auf die neue
+  Bezugsimpedanz ZB2 bezogen:
+
+                                                     Z
+                                            z2 =        .
+                                                    ZB2
+  Mit
+
+                                                     UB2
+                                             ZB =
+                                                     SB
+
+ergibt sich:
+
+                                                      2
+                                                     UB1 SB2
+                                          z2 = z1     2
+                                                     UB2 SB1
+
+Bei gleichen Bezugsspannungen sind die bezogenen Impedanzen somit proportional zu den Bezugsleis-
+tungen:
+
+                                                                     SB2
+                                   UB1 = UB2         ⇒     z2 = z1       .
+                                                                     SB1
+
+Über einen Transformator wird eine physikalische Impedanz mit dem Quadrat des Übersetzungsverhältnisses
+transformiert. Mit
+
+                                                     UHV
+                                               t=
+                                                     ULV
+gilt:
+                                                                    2
+                                                 2             UHV
+                                     Z1 = Z2 t = Z2                       .
+                                                               ULV
+
+Werden auf beiden Seiten des Transformators unterschiedliche Bezugssysteme verwendet, so ergibt sich
+für die bezogenen Impedanzen:
+
+                                                          2            2
+                                           SB1       UB2          UHV
+                                   z1 = z2
+                                           SB2       UB1          ULV
+
+Wird innerhalb des gesamten Netzes dieselbe Bezugsleistung verwendet und werden die Bezugsspan-
+nungen entsprechend dem Übersetzungsverhältnis des Transformators gewählt,
+
+                                          SB1 = SB2 = SB
+
+und
+
+                                          UB1   UHV
+                                              =     = t,
+                                          UB2   ULV
+dann sind die bezogenen Impedanzen auf beiden Seiten des Transformators gleich:
+
+                                                 z1 = z2
+
+Dadurch muss der ideale Transformator bei einer Netzberechnung im per-unit-System nicht ausdrücklich
+berücksichtigt werden.</pre>
+      </details>
+    </div>
+    </section>
+      <section class="script-answer" id="erklaerung-7"><h4>Ergänzung zum Skript</h4><p>Mit tatsächlicher Übersetzung <span class="math-inline" data-tex="t=U_1/U_2">t=U_1/U_2</span> gilt <span class="math-inline" data-tex="Z_1=t^2Z_2">Z_1=t^2Z_2</span>. Bei gleicher Leistungsbasis und <span class="math-inline" data-tex="U_{\mathrm{B},1}/U_{\mathrm{B},2}=t">U_{\mathrm{B},1}/U_{\mathrm{B},2}=t</span> sind beide pu-Impedanzen gleich. Sonst gilt <span class="math-inline" data-tex="z_1=z_2[tU_{\mathrm{B},2}/U_{\mathrm{B},1}]^2">z_1=z_2[tU_{\mathrm{B},2}/U_{\mathrm{B},1}]^2</span> bei gleicher Leistungsbasis. Dann bleibt ein idealer Übertrager mit der bezogenen Übersetzung im Modell oder die Spannungsbasen werden passend gewählt.</p></section>
+
+      <div class="answer-footer"><span>Skript S. 174–175</span></div>
+    </div>
+  </details>
+  <label class="review" hidden><input type="checkbox" aria-label="Frage 7 als sicher markieren"> Kann ich</label>
+</article>
+</section><section class="topic" id="thema-8"><h2>Spitzenwerte als Bezugswerte</h2>
+<article class="question" id="frage-8">
+  <h3><a class="q-number" href="#frage-8" aria-label="Direktlink zu Frage 8">08</a><span>Für welche Anwendungen ist die Verwendung von Spitzenwerten als Bezugswerte üblich?</span></h3>
+
+  <details>
+    <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
+    <div class="answer">
+      <section class="original-answer">
+      <div class="answer-heading">
+        <h4>Antwort aus der Ausarbeitung</h4>
+        <a href="#erklaerung-8">Zur Erklärung</a>
+      </div>
+
+    <div class="source-excerpt">
+
+      <figure class="source-page">
+        <a class="figure-link" href="../assets/ausarbeitung/4-5-50.webp" target="_blank" rel="noopener" aria-label="Ausarbeitung · Kapitel 4, Frage 5 · S. 50 vergrößern">
+          <img src="../assets/ausarbeitung/4-5-50.webp" width="1020" height="357" loading="lazy" alt="Ausarbeitung · Kapitel 4, Frage 5 · S. 50">
+        </a>
+        <figcaption>Ausarbeitung · Kapitel 4, Frage 5 · S. 50 <span class="zoom-hint">· Zum Vergrößern öffnen</span></figcaption>
+      </figure>
+      <details class="source-transcription">
+        <summary>Text zum Kopieren</summary>
+        <p>Aus dem PDF extrahiert. Formeln, Abbildungen und Layout stehen im Ausschnitt oben.</p>
+        <pre>5. Für welche Anwendungen ist die Verwendung von Spitzenwerten als Bezugswerten üblich?
+   Spitzenwerte werden als Bezugswerte verwendet, wenn vor allem der maximale Wert einer Größe wichtig
+   ist.
+  Typische Anwendungen sind:
+
+     • die Berechnung transienter Vorgänge in der Energietechnik mit Momentanwerten,
+     • die Hochspannungstechnik, weil für einen Isolationsdurchschlag der Spitzenwert der Spannung
+       entscheidend ist,
+     • die Elektronik und Hochfrequenztechnik, zum Beispiel zur Beschreibung nichtlinearer Elemente
+       und des Klirrfaktors von Verstärkern,
+     • die Untersuchung elektrischer Maschinen, weil der Arbeitspunkt auf der nichtlinearen magnetis-
+       chen Sättigungskennlinie vom Spitzenwert des Flusses abhängt.</pre>
+      </details>
+    </div>
+    </section>
+      <section class="script-answer" id="erklaerung-8"><h4>Ergänzung zum Skript</h4><p>Spitzenwerte sind bei Momentanwerten und transienten Vorgängen, Isolationsbeanspruchung, in Elektronik und Hochfrequenz sowie bei magnetischer Sättigung in elektrischen Maschinen sinnvoll. Für einen Sinus ist der Spitzenwert <span class="math-inline" data-tex="\sqrt2">\sqrt2</span>-mal der Effektivwert. Die beiden Basen dürfen nicht gemischt werden.</p></section>
+
+      <div class="answer-footer"><span>Skript S. 176–177</span></div>
+    </div>
+  </details>
+  <label class="review" hidden><input type="checkbox" aria-label="Frage 8 als sicher markieren"> Kann ich</label>
+</article>
+
+<article class="question" id="frage-9">
+  <h3><a class="q-number" href="#frage-9" aria-label="Direktlink zu Frage 9">09</a><span>Welche Bezugswerte werden bei elektrischen Maschinen verwendet?</span></h3>
+  <ul class='subquestions'><li>Wie wird die Bemessungsscheinleistung eines Motors bestimmt?</li><li>Wie hängen Bezugs-Strangspannung, Bezugs-Strangstrom und Bezugs-Strangimpedanz von der Wicklungsschaltung ab?</li></ul>
+  <details>
+    <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
+    <div class="answer">
+      <section class="original-answer">
+      <div class="answer-heading">
+        <h4>Antwort aus der Ausarbeitung</h4>
+        <a href="#erklaerung-9">Zur Erklärung</a>
+      </div>
+
+    <div class="source-excerpt">
+
+      <figure class="source-page">
+        <a class="figure-link" href="../assets/ausarbeitung/4-5-50.webp" target="_blank" rel="noopener" aria-label="Ausarbeitung · Kapitel 4, Frage 5 · S. 50 vergrößern">
+          <img src="../assets/ausarbeitung/4-5-50.webp" width="1020" height="357" loading="lazy" alt="Ausarbeitung · Kapitel 4, Frage 5 · S. 50">
+        </a>
+        <figcaption>Ausarbeitung · Kapitel 4, Frage 5 · S. 50 <span class="zoom-hint">· Zum Vergrößern öffnen</span></figcaption>
+      </figure>
+      <details class="source-transcription">
+        <summary>Text zum Kopieren</summary>
+        <p>Aus dem PDF extrahiert. Formeln, Abbildungen und Layout stehen im Ausschnitt oben.</p>
+        <pre>5. Für welche Anwendungen ist die Verwendung von Spitzenwerten als Bezugswerten üblich?
+   Spitzenwerte werden als Bezugswerte verwendet, wenn vor allem der maximale Wert einer Größe wichtig
+   ist.
+  Typische Anwendungen sind:
+
+     • die Berechnung transienter Vorgänge in der Energietechnik mit Momentanwerten,
+     • die Hochspannungstechnik, weil für einen Isolationsdurchschlag der Spitzenwert der Spannung
+       entscheidend ist,
+     • die Elektronik und Hochfrequenztechnik, zum Beispiel zur Beschreibung nichtlinearer Elemente
+       und des Klirrfaktors von Verstärkern,
+     • die Untersuchung elektrischer Maschinen, weil der Arbeitspunkt auf der nichtlinearen magnetis-
+       chen Sättigungskennlinie vom Spitzenwert des Flusses abhängt.</pre>
+      </details>
+    </div>
+    </section>
+      <section class="script-answer" id="erklaerung-9"><h4>Ergänzung zum Skript</h4><p>Beim Generator steht die Bemessungsscheinleistung auf dem Schild, beim Motor typischerweise die mechanische Wellenleistung. Daraus folgt <span class="math-inline" data-tex="S_r=P_r/(\eta_r\lambda_r)">S_r=P_r/(\eta_r\lambda_r)</span>. Für die Strang-Spitzenwerte gilt im Stern <span class="math-inline" data-tex="\hat U=\sqrt{2/3}U_r">\hat U=\sqrt{2/3}U_r</span>, <span class="math-inline" data-tex="\hat I=\sqrt2 I_r">\hat I=\sqrt2 I_r</span>, im Dreieck <span class="math-inline" data-tex="\hat U=\sqrt2 U_r">\hat U=\sqrt2 U_r</span>, <span class="math-inline" data-tex="\hat I=\sqrt{2/3}I_r">\hat I=\sqrt{2/3}I_r</span>. Die Strangimpedanzbasis im Dreieck ist dreimal so groß wie im Stern.</p></section>
+
+      <div class="answer-footer"><span>Skript S. 177–179</span></div>
+    </div>
+  </details>
+  <label class="review" hidden><input type="checkbox" aria-label="Frage 9 als sicher markieren"> Kann ich</label>
+</article>
+
+<article class="question" id="frage-10">
+  <h3><a class="q-number" href="#frage-10" aria-label="Direktlink zu Frage 10">10</a><span>Welche weiteren Bezugsgrößen (z. B. für Frequenz, Zeit, Verkettungsfluss, Induktivität, Kapazität und Moment) werden verwendet und wie hängen sie zusammen?</span></h3>
+  <ul class='subquestions'><li>Warum sind bezogene elektrische und mechanische Winkelgeschwindigkeit gleich?</li><li>Welchen Zahlenwert haben bezogene Induktivitäten und Kapazitäten?</li></ul>
+  <details>
+    <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
+    <div class="answer">
+      <section class="original-answer">
+      <div class="answer-heading">
+        <h4>Antwort aus der Ausarbeitung</h4>
+        <a href="#erklaerung-10">Zur Erklärung</a>
+      </div>
+
+    <div class="source-excerpt">
+
+      <figure class="source-page">
+        <a class="figure-link" href="../assets/ausarbeitung/4-5-50.webp" target="_blank" rel="noopener" aria-label="Ausarbeitung · Kapitel 4, Frage 5 · S. 50 vergrößern">
+          <img src="../assets/ausarbeitung/4-5-50.webp" width="1020" height="357" loading="lazy" alt="Ausarbeitung · Kapitel 4, Frage 5 · S. 50">
+        </a>
+        <figcaption>Ausarbeitung · Kapitel 4, Frage 5 · S. 50 <span class="zoom-hint">· Zum Vergrößern öffnen</span></figcaption>
+      </figure>
+      <details class="source-transcription">
+        <summary>Text zum Kopieren</summary>
+        <p>Aus dem PDF extrahiert. Formeln, Abbildungen und Layout stehen im Ausschnitt oben.</p>
+        <pre>5. Für welche Anwendungen ist die Verwendung von Spitzenwerten als Bezugswerten üblich?
+   Spitzenwerte werden als Bezugswerte verwendet, wenn vor allem der maximale Wert einer Größe wichtig
+   ist.
+  Typische Anwendungen sind:
+
+     • die Berechnung transienter Vorgänge in der Energietechnik mit Momentanwerten,
+     • die Hochspannungstechnik, weil für einen Isolationsdurchschlag der Spitzenwert der Spannung
+       entscheidend ist,
+     • die Elektronik und Hochfrequenztechnik, zum Beispiel zur Beschreibung nichtlinearer Elemente
+       und des Klirrfaktors von Verstärkern,
+     • die Untersuchung elektrischer Maschinen, weil der Arbeitspunkt auf der nichtlinearen magnetis-
+       chen Sättigungskennlinie vom Spitzenwert des Flusses abhängt.</pre>
+      </details>
+    </div>
+    </section>
+      <section class="script-answer" id="erklaerung-10"><h4>Ergänzung zum Skript</h4><p>Konsistente Basen sind <span class="math-inline" data-tex="\omega_B=2\pi f_B">\omega_B=2\pi f_B</span>, <span class="math-inline" data-tex="t_B=1/\omega_B">t_B=1/\omega_B</span>, <span class="math-inline" data-tex="\Psi_B=U_B/\omega_B">\Psi_B=U_B/\omega_B</span>, <span class="math-inline" data-tex="L_B=Z_B/\omega_B">L_B=Z_B/\omega_B</span>, <span class="math-inline" data-tex="C_B=1/(Z_B\omega_B)">C_B=1/(Z_B\omega_B)</span> und <span class="math-inline" data-tex="T_B=S_B/\omega_{B,\mathrm{mec}}">T_B=S_B/\omega_{B,\mathrm{mec}}</span>. Mit <span class="math-inline" data-tex="p_z">p_z</span> Polpaaren werden sowohl die physikalische Winkelgeschwindigkeit als auch deren Basis durch <span class="math-inline" data-tex="p_z">p_z</span> geteilt, daher sind die pu-Werte gleich. Bei Bezugsfrequenz gilt <span class="math-inline" data-tex="l=x_L">l=x_L</span> und <span class="math-inline" data-tex="c=1/|x_C|">c=1/|x_C|</span>, wenn <span class="math-inline" data-tex="|x_C|">|x_C|</span> den Betrag der bezogenen kapazitiven Reaktanz bezeichnet.</p></section>
+
+      <div class="answer-footer"><span>Skript S. 179–181</span></div>
+    </div>
+  </details>
+  <label class="review" hidden><input type="checkbox" aria-label="Frage 10 als sicher markieren"> Kann ich</label>
+</article>
+</section>
+      <section class="chapter-source">
+        <h2>Quellen</h2>
+        <p>Robert Schürhuber, Grundlagen der Elektrischen Energiesysteme (432.000), Fassung vom 12.11.2026. Kontrollfragen auf S. 182–183. Skriptabbildungen sind mit Abbildungsnummer und Seite gekennzeichnet.</p>
+        <p><cite>Grundlagen der elektrischen Energiesysteme (Ausarbeitung)</cite>, Mai 2026. Die Ausschnitte behalten Wortlaut, Formeln, Abbildungen und die Fragennummern der Ausarbeitung bei. Die Kapitelübersicht und die Fragen auf dieser Seite folgen dem Vorlesungsskript.</p>
+      </section>
+    </div>
+  </div>
+</main>
+<footer class="site-footer"><div class="shell">Grundlagen der Elektrischen Energiesysteme · 432.000</div></footer>
+</body>
+</html>

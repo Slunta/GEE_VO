@@ -12,9 +12,17 @@
 </head>
 <body class="chapter-page">
 <a class="skip" href="#inhalt">Zum Inhalt</a>
+
 <header class="site-header"><div class="shell header-inner">
   <a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true">GEE</span><span>Lernskript</span></a>
-  <a class="header-link" href="../index.html#kapitel">Kapitelübersicht</a>
+  <nav class="site-nav" aria-label="Hauptnavigation">
+    <details class="nav-chapters" class="nav-chapters-current">
+      <summary>Kapitel</summary>
+      <ul class="nav-chapter-list"><li><a href="../kapitel-01/index.html" aria-current="page"><span class="nav-number">01</span><span>Energie und Energieversorgung</span></a></li><li><a href="../kapitel-02/index.html"><span class="nav-number">02</span><span>Elektrische Energieversorgung</span></a></li><li><a href="../kapitel-03/index.html"><span class="nav-number">03</span><span>Drehstromsysteme</span></a></li><li><a href="../kapitel-04/index.html"><span class="nav-number">04</span><span>Bezogene Größen</span></a></li><li><a href="../kapitel-05/index.html"><span class="nav-number">05</span><span>Transformatoren</span></a></li><li><a href="../kapitel-06/index.html"><span class="nav-number">06</span><span>Energieerzeugung und Kraftwerke</span></a></li><li><a href="../kapitel-07/index.html"><span class="nav-number">07</span><span>Schaltanlagen und Schaltgeräte</span></a></li><li><a href="../kapitel-08/index.html"><span class="nav-number">08</span><span>Sicherheit und Schutzmaßnahmen</span></a></li></ul>
+    </details>
+    <a href="../fortschritt/index.html" class="nav-tab">Fortschritt</a>
+    <a href="../pruefung/index.html" class="nav-tab">Prüfung</a>
+  </nav>
 </div></header>
 
 <main id="inhalt" data-chapter="kapitel-01">
@@ -58,7 +66,7 @@
 <article class="question" id="frage-1">
   <h3><a class="q-number" href="#frage-1" aria-label="Direktlink zu Frage 1">01</a><span>Was versteht man unter einem offenen, geschlossenen, isolierten bzw. adiabaten System?</span></h3>
   <ul class='subquestions'><li>Ordnen Sie eine Rohrturbine, einen Kolben, eine Thermoskanne und einen Bleiakkumulator diesen Systemen zu.</li><li>Wie ist ein Bleiakkumulator als System einzuordnen, wenn an ihn ein Verbraucher angeschlossen ist?</li></ul>
-  <details>
+  <details id="antwort-1">
     <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
     <div class="answer">
       <section class="original-answer">
@@ -110,7 +118,7 @@
 <article class="question" id="frage-2">
   <h3><a class="q-number" href="#frage-2" aria-label="Direktlink zu Frage 2">02</a><span>Was sind extensive bzw. intensive Zustandsgrößen? Geben Sie Beispiele an.</span></h3>
 
-  <details>
+  <details id="antwort-2">
     <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
     <div class="answer">
       <section class="original-answer">
@@ -167,7 +175,7 @@
 <article class="question" id="frage-3">
   <h3><a class="q-number" href="#frage-3" aria-label="Direktlink zu Frage 3">03</a><span>Wie kann der Begriff der Energie definiert werden und welche wesentlichen Eigenschaften besitzt sie?</span></h3>
   <ul class='subquestions'><li>Warum lässt sich Energie nicht einfach auf andere physikalische Größen zurückführen?</li></ul>
-  <details>
+  <details id="antwort-3">
     <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
     <div class="answer">
       <section class="original-answer">
@@ -218,7 +226,7 @@
 <article class="question" id="frage-4">
   <h3><a class="q-number" href="#frage-4" aria-label="Direktlink zu Frage 4">04</a><span>Wie sind kinetische und potentielle Energie definiert? Geben Sie Beispiele an.</span></h3>
   <ul class='subquestions'><li>Wie hängen potentielle Energie und Kraft zusammen und was versteht man unter einer konservativen Kraft?</li><li>Warum ist die Rotationsenergie für die Elektrotechnik besonders wichtig?</li></ul>
-  <details>
+  <details id="antwort-4">
     <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
     <div class="answer">
       <section class="original-answer">
@@ -361,7 +369,7 @@ Figure 2: Arbeit in einem konservativen Kraftfeld</pre>
 <article class="question" id="frage-5">
   <h3><a class="q-number" href="#frage-5" aria-label="Direktlink zu Frage 5">05</a><span>Was versteht man unter der inneren Energie und wie hängt sie im einfachsten Fall mit der Temperatur zusammen?</span></h3>
   <ul class='subquestions'><li>Was ist latente Wärme? Warum bleibt die Temperatur beim Sieden von Wasser konstant, obwohl Energie zugeführt wird?</li></ul>
-  <details>
+  <details id="antwort-5">
     <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
     <div class="answer">
       <section class="original-answer">
@@ -451,7 +459,7 @@ wird, bis das Wasser vollständig verdampft ist. Diese Energie nennt man latente
 <article class="question" id="frage-6">
   <h3><a class="q-number" href="#frage-6" aria-label="Direktlink zu Frage 6">06</a><span>Was ist der Heizwert bzw. der Brennwert?</span></h3>
   <ul class='subquestions'><li>Welche Größenordnung hat der Energieinhalt von Diesel im Vergleich zu einem LithiumIonen-Akkumulator, und welche Folgerung ziehen Sie daraus?</li></ul>
-  <details>
+  <details id="antwort-6">
     <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
     <div class="answer">
       <section class="original-answer">
@@ -504,7 +512,7 @@ wird, bis das Wasser vollständig verdampft ist. Diese Energie nennt man latente
 <article class="question" id="frage-7">
   <h3><a class="q-number" href="#frage-7" aria-label="Direktlink zu Frage 7">07</a><span>Geben Sie Ausdrücke für die Energiedichte des elektrischen und des magnetischen Feldes an.</span></h3>
   <ul class='subquestions'><li>Unter welchen Voraussetzungen gelten diese Ausdrücke?</li></ul>
-  <details>
+  <details id="antwort-7">
     <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
     <div class="answer">
       <section class="original-answer">
@@ -578,7 +586,7 @@ der Energieerhaltung berücksichtigt werden.</pre>
 <article class="question" id="frage-8">
   <h3><a class="q-number" href="#frage-8" aria-label="Direktlink zu Frage 8">08</a><span>Welche weiteren Energieformen kennen Sie neben kinetischer, potentieller, thermischer und chemischer Energie?</span></h3>
   <ul class='subquestions'><li>Warum kann die Kernenergie als die für uns fundamentalste Energieform angesehen werden?</li><li>Was versteht man unter Dissipationsenergie? Nennen Sie Beispiele.</li></ul>
-  <details>
+  <details id="antwort-8">
     <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
     <div class="answer">
       <p class="source-note">Für diese Frage gibt es keinen passenden Antwortabschnitt in der Ausarbeitung.</p>
@@ -595,7 +603,7 @@ der Energieerhaltung berücksichtigt werden.</pre>
 <article class="question" id="frage-9">
   <h3><a class="q-number" href="#frage-9" aria-label="Direktlink zu Frage 9">09</a><span>Wie hängt das elektrostatische Potential mit der potentiellen Energie zusammen?</span></h3>
 
-  <details>
+  <details id="antwort-9">
     <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
     <div class="answer">
       <p class="source-note">Für diese Frage gibt es keinen passenden Antwortabschnitt in der Ausarbeitung.</p>
@@ -612,7 +620,7 @@ der Energieerhaltung berücksichtigt werden.</pre>
 <article class="question" id="frage-10">
   <h3><a class="q-number" href="#frage-10" aria-label="Direktlink zu Frage 10">10</a><span>Was ist der Unterschied zwischen Zustandsgrößen und Prozessgrößen? Geben Sie Beispiele an.</span></h3>
 
-  <details>
+  <details id="antwort-10">
     <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
     <div class="answer">
       <section class="original-answer">
@@ -655,7 +663,7 @@ der Energieerhaltung berücksichtigt werden.</pre>
 <article class="question" id="frage-11">
   <h3><a class="q-number" href="#frage-11" aria-label="Direktlink zu Frage 11">11</a><span>Wie berechnet man die Arbeit, die ein Kraftfeld bei Verschiebung eines Körpers entlang einer beliebigen Kurve verrichtet?</span></h3>
   <ul class='subquestions'><li>Warum ist die Arbeit bei einer Radrunde mit Start gleich Ziel nicht null, beim Heben einer Last über eine schiefe Ebene aber unabhängig vom Weg?</li><li>Welche Vorzeichenkonvention für die Arbeit verwenden wir?</li><li>Wie groß ist die Reibungskraft beim Gleiten und welche Arbeit wird gegen sie verrichtet? Welches elektrische Bauelement verhält sich energetisch wie die Reibung?</li></ul>
-  <details>
+  <details id="antwort-11">
     <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
     <div class="answer">
       <section class="original-answer">
@@ -770,7 +778,7 @@ Figure 2: Arbeit in einem konservativen Kraftfeld</pre>
 <article class="question" id="frage-12">
   <h3><a class="q-number" href="#frage-12" aria-label="Direktlink zu Frage 12">12</a><span>Wie sind mechanische Arbeit, Verformungsarbeit, Beschleunigungsarbeit und elektrische Arbeit definiert?</span></h3>
   <ul class='subquestions'><li>Was bedeutet die Aussage „Die Energie eines Systems entspricht seinem Vermögen, Arbeit zu verrichten“?</li><li>Was ist die Volumenänderungsarbeit und wo tritt sie auf?</li></ul>
-  <details>
+  <details id="antwort-12">
     <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
     <div class="answer">
       <section class="original-answer">
@@ -867,7 +875,7 @@ Figure 2: Arbeit in einem konservativen Kraftfeld</pre>
 <article class="question" id="frage-13">
   <h3><a class="q-number" href="#frage-13" aria-label="Direktlink zu Frage 13">13</a><span>Wie ist die Leistung definiert? Geben Sie Ausdrücke für die mechanische und die elektrische Leistung an.</span></h3>
   <ul class='subquestions'><li>Wie heißt die Einheit der Leistung und was bedeutet 1 kWh?</li><li>Ein Motor gibt bei 1 500 rpm ein Drehmoment von 100 Nm ab. Wie groß ist seine Leistung?</li><li>Warum ist die Leistung für die Kosten eines Betriebsmittels entscheidend?</li></ul>
-  <details>
+  <details id="antwort-13">
     <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
     <div class="answer">
       <section class="original-answer">
@@ -976,7 +984,7 @@ Energiemenge, die bei einer Leistung von 1 kW während einer Stunde umgesetzt wi
 <article class="question" id="frage-14">
   <h3><a class="q-number" href="#frage-14" aria-label="Direktlink zu Frage 14">14</a><span>Leiten Sie einen Ausdruck für den Energieinhalt eines Kondensators bzw. einer Spule her.</span></h3>
   <ul class='subquestions'><li>Was passiert mit der elektrischen Arbeit, die einem ohmschen Widerstand zugeführt wird?</li><li>Wie ändert sich die magnetische Energie bei zwei gekoppelten Spulen?</li></ul>
-  <details>
+  <details id="antwort-14">
     <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
     <div class="answer">
       <section class="original-answer">
@@ -1059,7 +1067,7 @@ Energiemenge, die bei einer Leistung von 1 kW während einer Stunde umgesetzt wi
 <article class="question" id="frage-15">
   <h3><a class="q-number" href="#frage-15" aria-label="Direktlink zu Frage 15">15</a><span>Wie ist der Wirkungsgrad definiert und wie bestimmt sich der Wirkungsgrad einer Prozesskette?</span></h3>
   <ul class='subquestions'><li>Worin unterscheiden sich Wirkungsgrad und Nutzungsgrad?</li><li>Warum sollte eine Anlage nicht überdimensioniert werden?</li></ul>
-  <details>
+  <details id="antwort-15">
     <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
     <div class="answer">
       <section class="original-answer">
@@ -1140,7 +1148,7 @@ kleine Verluste können zusammen zu einem deutlich kleineren Gesamtwirkungsgrad 
 <article class="question" id="frage-16">
   <h3><a class="q-number" href="#frage-16" aria-label="Direktlink zu Frage 16">16</a><span>Wie groß ist in etwa der Wirkungsgrad eines Ottomotors bzw. eines Elektromotors? Wodurch erklärt sich der große Unterschied?</span></h3>
 
-  <details>
+  <details id="antwort-16">
     <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
     <div class="answer">
       <section class="original-answer">
@@ -1200,7 +1208,7 @@ kleine Verluste können zusammen zu einem deutlich kleineren Gesamtwirkungsgrad 
 <article class="question" id="frage-17">
   <h3><a class="q-number" href="#frage-17" aria-label="Direktlink zu Frage 17">17</a><span>Warum nimmt Wärme unter den Energieformen eine Sonderstellung ein?</span></h3>
   <ul class='subquestions'><li>Wann kann ein Vorgang als adiabat angenommen werden?</li></ul>
-  <details>
+  <details id="antwort-17">
     <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
     <div class="answer">
       <section class="original-answer">
@@ -1260,7 +1268,7 @@ kleine Verluste können zusammen zu einem deutlich kleineren Gesamtwirkungsgrad 
 <article class="question" id="frage-18">
   <h3><a class="q-number" href="#frage-18" aria-label="Direktlink zu Frage 18">18</a><span>Wie ist die elektrische Spannung über die Arbeit definiert? Wie unterscheiden sich die Arbeit der Feldkräfte und die Arbeit gegen die Feldkräfte?</span></h3>
 
-  <details>
+  <details id="antwort-18">
     <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
     <div class="answer">
       <p class="source-note">Für diese Frage gibt es keinen passenden Antwortabschnitt in der Ausarbeitung.</p>
@@ -1277,7 +1285,7 @@ kleine Verluste können zusammen zu einem deutlich kleineren Gesamtwirkungsgrad 
 <article class="question" id="frage-19">
   <h3><a class="q-number" href="#frage-19" aria-label="Direktlink zu Frage 19">19</a><span>Was beschreibt die chemische Arbeit, und wie unterscheidet sich die Nutzarbeit an einer Kolbenstange von der Volumenänderungsarbeit?</span></h3>
 
-  <details>
+  <details id="antwort-19">
     <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
     <div class="answer">
       <p class="source-note">Für diese Frage gibt es keinen passenden Antwortabschnitt in der Ausarbeitung.</p>
@@ -1299,7 +1307,7 @@ kleine Verluste können zusammen zu einem deutlich kleineren Gesamtwirkungsgrad 
 <article class="question" id="frage-20">
   <h3><a class="q-number" href="#frage-20" aria-label="Direktlink zu Frage 20">20</a><span>Nennen Sie Größenordnungen typischer Leistungen und Energien aus der Energietechnik.</span></h3>
 
-  <details>
+  <details id="antwort-20">
     <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
     <div class="answer">
       <p class="source-note">Für diese Frage gibt es keinen passenden Antwortabschnitt in der Ausarbeitung.</p>
@@ -1326,7 +1334,7 @@ kleine Verluste können zusammen zu einem deutlich kleineren Gesamtwirkungsgrad 
 <article class="question" id="frage-21">
   <h3><a class="q-number" href="#frage-21" aria-label="Direktlink zu Frage 21">21</a><span>Warum ist ein hoher Wirkungsgrad bei leistungsstarken Anlagen nicht nur aus wirtschaftlichen Gründen, sondern auch für die Funktion der Anlage unerlässlich?</span></h3>
 
-  <details>
+  <details id="antwort-21">
     <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
     <div class="answer">
       <p class="source-note">Für diese Frage gibt es keinen passenden Antwortabschnitt in der Ausarbeitung.</p>
@@ -1343,7 +1351,7 @@ kleine Verluste können zusammen zu einem deutlich kleineren Gesamtwirkungsgrad 
 <article class="question" id="frage-22">
   <h3><a class="q-number" href="#frage-22" aria-label="Direktlink zu Frage 22">22</a><span>Geben Sie den Ersten Hauptsatz der Thermodynamik für geschlossene Systeme an.</span></h3>
   <ul class='subquestions'><li>Wie lautet der Energieerhaltungssatz für abgeschlossene bzw. offene Systeme ohne Wärmeübertragung?</li></ul>
-  <details>
+  <details id="antwort-22">
     <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
     <div class="answer">
       <section class="original-answer">
@@ -1395,7 +1403,7 @@ kleine Verluste können zusammen zu einem deutlich kleineren Gesamtwirkungsgrad 
 <article class="question" id="frage-23">
   <h3><a class="q-number" href="#frage-23" aria-label="Direktlink zu Frage 23">23</a><span>Wie kann der Erste Hauptsatz für stationäre Fließprozesse formuliert werden? Warum sind diese Prozesse für die Energietechnik besonders wichtig?</span></h3>
   <ul class='subquestions'><li>Was versteht man unter der Verschiebearbeit und der technischen Arbeit?</li></ul>
-  <details>
+  <details id="antwort-23">
     <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
     <div class="answer">
       <section class="original-answer">
@@ -1474,7 +1482,7 @@ kleine Verluste können zusammen zu einem deutlich kleineren Gesamtwirkungsgrad 
 <article class="question" id="frage-24">
   <h3><a class="q-number" href="#frage-24" aria-label="Direktlink zu Frage 24">24</a><span>Wie gehen Sie bei der Lösung einer Aufgabe mit Hilfe des Energieerhaltungssatzes vor?</span></h3>
 
-  <details>
+  <details id="antwort-24">
     <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
     <div class="answer">
       <p class="source-note">Für diese Frage gibt es keinen passenden Antwortabschnitt in der Ausarbeitung.</p>
@@ -1491,7 +1499,7 @@ kleine Verluste können zusammen zu einem deutlich kleineren Gesamtwirkungsgrad 
 <article class="question" id="frage-25">
   <h3><a class="q-number" href="#frage-25" aria-label="Direktlink zu Frage 25">25</a><span>Was verstehen Sie unter Primärenergie, Bruttoinlandsverbrauch, Sekundärenergie, Endenergie und Nutzenergie? Was ist graue Energie?</span></h3>
   <ul class='subquestions'><li>Warum ist die Rede vom „Energieverbrauch“ physikalisch eigentlich ungenau?</li></ul>
-  <details>
+  <details id="antwort-25">
     <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
     <div class="answer">
       <section class="original-answer">
@@ -1554,7 +1562,7 @@ tung oder IT.</pre>
 <article class="question" id="frage-26">
   <h3><a class="q-number" href="#frage-26" aria-label="Direktlink zu Frage 26">26</a><span>Welcher Anteil der Primärenergie wird im Mittel tatsächlich genutzt? Diskutieren Sie mögliche Einsparungspotentiale.</span></h3>
   <ul class='subquestions'><li>Warum ist der Verlust zwischen Primär- und Endenergie in Österreich geringer als im weltweiten Durchschnitt?</li></ul>
-  <details>
+  <details id="antwort-26">
     <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
     <div class="answer">
       <section class="original-answer">
@@ -1629,7 +1637,7 @@ Figure 3: Energieumwandlung</pre>
 <article class="question" id="frage-27">
   <h3><a class="q-number" href="#frage-27" aria-label="Direktlink zu Frage 27">27</a><span>Wie setzt sich der Primärenergieverbrauch global bzw. in Österreich aus den verschiedenen Energieträgern zusammen (Richtwerte)?</span></h3>
   <ul class='subquestions'><li>Wie wird sich der globale Energiebedarf und insbesondere der Bedarf an elektrischer Energie bis 2050 entwickeln, und warum?</li></ul>
-  <details>
+  <details id="antwort-27">
     <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
     <div class="answer">
       <section class="original-answer">
@@ -1702,7 +1710,7 @@ Figure 3: Energieumwandlung</pre>
 <article class="question" id="frage-28">
   <h3><a class="q-number" href="#frage-28" aria-label="Direktlink zu Frage 28">28</a><span>Wie setzt sich der Endenergieverbrauch nach Sektoren zusammen (Richtwerte)? Wie groß ist in etwa der Anteil der elektrischen Energie?</span></h3>
   <ul class='subquestions'><li>Warum reicht es für die Klimaneutralität nicht aus, nur die Stromerzeugung auf Erneuerbare umzustellen?</li></ul>
-  <details>
+  <details id="antwort-28">
     <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
     <div class="answer">
       <section class="original-answer">
@@ -1799,7 +1807,7 @@ Figure 5: Endenergie in Welt</pre>
 <article class="question" id="frage-29">
   <h3><a class="q-number" href="#frage-29" aria-label="Direktlink zu Frage 29">29</a><span>Was sind Reserven bzw. Ressourcen? Geben Sie Richtwerte für die Reichweite in Jahren an.</span></h3>
 
-  <details>
+  <details id="antwort-29">
     <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
     <div class="answer">
       <section class="original-answer">
@@ -1856,7 +1864,7 @@ Figure 5: Endenergie in Welt</pre>
 <article class="question" id="frage-30">
   <h3><a class="q-number" href="#frage-30" aria-label="Direktlink zu Frage 30">30</a><span>Was ist der Unterschied zwischen Bruttoinlandsverbrauch und finalem Primärenergieverbrauch?</span></h3>
 
-  <details>
+  <details id="antwort-30">
     <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
     <div class="answer">
       <p class="source-note">Für diese Frage gibt es keinen passenden Antwortabschnitt in der Ausarbeitung.</p>
@@ -1873,7 +1881,7 @@ Figure 5: Endenergie in Welt</pre>
 <article class="question" id="frage-31">
   <h3><a class="q-number" href="#frage-31" aria-label="Direktlink zu Frage 31">31</a><span>Wie setzt sich die elektrische Energieerzeugung in Österreich zusammen? Warum reicht ein hoher erneuerbarer Anteil an der Jahresenergie allein nicht aus?</span></h3>
   <ul class='subquestions'><li>Warum schwankt der Nettoimport elektrischer Energie von Jahr zu Jahr?</li></ul>
-  <details>
+  <details id="antwort-31">
     <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
     <div class="answer">
       <p class="source-note">Für diese Frage gibt es keinen passenden Antwortabschnitt in der Ausarbeitung.</p>
@@ -1895,7 +1903,7 @@ Figure 5: Endenergie in Welt</pre>
 <article class="question" id="frage-32">
   <h3><a class="q-number" href="#frage-32" aria-label="Direktlink zu Frage 32">32</a><span>Welche Möglichkeiten der Energiespeicherung für große Energiemengen kennen Sie? Nennen Sie jeweils Vor- und Nachteile sowie Richtwerte.</span></h3>
   <ul class='subquestions'><li>Wie lange könnten die österreichischen Pumpspeicher das Land etwa versorgen?</li><li>Welche Arten von Wärmespeichern gibt es?</li></ul>
-  <details>
+  <details id="antwort-32">
     <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
     <div class="answer">
       <section class="original-answer">
@@ -1966,7 +1974,7 @@ Speicher wie Wasserstoff oder Methan.</pre>
 <article class="question" id="frage-33">
   <h3><a class="q-number" href="#frage-33" aria-label="Direktlink zu Frage 33">33</a><span>Geben Sie Richtwerte für den Wirkungsgrad beim Energietransport durch verschiedene Energieträger an.</span></h3>
   <ul class='subquestions'><li>Warum lässt sich Fernwärme nur über begrenzte Entfernungen transportieren?</li></ul>
-  <details>
+  <details id="antwort-33">
     <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
     <div class="answer">
       <section class="original-answer">
@@ -2018,7 +2026,7 @@ Speicher wie Wasserstoff oder Methan.</pre>
 <article class="question" id="frage-34">
   <h3><a class="q-number" href="#frage-34" aria-label="Direktlink zu Frage 34">34</a><span>Diskutieren Sie, welche Maßnahmen aus energetischer Sicht notwendig sind, um den Treibhauseffekt zu begrenzen. Welche technischen Herausforderungen stellen sich dadurch?</span></h3>
   <ul class='subquestions'><li>Welche Ziele haben sich die EU bzw. Österreich für die Klimaneutralität gesetzt?</li></ul>
-  <details>
+  <details id="antwort-34">
     <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
     <div class="answer">
       <section class="original-answer">

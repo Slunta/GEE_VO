@@ -2,7 +2,7 @@
 
 Kapitelweise Prüfungsvorbereitung für Grundlagen der Elektrischen Energiesysteme (432.000). Das Lernskript beantwortet alle 203 Kontrollfragen aus den acht Kapiteln des Vorlesungsskripts.
 
-Öffne `index.html` im Browser. Die Seiten funktionieren lokal und auf einem statischen Webserver. Der Lernfortschritt wird pro Kapitel im jeweiligen Browser gespeichert, sofern der Browser dies zulässt.
+Öffne `index.html` im Browser. Die Navigation führt zu allen Kapiteln, zur Fortschrittsübersicht und zur mündlichen Prüfungssimulation. Markierungen unter „Kann ich“ werden im jeweiligen Browser gespeichert und über alle Kapitel zusammengezählt, wenn die Seiten unter derselben Webadresse bereitgestellt werden. Die Simulation zieht je eine Kontrollfrage aus zwei unterschiedlichen Kapiteln.
 
 ## Mobile App
 

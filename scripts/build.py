@@ -6,7 +6,33 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 
 
-def page(title, description, prefix, content, kind):
+def navigation(chapters, prefix, current):
+    def link(slug, label, css_class=""):
+        active = ' aria-current="page"' if current == slug else ""
+        style = f' class="{css_class}"' if css_class else ""
+        return f'<a href="{prefix}{slug}/index.html"{active}{style}>{label}</a>'
+
+    chapter_links = []
+    for ch in chapters:
+        label = f'<span class="nav-number">{ch["number"]:02d}</span><span>{escape(ch["title"])}</span>'
+        chapter_links.append(f'<li>{link(ch["slug"], label)}</li>')
+    active = ' class="nav-chapters-current"' if current.startswith("kapitel-") else ""
+    home_current = ' aria-current="page"' if current == "" else ""
+    return f"""
+<header class="site-header"><div class="shell header-inner">
+  <a class="brand" href="{prefix}index.html"{home_current}><span class="brand-mark" aria-hidden="true">GEE</span><span>Lernskript</span></a>
+  <nav class="site-nav" aria-label="Hauptnavigation">
+    <details class="nav-chapters"{active}>
+      <summary>Kapitel</summary>
+      <ul class="nav-chapter-list">{''.join(chapter_links)}</ul>
+    </details>
+    {link("fortschritt", "Fortschritt", "nav-tab")}
+    {link("pruefung", "Prüfung", "nav-tab")}
+  </nav>
+</div></header>"""
+
+
+def page(title, description, prefix, content, kind, chapters, *, current=""):
     math_assets = (
         f'<link rel="stylesheet" href="{prefix}assets/katex/katex.min.css">\n'
         f'<script src="{prefix}assets/katex/katex.min.js" defer></script>\n'
@@ -24,10 +50,7 @@ def page(title, description, prefix, content, kind):
 </head>
 <body class="{kind}">
 <a class="skip" href="#inhalt">Zum Inhalt</a>
-<header class="site-header"><div class="shell header-inner">
-  <a class="brand" href="{prefix}index.html"><span class="brand-mark" aria-hidden="true">GEE</span><span>Lernskript</span></a>
-  <a class="header-link" href="{prefix}index.html#kapitel">Kapitelübersicht</a>
-</div></header>
+{navigation(chapters, prefix, current)}
 {content}
 <footer class="site-footer"><div class="shell">Grundlagen der Elektrischen Energiesysteme · 432.000</div></footer>
 </body>
@@ -60,7 +83,76 @@ def home(chapters):
     <h2 id="kapitel-titel">Kapitel</h2>
     {''.join(cards)}
   </section>
-</main>""", "home")
+</main>""", "home", chapters)
+
+
+def progress_page(chapters):
+    total = sum(len(ch["questions"]) for ch in chapters)
+    rows = []
+    for ch in chapters:
+        slug = ch["slug"]
+        count = len(ch["questions"])
+        rows.append(f"""
+        <article class="progress-card" data-progress-chapter="{slug}">
+          <h3><a href="../{slug}/index.html"><span>{ch["number"]:02d}</span> {escape(ch["title"])}</a></h3>
+          <p class="progress-count" data-count>0 von {count} sicher</p>
+          <progress value="0" max="{count}" aria-label="Fortschritt in {escape(ch["title"])}"></progress>
+        </article>""")
+    return page("Lernfortschritt", "Dein Lernstand über alle Kapitel.", "../", f"""
+<main id="inhalt" data-progress-dashboard>
+  <section class="hero utility-hero"><div class="shell">
+    <h1>Lernfortschritt</h1>
+    <p>Markiere Fragen im jeweiligen Kapitel mit „Kann ich“. Deine Markierungen werden hier zusammengezählt.</p>
+  </div></section>
+  <div class="shell utility-content">
+    <noscript><p class="utility-note">Aktiviere JavaScript, um deine gespeicherten Markierungen anzuzeigen.</p></noscript>
+    <section class="progress-overview" aria-labelledby="gesamt-titel" hidden>
+      <div class="progress-overview-header">
+        <div><h2 id="gesamt-titel">Gesamtfortschritt</h2><p data-total-count>0 von {total} Fragen sicher</p></div>
+        <strong class="progress-percent" data-percent>0 %</strong>
+      </div>
+      <progress value="0" max="{total}" aria-labelledby="gesamt-titel"></progress>
+      <p class="utility-note" data-unmarked>{total} Fragen ohne Markierung</p>
+    </section>
+    <section aria-labelledby="pro-kapitel-titel" class="progress-chapters" hidden>
+      <h2 id="pro-kapitel-titel">Fortschritt pro Kapitel</h2>
+      <div class="progress-grid">{''.join(rows)}</div>
+    </section>
+  </div>
+</main>""", "utility-page", chapters, current="fortschritt")
+
+
+def exam_page(chapters):
+    pool = [
+        {"slug": ch["slug"], "number": ch["number"], "title": ch["title"],
+         "questions": [{"n": q["n"], "prompts": q["prompts"]} for q in ch["questions"]]}
+        for ch in chapters if ch["questions"]
+    ]
+    data = json.dumps(pool, ensure_ascii=False).replace("<", "\\u003c")
+    return page("Prüfungssimulation", "Übe die mündliche Prüfung mit zwei zufälligen Kontrollfragen.", "../", f"""
+<main id="inhalt" data-exam>
+  <section class="hero utility-hero"><div class="shell">
+    <h1>Prüfungssimulation</h1>
+    <p>Du ziehst je eine Frage aus zwei verschiedenen Kapiteln. Beantworte beide laut, bevor du die Lösungen öffnest.</p>
+  </div></section>
+  <div class="shell utility-content">
+    <noscript><p class="utility-note">Aktiviere JavaScript, um Fragen zu ziehen.</p></noscript>
+    <div class="exam-toolbar" hidden>
+      <button class="primary-button" type="button" id="exam-draw">Fragen ziehen</button>
+      <span id="exam-status" role="status"></span>
+    </div>
+    <div class="exam-grid" id="exam-questions"></div>
+    <template id="exam-card">
+      <article class="exam-card">
+        <p class="exam-chapter"></p>
+        <h2></h2>
+        <ul class="exam-subquestions"></ul>
+        <a class="exam-answer">Antwort im Kapitel ansehen</a>
+      </article>
+    </template>
+    <script type="application/json" id="exam-pool">{data}</script>
+  </div>
+</main>""", "utility-page", chapters, current="pruefung")
 
 
 def render_figure(ch, number, *, hero=False):
@@ -144,7 +236,7 @@ def question(ch, q, sources):
 <article class="question" id="frage-{n}">
   <h3><a class="q-number" href="#frage-{n}" aria-label="Direktlink zu Frage {n}">{n:02d}</a><span>{escape(prompts[0])}</span></h3>
   {subquestions}
-  <details>
+  <details id="antwort-{n}">
     <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
     <div class="answer">
       {render_original(sources, q["original"], n)}
@@ -158,7 +250,7 @@ def question(ch, q, sources):
 """
 
 
-def chapter(ch, sources):
+def chapter(ch, chapters, sources):
     title, num, slug = escape(ch["title"]), ch["number"], ch["slug"]
     questions = ch["questions"]
     assert [q["n"] for q in questions] == list(range(1, len(questions) + 1))
@@ -217,7 +309,7 @@ def chapter(ch, sources):
       </section>
     </div>
   </div>
-</main>""", "chapter-page")
+</main>""", "chapter-page", chapters, current=slug)
 
 
 def build():
@@ -225,10 +317,12 @@ def build():
     assert chapters, "No chapter data"
     sources = json.loads((ROOT / "inhalte" / "ausarbeitung.json").read_text(encoding="utf-8"))
     (ROOT / "index.html").write_text(home(chapters), encoding="utf-8")
-    for ch in chapters:
-        folder = ROOT / ch["slug"]
+    pages = {"fortschritt": progress_page(chapters), "pruefung": exam_page(chapters)}
+    pages.update((ch["slug"], chapter(ch, chapters, sources)) for ch in chapters)
+    for slug, markup in pages.items():
+        folder = ROOT / slug
         folder.mkdir(exist_ok=True)
-        (folder / "index.html").write_text(chapter(ch, sources), encoding="utf-8")
+        (folder / "index.html").write_text(markup, encoding="utf-8")
 
 
 if __name__ == "__main__":

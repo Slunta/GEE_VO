@@ -32,8 +32,9 @@ def main():
         for filename in ("mobile.css", "mobile.js"):
             shutil.copy2(MOBILE / filename, staged / "assets" / filename)
         copy_page(ROOT / "index.html", staged / "index.html", "")
-        for chapter in sorted((ROOT / "inhalte").glob("kapitel-*.json")):
-            relative = Path(chapter.stem) / "index.html"
+        chapters = sorted((ROOT / "inhalte").glob("kapitel-*.json"))
+        for slug in ("fortschritt", "pruefung", *(chapter.stem for chapter in chapters)):
+            relative = Path(slug) / "index.html"
             copy_page(ROOT / relative, staged / relative, "../")
         if WEB.exists():
             shutil.rmtree(WEB)

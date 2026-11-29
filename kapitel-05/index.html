@@ -12,9 +12,17 @@
 </head>
 <body class="chapter-page">
 <a class="skip" href="#inhalt">Zum Inhalt</a>
+
 <header class="site-header"><div class="shell header-inner">
   <a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true">GEE</span><span>Lernskript</span></a>
-  <a class="header-link" href="../index.html#kapitel">Kapitelübersicht</a>
+  <nav class="site-nav" aria-label="Hauptnavigation">
+    <details class="nav-chapters" class="nav-chapters-current">
+      <summary>Kapitel</summary>
+      <ul class="nav-chapter-list"><li><a href="../kapitel-01/index.html"><span class="nav-number">01</span><span>Energie und Energieversorgung</span></a></li><li><a href="../kapitel-02/index.html"><span class="nav-number">02</span><span>Elektrische Energieversorgung</span></a></li><li><a href="../kapitel-03/index.html"><span class="nav-number">03</span><span>Drehstromsysteme</span></a></li><li><a href="../kapitel-04/index.html"><span class="nav-number">04</span><span>Bezogene Größen</span></a></li><li><a href="../kapitel-05/index.html" aria-current="page"><span class="nav-number">05</span><span>Transformatoren</span></a></li><li><a href="../kapitel-06/index.html"><span class="nav-number">06</span><span>Energieerzeugung und Kraftwerke</span></a></li><li><a href="../kapitel-07/index.html"><span class="nav-number">07</span><span>Schaltanlagen und Schaltgeräte</span></a></li><li><a href="../kapitel-08/index.html"><span class="nav-number">08</span><span>Sicherheit und Schutzmaßnahmen</span></a></li></ul>
+    </details>
+    <a href="../fortschritt/index.html" class="nav-tab">Fortschritt</a>
+    <a href="../pruefung/index.html" class="nav-tab">Prüfung</a>
+  </nav>
 </div></header>
 
 <main id="inhalt" data-chapter="kapitel-05">
@@ -58,7 +66,7 @@
 <article class="question" id="frage-1">
   <h3><a class="q-number" href="#frage-1" aria-label="Direktlink zu Frage 1">01</a><span>Warum sind Transformatoren in der elektrischen Energieübertragung und -verteilung unerlässlich, welche energietechnischen Anwendungen kennen Sie?</span></h3>
   <ul class='subquestions'><li>Warum kann eine Leistung von 1 000 MW nicht bei Generatorspannung über größere Entfernungen übertragen werden?</li></ul>
-  <details>
+  <details id="antwort-1">
     <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
     <div class="answer">
       <section class="original-answer">
@@ -139,7 +147,7 @@
 <article class="question" id="frage-2">
   <h3><a class="q-number" href="#frage-2" aria-label="Direktlink zu Frage 2">02</a><span>Erklären Sie den prinzipiellen Aufbau und die wesentliche Funktionsweise eines Transformators (Skizze).</span></h3>
   <ul class='subquestions'><li>Warum ist der Eisenkern aus Blechen aufgebaut?</li><li>Welche Bezeichnungen für die Wicklungen sind gebräuchlich und welche ist eindeutig?</li></ul>
-  <details>
+  <details id="antwort-2">
     <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
     <div class="answer">
       <section class="original-answer">
@@ -224,7 +232,7 @@ Deshalb verwendet man oft die eindeutigeren Bezeichnungen:
 <article class="question" id="frage-3">
   <h3><a class="q-number" href="#frage-3" aria-label="Direktlink zu Frage 3">03</a><span>Definieren Sie einen idealen Transformator und leiten Sie die Beziehungen zwischen den Spannungen, Strömen, Leistungen und Impedanzen auf beiden Seiten her.</span></h3>
   <ul class='subquestions'><li>Welchen Einfluss hat die Wahl des Bezugssystems auf der Sekundärseite?</li><li>Gelten die Beziehungen auch für Gleichgrößen?</li></ul>
-  <details>
+  <details id="antwort-3">
     <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
     <div class="answer">
       <section class="original-answer">
@@ -604,7 +612,7 @@ und allgemein:
 <article class="question" id="frage-4">
   <h3><a class="q-number" href="#frage-4" aria-label="Direktlink zu Frage 4">04</a><span>Leiten Sie die Transformatorgleichung her und interpretieren Sie diese.</span></h3>
   <ul class='subquestions'><li>Wie hängen Baugröße und Betriebsfrequenz eines Transformators zusammen?</li></ul>
-  <details>
+  <details id="antwort-4">
     <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
     <div class="answer">
       <section class="original-answer">
@@ -767,7 +775,7 @@ Deshalb sind Transformatoren für ein 60 Hz-Netz kleiner als vergleichbare Trans
 <article class="question" id="frage-5">
   <h3><a class="q-number" href="#frage-5" aria-label="Direktlink zu Frage 5">05</a><span>Wodurch unterscheidet sich das Modell eines realen Transformators von einem idealen Transformator, für welche Untersuchungen wird es verwendet?</span></h3>
 
-  <details>
+  <details id="antwort-5">
     <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
     <div class="answer">
       <section class="original-answer">
@@ -853,7 +861,7 @@ Reales Modell → Verluste, Wirkungsgrad, Kurzschluss, Überspannung und genaues
 <article class="question" id="frage-6">
   <h3><a class="q-number" href="#frage-6" aria-label="Direktlink zu Frage 6">06</a><span>Was verstehen Sie unter der Streuinduktivität und der Hauptinduktivität eines Transformators?</span></h3>
   <ul class='subquestions'><li>Warum ist die Streuinduktivität der wichtigste Parameter, und warum darf sie weder zu klein noch zu groß sein?</li><li>Warum ist die Aufteilung der Streuinduktivität auf Primär- und Sekundärseite willkürlich?</li></ul>
-  <details>
+  <details id="antwort-6">
     <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
     <div class="answer">
       <section class="original-answer">
@@ -972,7 +980,7 @@ tivität im Querzweig liegt.</pre>
 <article class="question" id="frage-7">
   <h3><a class="q-number" href="#frage-7" aria-label="Direktlink zu Frage 7">07</a><span>Wie beeinflusst die Magnetisierung eines Transformators sein Betriebsverhalten?</span></h3>
   <ul class='subquestions'><li>Wie groß ist der Magnetisierungsstrom bei Leistungstransformatoren typischerweise?</li></ul>
-  <details>
+  <details id="antwort-7">
     <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
     <div class="answer">
       <section class="original-answer">
@@ -1076,7 +1084,7 @@ und
 <article class="question" id="frage-8">
   <h3><a class="q-number" href="#frage-8" aria-label="Direktlink zu Frage 8">08</a><span>Skizzieren Sie eine Magnetisierungskennlinie und geben Sie die Arbeitsbereiche an.</span></h3>
 
-  <details>
+  <details id="antwort-8">
     <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
     <div class="answer">
       <section class="original-answer">
@@ -1188,7 +1196,7 @@ Figure 28: Magnetisierungskennlinie eines Transformatorblechs mit Arbeitsbereich
 <article class="question" id="frage-9">
   <h3><a class="q-number" href="#frage-9" aria-label="Direktlink zu Frage 9">09</a><span>Erklären Sie den Zusammenhang zwischen Magnetisierungskennlinie und Stromoberschwingungen. Warum sind diese unerwünscht?</span></h3>
 
-  <details>
+  <details id="antwort-9">
     <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
     <div class="answer">
       <section class="original-answer">
@@ -1302,7 +1310,7 @@ Zusammenfassend gilt:
 <article class="question" id="frage-10">
   <h3><a class="q-number" href="#frage-10" aria-label="Direktlink zu Frage 10">10</a><span>Wodurch sind die Eisenverluste eines Transformators charakterisiert und wie kann man sie verringern?</span></h3>
 
-  <details>
+  <details id="antwort-10">
     <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
     <div class="answer">
       <section class="original-answer">
@@ -1420,7 +1428,7 @@ isolierte Bleche und Siliziumlegierung verringert.</pre>
 <article class="question" id="frage-11">
   <h3><a class="q-number" href="#frage-11" aria-label="Direktlink zu Frage 11">11</a><span>Zeichnen Sie das T-Ersatzschaltbild eines Transformators und interpretieren Sie die darin auftretenden Parameter. In welchen Betriebsarten kann mit einem vereinfachten Ersatzschaltbild gearbeitet werden?</span></h3>
   <ul class='subquestions'><li>Wie konstruiert man das Zeigerdiagramm des belasteten Transformators?</li></ul>
-  <details>
+  <details id="antwort-11">
     <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
     <div class="answer">
       <section class="original-answer">
@@ -1618,7 +1626,7 @@ Zusammenfassend gilt:
 <article class="question" id="frage-12">
   <h3><a class="q-number" href="#frage-12" aria-label="Direktlink zu Frage 12">12</a><span>Wie können die Kenngrößen des Transformator-Ersatzschaltbildes ermittelt werden?</span></h3>
   <ul class='subquestions'><li>Was wird beim Leerlaufversuch bzw. beim Kurzschlussversuch gemessen und welche Vereinfachungen sind jeweils zulässig?</li><li>Wie sind Bemessungsleistung und Bemessungsspannung eines Transformators definiert?</li></ul>
-  <details>
+  <details id="antwort-12">
     <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
     <div class="answer">
       <section class="original-answer">
@@ -1849,7 +1857,7 @@ Damit sind alle wesentlichen Kenngrößen des Transformator-Ersatzschaltbildes b
 <article class="question" id="frage-13">
   <h3><a class="q-number" href="#frage-13" aria-label="Direktlink zu Frage 13">13</a><span>Was ist die Kurzschlussspannung und welche Größenordnung besitzt sie bei einem Leistungstransformator?</span></h3>
   <ul class='subquestions'><li>Wie groß ist der Kurzschlussstrom eines Transformators und welchen Phasenwinkel hat er?</li></ul>
-  <details>
+  <details id="antwort-13">
     <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
     <div class="answer">
       <section class="original-answer">
@@ -1950,7 +1958,7 @@ muss der Kurzschluss schnell abgeschaltet werden, damit der Transformator nicht 
 <article class="question" id="frage-14">
   <h3><a class="q-number" href="#frage-14" aria-label="Direktlink zu Frage 14">14</a><span>Erklären Sie das Kappsche Dreieck und geben Sie den Zusammenhang mit den Spannungen am Transformator bei Belastung an.</span></h3>
   <ul class='subquestions'><li>Was zeigt das Sicheldiagramm?</li></ul>
-  <details>
+  <details id="antwort-14">
     <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
     <div class="answer">
       <section class="original-answer">
@@ -2083,7 +2091,7 @@ induktiver und ohmsch-kapazitiver Belastung.
 <article class="question" id="frage-15">
   <h3><a class="q-number" href="#frage-15" aria-label="Direktlink zu Frage 15">15</a><span>Wie hängt beim Leistungstransformator die Spannungsänderung mit der übertragenen Wirk- und Blindleistung zusammen? Veranschaulichen Sie den Zusammenhang anhand eines Zeigerdiagramms.</span></h3>
   <ul class='subquestions'><li>Wie wirkt sich eine Einspeisung durch PV-Anlagen auf die Spannung aus und wie kann man gegensteuern?</li></ul>
-  <details>
+  <details id="antwort-15">
     <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
     <div class="answer">
       <section class="original-answer">
@@ -2258,7 +2266,7 @@ tungsflüssen.
 <article class="question" id="frage-16">
   <h3><a class="q-number" href="#frage-16" aria-label="Direktlink zu Frage 16">16</a><span>Geben Sie die Elementgleichungen zweier gekoppelter Spulen an und beschreiben Sie die prinzipielle Vorgehensweise, wie man aus diesen das T-Ersatzschaltbild eines Transformators erhalten kann.</span></h3>
 
-  <details>
+  <details id="antwort-16">
     <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
     <div class="answer">
       <section class="original-answer">
@@ -2503,7 +2511,7 @@ physikalisch interpretierbares T-Ersatzschaltbild</pre>
 <article class="question" id="frage-17">
   <h3><a class="q-number" href="#frage-17" aria-label="Direktlink zu Frage 17">17</a><span>Beschreiben Sie die Begriffe Windungspolarität, Links- und Rechtsspule sowie die Bedeutung des Punktes beim Schaltzeichen von Transformatoren.</span></h3>
 
-  <details>
+  <details id="antwort-17">
     <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
     <div class="answer">
       <section class="original-answer">
@@ -2605,7 +2613,7 @@ Zusammenfassung
 <article class="question" id="frage-18">
   <h3><a class="q-number" href="#frage-18" aria-label="Direktlink zu Frage 18">18</a><span>Wie ist ein Drehstromtransformator konstruktiv aufgebaut, warum kann er mit deutlich weniger Materialaufwand als drei Einphasentransformatoren gebaut werden?</span></h3>
   <ul class='subquestions'><li>Wann werden trotzdem drei Einphasentransformatoren eingesetzt?</li></ul>
-  <details>
+  <details id="antwort-18">
     <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
     <div class="answer">
       <section class="original-answer">
@@ -2704,7 +2712,7 @@ mator.
 <article class="question" id="frage-19">
   <h3><a class="q-number" href="#frage-19" aria-label="Direktlink zu Frage 19">19</a><span>Wie übertragen sich Spannungen, Ströme, Leistungen und Impedanzen eines symmetrischen Drehstromsystems über einen Drehstromtransformator?</span></h3>
   <ul class='subquestions'><li>Wie sind Bemessungsspannung, Bemessungsleistung und Bemessungsübersetzung beim Drehstromtransformator definiert?</li><li>Welche Voraussetzungen gelten für die einsträngige Ersatzschaltung?</li></ul>
-  <details>
+  <details id="antwort-19">
     <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
     <div class="answer">
       <section class="original-answer">
@@ -2919,7 +2927,7 @@ Ober- und Unterspannungsseite.</pre>
 <article class="question" id="frage-20">
   <h3><a class="q-number" href="#frage-20" aria-label="Direktlink zu Frage 20">20</a><span>Was ist die Schaltgruppe eines Drehstromtransformators und wie sind die einzelnen Bezeichnungen zu interpretieren?</span></h3>
   <ul class='subquestions'><li>Wie entsteht die Phasendrehung, z. B. bei der Schaltgruppe YNd1?</li><li>Welche Bedingung muss bei der Parallelschaltung von Transformatoren erfüllt sein?</li></ul>
-  <details>
+  <details id="antwort-20">
     <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
     <div class="answer">
       <section class="original-answer">
@@ -3078,7 +3086,7 @@ und beispielsweise:
 <article class="question" id="frage-21">
   <h3><a class="q-number" href="#frage-21" aria-label="Direktlink zu Frage 21">21</a><span>Geben Sie die wichtigsten baulichen Varianten des Kerns eines Drehstromtransformators an. Wie sind die Wicklungen üblicherweise am Kern angeordnet, wo bildet sich das Streufeld aus?</span></h3>
   <ul class='subquestions'><li>Wie unterscheiden sich die Kernbauformen bei unsymmetrischer Belastung?</li></ul>
-  <details>
+  <details id="antwort-21">
     <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
     <div class="answer">
       <section class="original-answer">
@@ -3186,7 +3194,7 @@ Zusammenfassung
 <article class="question" id="frage-22">
   <h3><a class="q-number" href="#frage-22" aria-label="Direktlink zu Frage 22">22</a><span>Welche weiteren Komponenten besitzt ein Leistungstransformator und welche Aufgabe haben sie?</span></h3>
 
-  <details>
+  <details id="antwort-22">
     <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
     <div class="answer">
       <p class="source-note">Für diese Frage gibt es keinen passenden Antwortabschnitt in der Ausarbeitung.</p>
@@ -3206,7 +3214,7 @@ Zusammenfassung
 <article class="question" id="frage-23">
   <h3><a class="q-number" href="#frage-23" aria-label="Direktlink zu Frage 23">23</a><span>Geben Sie Beispiele für die Verwendung von Transformatoren im elektrischen Energienetz an.</span></h3>
 
-  <details>
+  <details id="antwort-23">
     <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
     <div class="answer">
       <section class="original-answer">
@@ -3336,7 +3344,7 @@ Zusammenfassung
 <article class="question" id="frage-24">
   <h3><a class="q-number" href="#frage-24" aria-label="Direktlink zu Frage 24">24</a><span>Warum ist die Kühlung leistungsstarker Transformatoren schwierig? Welche Methoden kommen dabei zum Einsatz und wie werden diese bezeichnet?</span></h3>
   <ul class='subquestions'><li>Wie wirkt sich eine Übertemperatur auf die Lebensdauer aus?</li></ul>
-  <details>
+  <details id="antwort-24">
     <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
     <div class="answer">
       <section class="original-answer">
@@ -3483,7 +3491,7 @@ und typische Kombinationen sind:
 <article class="question" id="frage-25">
   <h3><a class="q-number" href="#frage-25" aria-label="Direktlink zu Frage 25">25</a><span>Was sind die Ursachen der Geräuschentwicklung von Leistungstransformatoren und welche Maßnahmen kann man dagegen treffen?</span></h3>
 
-  <details>
+  <details id="antwort-25">
     <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
     <div class="answer">
       <section class="original-answer">
@@ -3589,7 +3597,7 @@ Schalldämmung und die Aufstellung in schallisolierten Räumen verringert werden
 <article class="question" id="frage-26">
   <h3><a class="q-number" href="#frage-26" aria-label="Direktlink zu Frage 26">26</a><span>Wie sieht der typische Frequenzgang eines Leistungstransformators aus und welche Auswirkungen hat dies auf die Modellierung bei energietechnischen Anwendungen?</span></h3>
 
-  <details>
+  <details id="antwort-26">
     <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
     <div class="answer">
       <section class="original-answer">
@@ -3734,7 +3742,7 @@ Kapazitäten und verteilten Induktivitäten verwendet werden.</pre>
 <article class="question" id="frage-27">
   <h3><a class="q-number" href="#frage-27" aria-label="Direktlink zu Frage 27">27</a><span>Welche Verlustarten kennen Sie bei einem Transformator? Von welchen Parametern hängen Verluste und Wirkungsgrad ab?</span></h3>
   <ul class='subquestions'><li>Bei welcher Belastung ist der Wirkungsgrad maximal?</li></ul>
-  <details>
+  <details id="antwort-27">
     <summary><span class="when-closed">Antwort anzeigen</span><span class="when-open">Antwort ausblenden</span></summary>
     <div class="answer">
       <section class="original-answer">

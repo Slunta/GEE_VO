@@ -1,9 +1,152 @@
 'use strict';
 
+const chapterMenu = document.querySelector('.nav-chapters');
+if (chapterMenu) {
+  document.addEventListener('click', event => {
+    if (chapterMenu.open && !chapterMenu.contains(event.target)) chapterMenu.open = false;
+  });
+  chapterMenu.addEventListener('keydown', event => {
+    if (event.key !== 'Escape' || !chapterMenu.open) return;
+    chapterMenu.open = false;
+    chapterMenu.querySelector('summary').focus();
+  });
+}
+
 const chapter = document.querySelector('[data-chapter]');
 if (chapter) {
   enableStudyControls(chapter);
   renderEquations(chapter);
+}
+
+const dashboard = document.querySelector('[data-progress-dashboard]');
+if (dashboard) enableProgressDashboard(dashboard);
+
+const exam = document.querySelector('[data-exam]');
+if (exam) enableExam(exam);
+
+function progressKey(slug) {
+  return 'gee-lernskript:' + slug;
+}
+
+function readReviewed(slug) {
+  try {
+    const saved = JSON.parse(localStorage.getItem(progressKey(slug)) || '[]');
+    return new Set(Array.isArray(saved) ? saved : []);
+  } catch {
+    // Storage can be disabled, or an old value can be unreadable.
+    return new Set();
+  }
+}
+
+function enableProgressDashboard(dashboard) {
+  const rows = Array.from(dashboard.querySelectorAll('[data-progress-chapter]'), row => ({
+    slug: row.dataset.progressChapter,
+    bar: row.querySelector('progress'),
+    count: row.querySelector('[data-count]'),
+  }));
+  const overview = dashboard.querySelector('.progress-overview');
+  const bar = overview.querySelector('progress');
+  const total = rows.reduce((sum, row) => sum + row.bar.max, 0);
+  const totalCount = overview.querySelector('[data-total-count]');
+  const percent = overview.querySelector('[data-percent]');
+  const unmarked = overview.querySelector('[data-unmarked]');
+  const formatPercent = new Intl.NumberFormat('de-AT', { style: 'percent', maximumFractionDigits: 1 });
+
+  function refresh() {
+    let reviewed = 0;
+    for (const row of rows) {
+      const saved = readReviewed(row.slug);
+      let count = 0;
+      for (let number = 1; number <= row.bar.max; number++) {
+        if (saved.has('frage-' + number)) count++;
+      }
+      row.bar.value = count;
+      row.count.textContent = count + ' von ' + row.bar.max + ' sicher';
+      reviewed += count;
+    }
+    bar.value = reviewed;
+    totalCount.textContent = reviewed + ' von ' + total + ' Fragen sicher';
+    percent.textContent = formatPercent.format(reviewed / total);
+    const remaining = total - reviewed;
+    unmarked.textContent = remaining === 1 ? '1 Frage ohne Markierung' : remaining + ' Fragen ohne Markierung';
+  }
+
+  refresh();
+  overview.hidden = false;
+  dashboard.querySelector('.progress-chapters').hidden = false;
+  window.addEventListener('pageshow', refresh);
+  window.addEventListener('storage', event => {
+    if (event.key === null || rows.some(row => event.key === progressKey(row.slug))) refresh();
+  });
+}
+
+function enableExam(exam) {
+  const pool = JSON.parse(exam.querySelector('#exam-pool').textContent);
+  const toolbar = exam.querySelector('.exam-toolbar');
+  const draw = exam.querySelector('#exam-draw');
+  const status = exam.querySelector('#exam-status');
+  const results = exam.querySelector('#exam-questions');
+  const template = exam.querySelector('#exam-card');
+  const sessionKey = 'gee-lernskript:exam';
+  toolbar.hidden = false;
+  if (pool.length < 2) {
+    draw.disabled = true;
+    status.textContent = 'Für die Simulation werden mindestens zwei Kapitel benötigt.';
+    return;
+  }
+
+  function show(round) {
+    const cards = round.map(({ chapter, question }) => {
+      const card = template.content.firstElementChild.cloneNode(true);
+      card.querySelector('.exam-chapter').textContent = 'Kapitel ' + chapter.number + ' · ' + chapter.title;
+      card.querySelector('h2').textContent = question.prompts[0];
+      const subquestions = card.querySelector('.exam-subquestions');
+      for (const prompt of question.prompts.slice(1)) {
+        const item = document.createElement('li');
+        item.textContent = prompt;
+        subquestions.append(item);
+      }
+      subquestions.hidden = !subquestions.childElementCount;
+      const link = card.querySelector('.exam-answer');
+      link.href = '../' + chapter.slug + '/index.html#antwort-' + question.n;
+      link.textContent = 'Antwort zu Frage ' + question.n + ' ansehen';
+      link.setAttribute('aria-label', 'Antwort zu Frage ' + question.n + ' aus Kapitel ' + chapter.number + ' ansehen');
+      return card;
+    });
+    results.textContent = '';
+    results.append(...cards);
+    draw.textContent = 'Neue Fragen ziehen';
+    status.textContent = 'Kapitel ' + round[0].chapter.number + ' und ' + round[1].chapter.number + ' gezogen.';
+  }
+
+  function pick(items) {
+    return items[Math.floor(Math.random() * items.length)];
+  }
+
+  draw.addEventListener('click', () => {
+    const first = pick(pool);
+    const second = pick(pool.filter(chapter => chapter !== first));
+    const round = [first, second].map(chapter => ({ chapter, question: pick(chapter.questions) }));
+    show(round);
+    try {
+      sessionStorage.setItem(sessionKey, JSON.stringify(round.map(({ chapter, question }) => [chapter.slug, question.n])));
+    } catch {
+      // The round is still usable on the current page.
+    }
+  });
+
+  let saved;
+  try {
+    saved = JSON.parse(sessionStorage.getItem(sessionKey));
+  } catch {
+    return;
+  }
+  if (!Array.isArray(saved) || saved.length !== 2 || saved.some(item => !Array.isArray(item))) return;
+  const [first, second] = saved.map(([slug, number]) => {
+    const chapter = pool.find(item => item.slug === slug);
+    return { chapter, question: chapter?.questions.find(item => item.n === number) };
+  });
+  if (first.question && second.question && first.chapter !== second.chapter) show([first, second]);
 }
 
 function renderEquations(chapter) {
@@ -39,19 +182,12 @@ function enableStudyControls(chapter) {
   const status = chapter.querySelector('#search-status');
   const progress = chapter.querySelector('#progress');
   const progressLabel = chapter.querySelector('#progress-label');
-  const storageKey = 'gee-lernskript:' + chapter.dataset.chapter;
+  const storageKey = progressKey(chapter.dataset.chapter);
   let lastRandom;
   let printState = [];
 
-  try {
-    const saved = JSON.parse(localStorage.getItem(storageKey) || '[]');
-    if (Array.isArray(saved)) {
-      const reviewed = new Set(saved);
-      for (const q of questions) q.check.checked = reviewed.has(q.card.id);
-    }
-  } catch {
-    // A private browser session may prevent access to local storage.
-  }
+  const reviewed = readReviewed(chapter.dataset.chapter);
+  for (const q of questions) q.check.checked = reviewed.has(q.card.id);
 
   function updateProgress() {
     const count = questions.filter(q => q.check.checked).length;
@@ -84,6 +220,19 @@ function enableStudyControls(chapter) {
     status.textContent = count ? count + ' von ' + questions.length + ' Fragen' : 'Keine passenden Fragen.';
     random.disabled = count === 0;
     updateToggle();
+  }
+
+  function openLinkedAnswer() {
+    const answer = document.getElementById(window.location.hash.slice(1));
+    const question = questions.find(item => item.details === answer);
+    if (!question) return;
+    if (question.card.hidden) {
+      search.value = '';
+      remaining.checked = false;
+      filter();
+    }
+    answer.open = true;
+    question.card.scrollIntoView({ block: 'start' });
   }
 
   for (const q of questions) {
@@ -147,4 +296,6 @@ function enableStudyControls(chapter) {
   chapter.querySelector('.progress-panel').hidden = false;
   updateProgress();
   filter();
+  openLinkedAnswer();
+  window.addEventListener('hashchange', openLinkedAnswer);
 }

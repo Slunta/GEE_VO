@@ -13,7 +13,8 @@ main, .site-footer { background: var(--canvas); }
 .shell { width: min(var(--width), 100% - var(--app-edge) - var(--app-edge)); }
 
 .site-header { position: static; }
-.header-inner { display: flex; min-height: 3.55rem; justify-content: flex-start; padding-block: .4rem; }
+.header-inner { display: flex; min-height: 3.55rem; justify-content: space-between; padding-block: .4rem; }
+.theme-picker select { font-size: 1rem; }
 .site-nav {
   position: fixed;
   z-index: 12;
@@ -89,7 +90,7 @@ main, .site-footer { background: var(--canvas); }
 
 .figure-viewer-scroll {
   overflow: auto;
-  background: white;
+  background: var(--canvas);
   padding: 1rem max(1rem, env(safe-area-inset-right)) max(1rem, env(safe-area-inset-bottom))
     max(1rem, env(safe-area-inset-left));
 }
@@ -100,6 +101,7 @@ main, .site-footer { background: var(--canvas); }
   max-width: 100%;
   height: auto;
   margin-inline: auto;
+  background: #fff;
 }
 
 .figure-viewer img.full-size { max-width: none; }

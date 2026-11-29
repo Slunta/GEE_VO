@@ -1,5 +1,21 @@
 'use strict';
 
+const nativePlugins = window.Capacitor?.Plugins;
+if (nativePlugins?.ThemeSurface || nativePlugins?.SystemBars) {
+  const root = document.documentElement;
+  function updateSystemBars() {
+    const dark = root.dataset.theme === 'dark';
+    const task = nativePlugins.ThemeSurface
+      ? nativePlugins.ThemeSurface.setTheme({ dark })
+      : nativePlugins.SystemBars.setStyle({ style: dark ? 'DARK' : 'LIGHT' });
+    task.catch(() => {
+      // The WebView theme is available even without control of the system bars.
+    });
+  }
+  new MutationObserver(updateSystemBars).observe(root, { attributeFilter: ['data-theme'] });
+  updateSystemBars();
+}
+
 const figures = document.querySelectorAll('a.figure-link');
 
 if (figures.length) {

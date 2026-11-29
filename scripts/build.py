@@ -33,6 +33,14 @@ def navigation(chapters, prefix, current):
     {link("fortschritt", nav_label("progress", "Fortschritt"), "nav-tab")}
     {link("pruefung", nav_label("exam", "Prüfung"), "nav-tab")}
   </nav>
+  <label class="theme-picker" hidden>
+    <span class="theme-icon" aria-hidden="true"></span>
+    <select id="theme" aria-label="Farbschema">
+      <option value="system">System</option>
+      <option value="light">Hell</option>
+      <option value="dark">Dunkel</option>
+    </select>
+  </label>
 </div></header>"""
 
 
@@ -49,6 +57,7 @@ def page(title, description, prefix, content, kind, chapters, *, current=""):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="{escape(description)}">
 <meta name="theme-color" content="#f3f6fb">
+<script src="{prefix}assets/theme.js"></script>
 <title>{escape(title)} · GEE Lernskript</title>
 <link rel="preload" href="{prefix}assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
 {math_assets}<link rel="stylesheet" href="{prefix}assets/site.css">
